@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T05:22:25Z",
+  "generated_at": "2026-12-03T09:43:59Z",
   "collector": {
     "name": "ČSÚ RES primary + OSM supplemental + Kurzy.cz reviewed leads + ARES verification",
-    "segment": "services",
+    "segment": "trades",
     "kurzy_crosschecks": 10,
     "kurzy_scope": "small public manually reviewed sample, not a complete licensed daily export",
-    "res_candidates_loaded": 950,
-    "res_added_this_run": 189,
+    "res_candidates_loaded": 1100,
+    "res_added_this_run": 0,
     "res_snapshot_at": "2026-12-02T05:22:24.946287+00:00",
     "discovered_this_run": 0,
     "listings_examined": 0,
@@ -522,7 +522,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Miloslav Jerie",
+      "registered_office_address": "Rytířova 810, Praha, 14300"
     },
     {
       "id": "res-30314186",
@@ -571,7 +573,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Ing. arch. Iva Ďurigová",
+      "registered_office_address": "Na Kocínce 1738, Praha, 16000"
     },
     {
       "id": "res-30311314",
@@ -620,7 +624,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Achakan Achakanov",
+      "registered_office_address": "V Sedlci 213, Praha, 16000"
     },
     {
       "id": "res-30310164",
@@ -669,7 +675,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Tetiana Osadcha",
+      "registered_office_address": "Volutová 2518, Praha, 15800"
     },
     {
       "id": "res-30309875",
@@ -718,7 +726,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Volodymyr Varha",
+      "registered_office_address": "Orebitská 616, Praha, 13000"
     },
     {
       "id": "res-30309361",
@@ -767,7 +777,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Petro Dzvinchuk",
+      "registered_office_address": "Orebitská 616, Praha, 13000"
     },
     {
       "id": "res-30309239",
@@ -816,7 +828,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Vitalij Ivanovyč Dzjapko",
+      "registered_office_address": "Přátelství 247, Praha, 10400"
     },
     {
       "id": "res-30309140",
@@ -865,7 +879,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Oleksandr Zorivchak",
+      "registered_office_address": "Na Zlíchově 256, Praha, 15200"
     },
     {
       "id": "res-30309077",
@@ -914,7 +930,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Edina Farkas",
+      "registered_office_address": "Sokolská 1883, Praha, 12000"
     },
     {
       "id": "res-30309051",
@@ -963,7 +981,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Ivan Kalchev",
+      "registered_office_address": "Dělnická 1484, Praha, 17000"
     },
     {
       "id": "res-30308917",
@@ -1012,7 +1032,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Izóra Virágné Varga",
+      "registered_office_address": "Sokolská 1883, Praha, 12000"
     },
     {
       "id": "res-30308721",
@@ -1061,7 +1083,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Victor Němec",
+      "registered_office_address": "Gorazdova 356, Praha, 12000"
     },
     {
       "id": "res-30308615",
@@ -1110,7 +1134,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Mária Varga",
+      "registered_office_address": "Sokolská 1883, Praha, 12000"
     },
     {
       "id": "res-30308399",
@@ -1159,7 +1185,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Oleksandr Drutsul",
+      "registered_office_address": "Vokrojova 3377, Praha, 14300"
     },
     {
       "id": "res-30308321",
@@ -1208,7 +1236,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Oleksandr Holovatskyi",
+      "registered_office_address": "Brunclíkova 1756, Praha, 16200"
     },
     {
       "id": "res-30307848",
@@ -1257,7 +1287,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Mykhailo Furinets",
+      "registered_office_address": "Podlipného 833, Praha, 18000"
     },
     {
       "id": "res-30307783",
@@ -1306,7 +1338,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Vitalii Furinets",
+      "registered_office_address": "Podlipného 833, Praha, 18000"
     },
     {
       "id": "res-30306931",
@@ -1355,7 +1389,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Mykhailo Lavrynenko",
+      "registered_office_address": "Na Petřinách 297, Praha, 16200"
     },
     {
       "id": "res-30306787",
@@ -1404,7 +1440,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Greenland Březiněves s.r.o.",
+      "registered_office_address": "Opletalova 1535, Praha, 11000"
     },
     {
       "id": "res-30306647",
@@ -1453,7 +1491,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Benovia Development s.r.o.",
+      "registered_office_address": "Chudenická 1058, Praha, 10200"
     },
     {
       "id": "res-30306582",
@@ -1502,7 +1542,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Společenství vlastníků domu Matulové č.p. 1322",
+      "registered_office_address": "Matulové 1322, Praha, 15200"
     },
     {
       "id": "res-30306345",
@@ -1551,7 +1593,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Ivan Havrylenko",
+      "registered_office_address": "Vokrojova 3377, Praha, 14300"
     },
     {
       "id": "res-30306230",
@@ -1600,7 +1644,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Vasyl Kharyshak",
+      "registered_office_address": "Vokrojova 3377, Praha, 14300"
     },
     {
       "id": "res-30306132",
@@ -1649,7 +1695,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Ivan Vakarov",
+      "registered_office_address": "Sokolovská 1289, Praha, 18000"
     },
     {
       "id": "res-30304717",
@@ -1698,7 +1746,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Develop Kraliky s.r.o.",
+      "registered_office_address": "Kurzova 2222, Praha, 15500"
     },
     {
       "id": "res-30304377",
@@ -1747,7 +1797,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Demonix CZ s.r.o.",
+      "registered_office_address": "Ortenovo náměstí 1488, Praha, 17000"
     },
     {
       "id": "res-30304091",
@@ -1796,7 +1848,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Huateng Industrial Engineering Technologies s.r.o.",
+      "registered_office_address": "Revoluční 1082, Praha, 11000"
     },
     {
       "id": "res-30303931",
@@ -1845,7 +1899,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Urban project s.r.o.",
+      "registered_office_address": "Korunní 1166, Praha, 12000"
     },
     {
       "id": "res-30303869",
@@ -1894,7 +1950,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "MONTEVOLT s.r.o.",
+      "registered_office_address": "Dandova 2619, Praha, 19300"
     },
     {
       "id": "res-30303851",
@@ -1943,7 +2001,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Ivan Tofan",
+      "registered_office_address": "Vokrojova 3377, Praha, 14300"
     },
     {
       "id": "res-30303371",
@@ -1992,7 +2052,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "DC Network Heat s. r. o.",
+      "registered_office_address": "Příčná 1892, Praha, 11000"
     },
     {
       "id": "res-30303192",
@@ -2041,7 +2103,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Creche Černý Most s.r.o.",
+      "registered_office_address": "Pod Harfou 938, Praha, 19000"
     },
     {
       "id": "res-30303095",
@@ -2090,7 +2154,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Creche Chodov s.r.o.",
+      "registered_office_address": "Pod Harfou 938, Praha, 19000"
     },
     {
       "id": "res-30302951",
@@ -2139,7 +2205,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Dmytro Boichuk",
+      "registered_office_address": "Sekaninova 1668, Praha, 12800"
     },
     {
       "id": "res-30302935",
@@ -2188,7 +2256,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Kitty Katty Production s.r.o.",
+      "registered_office_address": "Bělehradská 858, Praha, 12000"
     },
     {
       "id": "res-30302587",
@@ -2237,7 +2307,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Zirvanta s.r.o.",
+      "registered_office_address": "Kaprova 42, Praha, 11000"
     },
     {
       "id": "res-30302145",
@@ -2286,7 +2358,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Společenství vlastníků pro dům Smržových 1074",
+      "registered_office_address": "Smržových 1074, Praha, 19000"
     },
     {
       "id": "res-30301564",
@@ -2335,7 +2409,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Finobce ARCH - TECH s.r.o.",
+      "registered_office_address": "Růžová 972, Praha, 11000"
     },
     {
       "id": "res-30301394",
@@ -2384,7 +2460,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Horoměřice Villas s.r.o.",
+      "registered_office_address": "Běžná 115, Praha, 10000"
     },
     {
       "id": "res-30300851",
@@ -2433,7 +2511,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Jelvaro s.r.o.",
+      "registered_office_address": "Kaprova 42, Praha, 11000"
     },
     {
       "id": "res-30300835",
@@ -2482,7 +2562,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "FRÝDLANT PROPERTY s.r.o.",
+      "registered_office_address": "Hošťálkova 1142, Praha, 16900"
     },
     {
       "id": "res-30300193",
@@ -2531,7 +2613,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Creche Zličín s.r.o.",
+      "registered_office_address": "Pod Harfou 938, Praha, 19000"
     },
     {
       "id": "res-30299454",
@@ -2580,7 +2664,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Lexa Studio s.r.o.",
+      "registered_office_address": "Na Folimance 2155, Praha, 12000"
     },
     {
       "id": "res-30297061",
@@ -2629,7 +2715,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "AVE BONUM, s.r.o.",
+      "registered_office_address": "Holýšovská 2923, Praha, 15500"
     },
     {
       "id": "res-30258162",
@@ -2678,7 +2766,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Creche Ostrava s.r.o.",
+      "registered_office_address": "Pod Harfou 938, Praha, 19000"
     },
     {
       "id": "res-30315662",
@@ -2727,7 +2817,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Martin Straka",
+      "registered_office_address": "Uralská 689, Praha, 16000"
     },
     {
       "id": "res-30313139",
@@ -2776,7 +2868,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "BG solutions delta s.r.o.",
+      "registered_office_address": "Štítného 629, Praha, 13000"
     },
     {
       "id": "res-30313121",
@@ -2825,7 +2919,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "BG solutions beta s.r.o.",
+      "registered_office_address": "Štítného 629, Praha, 13000"
     },
     {
       "id": "res-30313112",
@@ -2874,7 +2970,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "BG solutions alfa s.r.o.",
+      "registered_office_address": "Štítného 629, Praha, 13000"
     },
     {
       "id": "res-30313066",
@@ -2923,7 +3021,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "REKOSYSTEM s.r.o.",
+      "registered_office_address": "Malešická 2855, Praha, 13000"
     },
     {
       "id": "res-30312108",
@@ -2972,7 +3072,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "KB Beststav s.r.o.",
+      "registered_office_address": "Borského 989, Praha, 15200"
     },
     {
       "id": "res-30311462",
@@ -3021,7 +3123,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Jan Volavka",
+      "registered_office_address": "Děčínská 552, Praha, 18000"
     },
     {
       "id": "res-30311446",
@@ -3070,7 +3174,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Tomba reality s.r.o.",
+      "registered_office_address": "Korunní 2569, Praha, 10100"
     },
     {
       "id": "res-30311241",
@@ -3119,7 +3225,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Ivan Papp",
+      "registered_office_address": "Pod Zvonařkou 2203, Praha, 12000"
     },
     {
       "id": "res-30310563",
@@ -3168,7 +3276,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Roman Furt",
+      "registered_office_address": "Plzeňská 3352, Praha, 15000"
     },
     {
       "id": "res-30309794",
@@ -3217,7 +3327,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Famspoli s.r.o.",
+      "registered_office_address": "Příčná 1892, Praha, 11000"
     },
     {
       "id": "res-30309689",
@@ -3266,7 +3378,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Svatek Design s.r.o.",
+      "registered_office_address": "Jablonecká 700, Praha, 19000"
     },
     {
       "id": "res-30309638",
@@ -3315,7 +3429,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "iRemeslo s.r.o.",
+      "registered_office_address": "Hybernská 1007, Praha, 11000"
     },
     {
       "id": "res-30309182",
@@ -3364,7 +3480,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "ALTAM Capital s.r.o.",
+      "registered_office_address": "Školská 660, Praha, 11000"
     },
     {
       "id": "res-30306558",
@@ -3413,7 +3531,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "ČFB Residential 3 s.r.o.",
+      "registered_office_address": "Malešická 2855, Praha, 13000"
     },
     {
       "id": "res-30306507",
@@ -3462,7 +3582,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "ČFB Residential 2 s.r.o.",
+      "registered_office_address": "Malešická 2855, Praha, 13000"
     },
     {
       "id": "res-30306418",
@@ -3511,7 +3633,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "ČFB Residential 1 s.r.o.",
+      "registered_office_address": "Malešická 2855, Praha, 13000"
     },
     {
       "id": "res-30305942",
@@ -3560,7 +3684,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny",
+      "registered_office_address": "Nekvasilova 692, Praha, 18600"
     },
     {
       "id": "res-30301629",
@@ -3609,7 +3735,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Maison & Co. s.r.o.",
+      "registered_office_address": "Na Královce 50, Praha, 10100"
     },
     {
       "id": "res-30299705",
@@ -3658,7 +3786,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "PRO-100 STAV s.r.o.",
+      "registered_office_address": "Dandova 2619, Praha, 19300"
     },
     {
       "id": "res-30297371",
@@ -3707,7 +3837,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Archeus Building s.r.o.",
+      "registered_office_address": "Kubelíkova 1258, Praha, 13000"
     },
     {
       "id": "res-30267455",
@@ -3756,7 +3888,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "MB landholdings s.r.o.",
+      "registered_office_address": "Kubelíkova 1258, Praha, 13000"
     },
     {
       "id": "res-30246628",
@@ -3805,7 +3939,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Společenství vlastníků Záveská 872/4, Hostivař, Praha",
+      "registered_office_address": "Záveská 872, Praha, 10200"
     },
     {
       "id": "res-30217059",
@@ -3854,7 +3990,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "LIFE WITHOUT LIMITS LTD - SUCCESS JOURNEY LTD - odštěpný závod v České republice",
+      "registered_office_address": "Bořivojova 878, Praha, 13000"
     },
     {
       "id": "res-30315905",
@@ -3903,7 +4041,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Bydlení V Sadu Praha Nedvězí etapa 1 s.r.o.",
+      "registered_office_address": "Mezibranská 577, Praha, 11000"
     },
     {
       "id": "res-30315832",
@@ -3952,7 +4092,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "BRICK BROS s.r.o.",
+      "registered_office_address": "Starokošířská 1400, Praha, 15000"
     },
     {
       "id": "res-30315361",
@@ -4001,7 +4143,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "RekStav s.r.o.",
+      "registered_office_address": "Kurzova 2222, Praha, 15500"
     },
     {
       "id": "res-30314925",
@@ -4050,7 +4194,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Oprava PDR s.r.o.",
+      "registered_office_address": "Valentinská 1061, Praha, 11000"
     },
     {
       "id": "res-30314917",
@@ -4099,7 +4245,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Noir Brands s.r.o.",
+      "registered_office_address": "Bílkova 855, Praha, 11000"
     },
     {
       "id": "res-30314771",
@@ -4148,7 +4296,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Patrion Group s.r.o.",
+      "registered_office_address": "Bílkova 855, Praha, 11000"
     },
     {
       "id": "res-30314666",
@@ -4197,7 +4347,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Oganov s.r.o.",
+      "registered_office_address": "Gerstelova 1068, Praha, 19000"
     },
     {
       "id": "res-30314291",
@@ -4246,7 +4398,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Onoditek s.r.o.",
+      "registered_office_address": "Kubelíkova 1258, Praha, 13000"
     },
     {
       "id": "res-30314135",
@@ -4295,7 +4449,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Impuls imperials s.r.o.",
+      "registered_office_address": "Sokolovská 4, Praha, 18600"
     },
     {
       "id": "res-30314089",
@@ -4344,7 +4500,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Konsolidované řemeslné služby s.r.o.",
+      "registered_office_address": "Sokolovská 4, Praha, 18600"
     },
     {
       "id": "res-30314020",
@@ -4393,7 +4551,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Geri a Freki s.r.o.",
+      "registered_office_address": "Sokolovská 4, Praha, 18600"
     },
     {
       "id": "res-30313937",
@@ -4442,7 +4602,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Plyn dispečink Praha s.r.o.",
+      "registered_office_address": "Sokolovská 4, Praha, 18600"
     },
     {
       "id": "res-30313759",
@@ -4491,7 +4653,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Water Helper s.r.o.",
+      "registered_office_address": "Sokolovská 979, Praha, 19000"
     },
     {
       "id": "res-30313279",
@@ -4540,7 +4704,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "BYTEKTOR s.r.o.",
+      "registered_office_address": "Na Čečeličce 425, Praha, 15000"
     },
     {
       "id": "res-30312973",
@@ -4589,7 +4755,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Retail Park Benešov s.r.o.",
+      "registered_office_address": "Milady Horákové 818, Praha, 17000"
     },
     {
       "id": "res-30308950",
@@ -4638,7 +4806,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "MIPO management s.r.o.",
+      "registered_office_address": "Školská 1736, Praha, 11000"
     },
     {
       "id": "res-30305136",
@@ -4687,7 +4857,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Šulcův Dvůr s.r.o.",
+      "registered_office_address": "Příčná 1892, Praha, 11000"
     },
     {
       "id": "res-30304687",
@@ -4736,7 +4908,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Dapos-ElNet s.r.o.",
+      "registered_office_address": "Plzeňská 3352, Praha, 15000"
     },
     {
       "id": "res-30244714",
@@ -4785,7 +4959,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Hojný Capital Group s.r.o.",
+      "registered_office_address": "Na Folimance 2155, Praha, 12000"
     },
     {
       "id": "res-30160561",
@@ -4834,7 +5010,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Společenství vlastníků Veltruská 598/22, Praha",
+      "registered_office_address": "Veltruská 598, Praha, 19000"
     },
     {
       "id": "res-30316308",
@@ -4883,7 +5061,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Seravelo s.r.o.",
+      "registered_office_address": "Sokolovská 428, Praha, 18600"
     },
     {
       "id": "res-30316286",
@@ -4932,7 +5112,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Merelora s.r.o.",
+      "registered_office_address": "Sokolovská 428, Praha, 18600"
     },
     {
       "id": "res-30315310",
@@ -4981,7 +5163,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Libor Kotouč",
+      "registered_office_address": "Toužimská 255, Praha, 19700"
     },
     {
       "id": "res-30314445",
@@ -5030,7 +5214,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Veronika Drobná",
+      "registered_office_address": "Dandova 2619, Praha, 19300"
     },
     {
       "id": "res-30314003",
@@ -5079,7 +5265,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Léa, Marie, Odette David",
+      "registered_office_address": "Dukelských hrdinů 905, Praha, 17000"
     },
     {
       "id": "res-30311861",
@@ -5128,7 +5316,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Samuel Zajíc",
+      "registered_office_address": "Divišovská 2310, Praha, 14900"
     },
     {
       "id": "res-30310598",
@@ -5177,7 +5367,9 @@
       "snapshot_event": "first_seen_in_filtered_snapshot",
       "data_origin": "ČSÚ RES",
       "manual": false,
-      "score": 0
+      "score": 0,
+      "legal_name": "Ing. Štefánia Hrabánková",
+      "registered_office_address": "Rybná 716, Praha, 11000"
     },
     {
       "id": "res-30310105",
