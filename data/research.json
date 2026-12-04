@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-03T09:47:38.023779+00:00",
+  "generated_at": "2026-12-04T16:40:44.728288+00:00",
   "mode": "evidence_based_no_ai",
   "status": "completed",
   "searched_today": 16,
@@ -7330,7 +7330,7 @@
     "osm-node-11041819250": {
       "lead_id": "osm-node-11041819250",
       "name": "de.fakto CZ, s.r.o.",
-      "checked_at": "2026-11-28",
+      "checked_at": "2026-12-04",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -11390,7 +11390,7 @@
     "osm-node-2475847880": {
       "lead_id": "osm-node-2475847880",
       "name": "HVB Real Estate",
-      "checked_at": "2026-11-27",
+      "checked_at": "2026-12-04",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -11685,7 +11685,7 @@
     "osm-node-2896861601": {
       "lead_id": "osm-node-2896861601",
       "name": "Orbium Reality",
-      "checked_at": "2026-11-27",
+      "checked_at": "2026-12-04",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -11989,7 +11989,7 @@
     "osm-node-296640443": {
       "lead_id": "osm-node-296640443",
       "name": "APASON Reality s.r.o.",
-      "checked_at": "2026-11-27",
+      "checked_at": "2026-12-04",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -14287,7 +14287,7 @@
     "manual-strecha-servis-zbiral": {
       "lead_id": "manual-strecha-servis-zbiral",
       "name": "Střecha servis – Zbíral",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-12-04",
       "engine_version": 8,
       "state": "audited",
       "discovery": {
@@ -14301,19 +14301,14 @@
         "successful_queries": 2,
         "candidates": [
           {
+            "url": "https://www.firmy.cz/detail/846854-strecha-servis-zbiral-praha-branik.html",
+            "title": "Střecha servis - Zbíral (Praha, Braník) • Firmy.czStřecha servis - Zbíral (Praha, Braník) • Firmy.czStřecha servis - Zbíral (Carpentry and roofing) • Mapy.comStřecha servis - Zbíra",
+            "snippet": "Aktuální ověřené informace: adresa, telefon, e-mail a hodnocení Střecha servis - Zbíral, Praha, Braník. Telefon: 602 202 … Up-to-date verified information: address, phone, e-mail and reviews Střecha servis - Zbíral, Praha, Braník. Phone: 602 202 … Střecha servis - Zbíral Carpentry and roofing Branická 213/53, 14700 Pra"
+          },
+          {
             "url": "https://en.firmy.cz/company/846854-strecha-servis-zbiral-praha-branik.html",
             "title": "Střecha servis - Zbíral (Praha, Braník) • Firmy.cz",
             "snippet": "Up-to-date verified information: address, phone, e-mail and reviews Střecha servis - Zbíral, Praha, Braník. Phone: 602 202 …"
-          },
-          {
-            "url": "https://www.firmy.cz/detail/846854-strecha-servis-zbiral-praha-branik.html",
-            "title": "Střecha servis - Zbíral (Praha, Braník) • Firmy.czStřecha servis - Zbíral (Tesařství a pokrývačství) • Mapy.comStřecha servis - Zbíral (Carpentry and roofing) • Mapy.comStřecha ser",
-            "snippet": "Aktuální ověřené informace: adresa, telefon, e-mail a hodnocení Střecha servis - Zbíral, Praha, Braník. Telefon: 602 202 … Střecha servis - Zbíral Tesařství a pokrývačství Branická 213/53, 14700 Praha 4 - Braník, Česko Trasa Střecha servis - Zbíral Carpentry and roofing Branická 213/53, 14700 Prague 4 - Braník, Czechia"
-          },
-          {
-            "url": "https://mapy.com/cs/?source=firm&id=846854",
-            "title": "Střecha servis - Zbíral (Tesařství a pokrývačství) • Mapy.com",
-            "snippet": "Střecha servis - Zbíral Tesařství a pokrývačství Branická 213/53, 14700 Praha 4 - Braník, Česko Trasa"
           },
           {
             "url": "https://mapy.com/?source=firm&id=846854",
@@ -14321,29 +14316,29 @@
             "snippet": "Střecha servis - Zbíral Carpentry and roofing Branická 213/53, 14700 Prague 4 - Braník, Czechia Directions"
           },
           {
+            "url": "https://mapy.com/cs/?source=firm&id=846854",
+            "title": "Střecha servis - Zbíral (Tesařství a pokrývačství) • Mapy.com",
+            "snippet": "Střecha servis - Zbíral Tesařství a pokrývačství Branická 213/53, 14700 Praha 4 - Braník, Česko Trasa"
+          },
+          {
             "url": "https://www.firmablizko.cz/230913-strecha-servis-zbiral",
             "title": "Střecha servis - Zbíral",
             "snippet": "Adresa Branická 213/53 Praha, Braník 14700, Hlavní město Praha + Otevřít mapu v novém okně"
           },
           {
-            "url": "https://www.firmy.cz/Remesla-a-sluzby/Remesla/Tesarstvi-pokryvacstvi-a-klempirstvi/kraj-praha/praha-4",
-            "title": "Tesařství, pokrývačství a klempířství Praha 4 - Firmy.cz",
-            "snippet": "CZ Isolation s.r.o. 2 hodnocení Tesařství, pokrývačství a klempířství Vídeňská 286/144, Praha, Kunratice"
+            "url": "https://www.firmy.cz/Velkoobchod-a-vyroba/Vyrobci-stavebnin/Vyrobci-stavebniho-materialu/Vyrobci-stresnich-krytin/kraj-praha/praha-4",
+            "title": "Výroba střešních krytin Praha 4 - Firmy.cz",
+            "snippet": "Na Firmy.cz najdete 18 firem v kategorii Výroba střešních krytin v Praze 4 a okolí. Vybrat si můžete z firem v okolí, třeba Střecha servis - Zbíral, ONDULINE - stavební materiály, spol. s r.o., Evromat a.s.,..."
           },
           {
-            "url": "https://en.firmy.cz/Stores-and-shops/Building-supplies/Sellers-of-building-products/Sellers-of-roofing-materials/kraj-praha/praha-4",
-            "title": "Sellers of roofing materials District Prague - Firmy.cz",
-            "snippet": "We offer a complete roof fabrication service. Our product range includes metal sheets, gutter systems, roofing materials, fasteners and tools. We also sell plumbing supplies, sealants, chemicals, adhesives and skylights. We also operate a construction tile lift rental business."
+            "url": "https://en.firmy.cz/Wholesale-and-production/Producers-of-building-supplies/Producers-of-building-products/Producers-of-roofing-materials/kraj-praha/praha-4",
+            "title": "Producers of roofing materials District Prague • Firmy.cz",
+            "snippet": "We produce folded and corrugated roofing and facade panels that combine durability, aesthetics and sustainability for modern construction. We are part of the Swisspearl Group, with more than a century of tradition producing high quality fibre cement products."
           },
           {
-            "url": "https://www.varez.cz/",
-            "title": "Povrchová úprava kovů | VAREZ s.r.o. Praha",
-            "snippet": "O nás Firma Varez vznikla v roce 1990 jako sdružení živnostníků. V roce 1995 došlo z důvodů dalšího, samozřejmého rozvoje firmy k založení společnosti s ručením omezeným pod názvem VAREZ s. r. o. Postupně si nově vzniklá firma rozšířila svůj strojní a technologický park tak, aby byla připravena technicky pokrýt stále n"
-          },
-          {
-            "url": "https://www.blesk-stehovani.cz/",
-            "title": "Stěhování a vyklízení nemovitostí - Praha | Stěhování Blesk",
-            "snippet": "Rychlé stěhování bytů, domů i komerčních prostor v Praze a Středočeském kraji. Ceny od 2 500 Kč, krabice zdarma a zkušený tým s praxí."
+            "url": "https://www.firmy.cz/detail/2665011-sedes-praha-branik.html",
+            "title": "SEDES, a.s. (Praha, Braník) • Firmy.cz",
+            "snippet": "Aktuální ověřené informace: adresa SEDES, a.s., Praha, Braník. Nabídka realizací staveb, projekčních a inženýrských činností, tesařských, zemních a pokrývačských prací. Realizujeme novostavby rodinných i bytových domů či provozoven průmyslových projektů a demoliční práce."
           }
         ],
         "errors": [
@@ -14376,8 +14371,8 @@
         "examined": [
           {
             "url": "https://www.strechaservis.cz/",
-            "result": "unreachable",
-            "reason": "SSLError"
+            "result": "ambiguous",
+            "evidence": []
           },
           {
             "url": "https://mapy.com/en/?source=firm&id=846854",
@@ -14415,7 +14410,7 @@
       },
       "audit": {
         "state": "observed",
-        "checked_at": "2026-11-20",
+        "checked_at": "2026-12-04",
         "website": "https://www.firmablizko.cz/230913-strecha-servis-zbiral",
         "devices": {
           "desktop": {
@@ -14441,7 +14436,7 @@
             "viewport_meta": true,
             "h1_count": 1,
             "horizontal_overflow_px": 0,
-            "visible_text_elements": 55,
+            "visible_text_elements": 53,
             "small_text_elements": 0,
             "broken_images": 0,
             "images_missing_alt": 11,
@@ -14499,13 +14494,13 @@
         ]
       },
       "candidate_search_sources": [
-        "https://en.firmy.cz/company/846854-strecha-servis-zbiral-praha-branik.html",
         "https://www.firmy.cz/detail/846854-strecha-servis-zbiral-praha-branik.html",
-        "https://mapy.com/cs/?source=firm&id=846854",
+        "https://en.firmy.cz/company/846854-strecha-servis-zbiral-praha-branik.html",
         "https://mapy.com/?source=firm&id=846854",
+        "https://mapy.com/cs/?source=firm&id=846854",
         "https://www.firmablizko.cz/230913-strecha-servis-zbiral",
-        "https://www.firmy.cz/Remesla-a-sluzby/Remesla/Tesarstvi-pokryvacstvi-a-klempirstvi/kraj-praha/praha-4",
-        "https://en.firmy.cz/Stores-and-shops/Building-supplies/Sellers-of-building-products/Sellers-of-roofing-materials/kraj-praha/praha-4"
+        "https://www.firmy.cz/Velkoobchod-a-vyroba/Vyrobci-stavebnin/Vyrobci-stavebniho-materialu/Vyrobci-stresnich-krytin/kraj-praha/praha-4",
+        "https://en.firmy.cz/Wholesale-and-production/Producers-of-building-supplies/Producers-of-building-products/Producers-of-roofing-materials/kraj-praha/praha-4"
       ],
       "website_need_verified": false,
       "contact_method": "matched_business_website",
@@ -14756,38 +14751,38 @@
     "manual-strechy-adapt-hrouda": {
       "lead_id": "manual-strechy-adapt-hrouda",
       "name": "STŘECHY ADAPT HROUDA s.r.o.",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-12-04",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
-        "status": "searched",
+        "status": "partial_search",
         "queries": [
           "\"STŘECHY ADAPT HROUDA s.r.o.\" IČO 27145697 web",
           "\"STŘECHY ADAPT HROUDA s.r.o.\" Praha Construction & property kontakt",
           "\"STŘECHY ADAPT HROUDA s.r.o.\" \"Mohelnická 1020/1c\" web",
           "\"STŘECHY ADAPT HROUDA s.r.o.\" Praha služby reference poptávka"
         ],
-        "successful_queries": 2,
+        "successful_queries": 1,
         "candidates": [
           {
-            "url": "https://ceskadata.cz/08920010",
-            "title": "DAUGA s.r.o., Praha – majitelé a vedení, IČO 08920010",
-            "snippet": "DAUGA s.r.o. (IČO 08920010): společnost s ručením omezeným v Praze, vznik 2020. Demolice a příprava staveniště. Vedení a vlastníci, postavení v oboru a konkurence."
+            "url": "https://www.sreality.cz/en/project-detail/slunecne-terasy-reporyje/40347",
+            "title": "Slunečné terasy Řeporyje Jáchymovská, Praha - Sreality.cz",
+            "snippet": "1 property in the current offer of properties in the development project Slunečné terasy Řeporyje The largest offer of real estate in the Czech Republic (109,440 estates) with search on the map and filtering with dozens of parameters"
           },
           {
-            "url": "https://www.philip-frank.com/en/estate/1089-house-bigger-than-eight-bedroom-praha-11-stankova/",
-            "title": "Bigger than eight-bedroom House, 366 m², Land 466 m², Praha ...",
-            "snippet": "Sale of a versatile townhouse with business premises and residential accommodation, Prague 4 – Háje."
+            "url": "https://rejstrik-firem.kurzy.cz/24871915/j-k-energy-sro/",
+            "title": "J & K Energy s.r.o. , Praha IČO 24871915 - Obchodní rejstřík ...",
+            "snippet": "J & K Energy s.r.o. – obchodní rejstřík, aktuální výpis Datum vzniku a zápisu 25. březen 2026 Spisová značka C 445033/MSPH Městský soud v Praze Obchodní firma J & K Energy s.r.o. Sídlo Dobratická 522, Letňany, 199 00 Praha 18 Identifikační číslo 24871915 Právní forma Společnost s r.o. Předmět podnikání pronájem nemovit"
           },
           {
-            "url": "https://www.rsgroup.cz/",
-            "title": "RS Group",
-            "snippet": "Kontakt Kanceláře společnosti: RS Group investments a.s. Košířská brána Plzeňská 1348/95, 150 00, Praha 5 – Smíchov Sídlo: Jeremiášova 2722/2a, 150 00, Praha 5 IČ: 09262253 (+420) 257 314 216 info@rsgroup.cz PRO MÉDIA Zajímá vás naše společnost, chtěli byste vědět něco víc o naší činnosti a našich projektech ..."
+            "url": "https://www.cybo.com/CZ-biz/abc-instalatéři_1s",
+            "title": "ABC instalatéři - Machkova 2128/5, 149 00 Praha 4 ... - Cybo",
+            "snippet": "ABC instalatéři Prague postal code 149 00. See Google profile, Phone, Website and more for this business. Review on Cybo."
           },
           {
-            "url": "https://www.cybo.com/CZ-biz/a-t-r-i-u-m-s-r-o-vzorový-dům-tendence",
-            "title": "A T R I U M, s. r. o. vzorový dům TENDENCE - Cybo",
-            "snippet": "Log Home Builder Building Firm Construction of buildings 0Like Add Photos Write Review Edit Hours Every day10:00 AM – 6:00 PM Phone 261 090 105 Email info@proclient.cz Website vzorovydumpraha.cz +1 Appointments vzorovydumpraha.cz/kontakt Address Kunratická 904, 252 43 Průhonice, Czechia City: Průhonice Neighborhood: Pr"
+            "url": "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+            "title": "Two-bedroom Apartment, 113 m², Praha 6, Na Petynce",
+            "snippet": "This spacious 3-room apartment with a kitchenette, measuring 113 m², plus two 12 m² terraces, is located on the second-to-top floor of the Kajetánka residential development in Břevnov, Prague 6. Its position makes it one of the best apartments in the entire development."
           },
           {
             "url": "https://vces.cz/",
@@ -14800,47 +14795,13 @@
             "snippet": "Skanska je jedna z největších stavebních a developerských společností na světě."
           },
           {
-            "url": "https://www.sreality.cz/en/project-detail/slunecne-terasy-reporyje/40157",
-            "title": "Slunečné terasy Řeporyje • Sreality.cz",
-            "snippet": "3 properties in the current offer of properties in the development project Slunečné terasy Řeporyje The largest offer of real estate in the Czech Republic (111,046 estates) with search on the map and filtering with dozens of parameters"
-          },
-          {
-            "url": "https://cs.wikipedia.org/wiki/Úřad_práce_České_republiky",
-            "title": "Úřad práce České republiky – Wikipedie",
-            "snippet": "Organizační strukturu Úřadu práce České republiky tvoří Generální ředitelství jakožto centrální řídicí orgán, pod které spadá systém odborných odborů, samostatných oddělení, specializovaných pracovišť a kompletní pobočková síť zahrnující ředitelství krajských poboček a jednotlivá kontaktní pracoviště v regionech."
-          },
-          {
-            "url": "https://www.ceskepreklady.cz/",
-            "title": "Překladatelská agentura a překlady Praha | České překlady s.r.o.",
-            "snippet": "Překladatelská agentura v Praze a Českých Budějovicích. Překlady, korektury a tlumočení do všech jazyků, 20 let praxe, ISO 17100. Kalkulace do 60 minut."
-          },
-          {
-            "url": "https://zakazky.epoptavka.cz/",
-            "title": "Poptávky od veřejných subjektů | ePoptávka.cz",
-            "snippet": "Poptávky od veřejných subjektů FAQ Poptávky od veřejných subjektů jsou podlimitní veřejné zakázky a veřejné zakázky malého rozsahu. Vypisují je veřejné subjekty a subjekty státní správy z ČR – krajské a obecní úřady, státní školská zařízení i další instituce."
-          },
-          {
-            "url": "https://www.varez.cz/",
-            "title": "Povrchová úprava kovů | VAREZ s.r.o. Praha",
-            "snippet": "O nás Firma Varez vznikla v roce 1990 jako sdružení živnostníků. V roce 1995 došlo z důvodů dalšího, samozřejmého rozvoje firmy k založení společnosti s ručením omezeným pod názvem VAREZ s. r. o. Postupně si nově vzniklá firma rozšířila svůj strojní a technologický park tak, aby byla připravena technicky pokrýt stále n"
-          },
-          {
-            "url": "https://www.poptavky.cz/",
-            "title": "Monitoring obchodních příležitostí v ČR • Poptavky.cz",
-            "snippet": "Poptávám: odběr pro použité kartony a kartonový odpad, 1400 l týdně Služby Služby Likvidace odpadů, kontejnery okres Praha 20. 11. 2026 (dnes)"
-          },
-          {
-            "url": "https://cvytahy.cz/",
-            "title": "cvytahy",
-            "snippet": "Hlášení poruch 774 00 11 22 Pohotovostní služba (vyproštění) 602 32 33 39 Poptávka"
-          },
-          {
-            "url": "https://www.tsr.cz/",
-            "title": "TSR | Největší zpracovatel kovového odpadu v ČR | Sběrné suroviny",
-            "snippet": "TSR je největší zpracovatel kovového odpadu v České republice. Specializuje se také na výkup papíru, plastu, barerií, kabelů a mnoho dalšího."
+            "url": "https://www.hays.cz/",
+            "title": "Pracovní příležitosti v České republice | Personální agentura ...",
+            "snippet": "Jste připraveni získat novou, lepší práci? Nabízíme příležitosti na trvalý i dočasný pracovní poměr nebo na kontrakt po celé České republice. Využijte zkušeností a podpory našich odborných."
           }
         ],
         "errors": [
+          "DDGSException: No results found.",
           "DDGSException: No results found.",
           "DDGSException: No results found."
         ],
@@ -14856,28 +14817,23 @@
             ]
           },
           {
-            "url": "https://ceskadata.cz/08920010",
-            "result": "unreachable",
-            "reason": "HTTP_503"
-          },
-          {
-            "url": "https://www.philip-frank.com/en/estate/1089-house-bigger-than-eight-bedroom-praha-11-stankova/",
+            "url": "https://www.sreality.cz/en/project-detail/slunecne-terasy-reporyje/40347",
             "result": "ambiguous",
             "evidence": [
               "Prague mentioned on website"
             ]
           },
           {
-            "url": "https://www.rsgroup.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://www.cybo.com/CZ-biz/a-t-r-i-u-m-s-r-o-vzorový-dům-tendence",
+            "url": "https://www.cybo.com/CZ-biz/abc-instalatéři_1s",
             "result": "unreachable",
             "reason": "HTTP_403"
+          },
+          {
+            "url": "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
           },
           {
             "url": "https://vces.cz/",
@@ -14894,18 +14850,9 @@
             ]
           },
           {
-            "url": "https://www.sreality.cz/en/project-detail/slunecne-terasy-reporyje/40157",
+            "url": "https://www.hays.cz/",
             "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://www.ceskepreklady.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
+            "evidence": []
           }
         ],
         "no_website_proven": false
@@ -14974,13 +14921,13 @@
         ]
       },
       "candidate_search_sources": [
-        "https://ceskadata.cz/08920010",
-        "https://www.philip-frank.com/en/estate/1089-house-bigger-than-eight-bedroom-praha-11-stankova/",
-        "https://www.rsgroup.cz/",
-        "https://www.cybo.com/CZ-biz/a-t-r-i-u-m-s-r-o-vzorový-dům-tendence",
+        "https://www.sreality.cz/en/project-detail/slunecne-terasy-reporyje/40347",
+        "https://rejstrik-firem.kurzy.cz/24871915/j-k-energy-sro/",
+        "https://www.cybo.com/CZ-biz/abc-instalatéři_1s",
+        "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
         "https://vces.cz/",
         "https://www.skanska.com/cz/cs",
-        "https://www.sreality.cz/en/project-detail/slunecne-terasy-reporyje/40157"
+        "https://www.hays.cz/"
       ],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
@@ -15250,7 +15197,7 @@
     "manual-tomas-majer-roofing": {
       "lead_id": "manual-tomas-majer-roofing",
       "name": "Pokrývačství Tomáš Majer",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-12-04",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -15264,24 +15211,24 @@
         "successful_queries": 2,
         "candidates": [
           {
-            "url": "https://www.realcity.cz/en/property/to-rent-commercial-praha-8-rohanske-nabrezi-4431493",
-            "title": "To rent commercial - Praha 8, Rohanské nábřeží - REALCITY.cz",
-            "snippet": "4 days ago · Last update16.11.2026 Contract ID41ba3028-6824-4a87-bcf0-4f67d158cb47 Flooring40 m² Tenureother ownership Construction typemixed Property conditionnew build Floorground floor more information"
+            "url": "https://www.cybo.com/CZ-biz/mct-rr",
+            "title": "McT-Rr - Kolová 212/4, 153 00 Praha 16, Czechia - Cybo",
+            "snippet": "Kolová 212/4, 153 00 Praha 16, Czechia Prague, Czech Republic Contractor 0Like Add Photos Write Review Edit Phone 602 344 506 Website mct-rr.cz/kontakt Address Kolová 212/4, 153 00 Praha 16, Czechia City: Prague Neighborhood: Radotin State: Prague Postal Code: 16 Country: Czech Republic Social Media roundedgoogleplus"
           },
           {
-            "url": "https://ceskadata.cz/09765221",
-            "title": "CIO property, s.r.o., Praha – majitelé a vedení, IČO 09765221",
-            "snippet": "CIO property, s.r.o. (IČO 09765221): společnost s ručením omezeným v Praze, vznik 2020. Výroba, obchod a služby neuvedené v přílohách 1 až 3 živnostenského zákona. Vedení a vlastníci, postavení v oboru a konkurence."
+            "url": "https://www.realcity.cz/en/property/to-rent-commercial-praha-k-cervenemu-dvoru-4434274",
+            "title": "To rent commercial - Praha, K Červenému dvoru - REALCITY.cz",
+            "snippet": "2 days ago · Other listings from this agency Last update02.12.2026 Contract ID0c3f0a3e-9605-4756-bd00-43e32313aac8 Flooring39 m² Tenureother ownership Construction typemixed Property conditionvery good condition more information"
           },
           {
-            "url": "https://www.rsgroup.cz/",
-            "title": "RS Group",
-            "snippet": "Kontakt Kanceláře společnosti: RS Group investments a.s. Košířská brána Plzeňská 1348/95, 150 00, Praha 5 – Smíchov Sídlo: Jeremiášova 2722/2a, 150 00, Praha 5 IČ: 09262253 (+420) 257 314 216 info@rsgroup.cz PRO MÉDIA Zajímá vás naše společnost, chtěli byste vědět něco víc o naší činnosti a našich projektech ..."
+            "url": "https://ceskadata.cz/10676074",
+            "title": "SIBRINA property s.r.o., Praha – majitelé a vedení, IČO 10676074",
+            "snippet": "SIBRINA property s.r.o. (IČO 10676074): společnost s ručením omezeným v Praze, vznik 2021, 1 - 5 zaměstnanců. Pronájem a správa vlastních nebo pronajatých nemovitostí. Vedení a vlastníci, postavení v oboru a konkurence."
           },
           {
-            "url": "https://www.cybo.com/CZ-biz/a-t-r-i-u-m-s-r-o-vzorový-dům-tendence",
-            "title": "A T R I U M, s. r. o. vzorový dům TENDENCE - Kunratická 904 ...",
-            "snippet": "Log Home Builder Building Firm Construction of buildings 0Like Add Photos Write Review Edit Hours Every day10:00 AM – 6:00 PM Phone 261 090 105 Email info@proclient.cz Website vzorovydumpraha.cz +1 Appointments vzorovydumpraha.cz/kontakt Address Kunratická 904, 252 43 Průhonice, Czechia City: Průhonice Neighborhood: Pr"
+            "url": "https://www.sreality.cz/en/project-detail/slunecne-terasy-reporyje/40347",
+            "title": "Slunečné terasy Řeporyje Jáchymovská, Praha - Sreality.cz",
+            "snippet": "1 property in the current offer of properties in the development project Slunečné terasy Řeporyje The largest offer of real estate in the Czech Republic (109,440 estates) with search on the map and filtering with dozens of parameters"
           },
           {
             "url": "https://www.skanska.com/cz/cs",
@@ -15294,44 +15241,14 @@
             "snippet": "Zaměřujeme se na generální dodávky staveb a komplexní development projektů. Patříme k předním stavebním společnostem působícím v České republice a na Slovensku."
           },
           {
-            "url": "https://www.sreality.cz/en/project-detail/slunecne-terasy-reporyje/40157",
-            "title": "Slunečné terasy Řeporyje • Sreality.cz",
-            "snippet": "3 properties in the current offer of properties in the development project Slunečné terasy Řeporyje The largest offer of real estate in the Czech Republic (111,046 estates) with search on the map and filtering with dozens of parameters"
+            "url": "https://www.hays.cz/",
+            "title": "Pracovní příležitosti v České republice | Personální agentura ...",
+            "snippet": "Jste připraveni získat novou, lepší práci? Nabízíme příležitosti na trvalý i dočasný pracovní poměr nebo na kontrakt po celé České republice. Využijte zkušeností a podpory našich odborných."
           },
           {
-            "url": "https://cs.wikipedia.org/wiki/Úřad_práce_České_republiky",
-            "title": "Úřad práce České republiky – Wikipedie",
-            "snippet": "Organizační strukturu Úřadu práce České republiky tvoří Generální ředitelství jakožto centrální řídicí orgán, pod které spadá systém odborných odborů, samostatných oddělení, specializovaných pracovišť a kompletní pobočková síť zahrnující ředitelství krajských poboček a jednotlivá kontaktní pracoviště v regionech."
-          },
-          {
-            "url": "https://zakazky.epoptavka.cz/",
-            "title": "Poptávky od veřejných subjektů | ePoptávka.cz",
-            "snippet": "Poptávky od veřejných subjektů FAQ Poptávky od veřejných subjektů jsou podlimitní veřejné zakázky a veřejné zakázky malého rozsahu. Vypisují je veřejné subjekty a subjekty státní správy z ČR – krajské a obecní úřady, státní školská zařízení i další instituce."
-          },
-          {
-            "url": "https://www.epoptavka.cz/",
-            "title": "Poptávky a zakázky | ePoptávka.cz",
-            "snippet": "Hledáte toho nejvhodnějšího řemeslníka, dodavatele anebo firmu ve vaší lokalitě? Díky největšímu poptávkovému systému nebude mít nouzi o zakázky a to, ať jste zedník, stavař, podnikatel anebo státní firma."
-          },
-          {
-            "url": "https://www.varez.cz/",
-            "title": "Povrchová úprava kovů | VAREZ s.r.o. Praha",
-            "snippet": "O nás Firma Varez vznikla v roce 1990 jako sdružení živnostníků. V roce 1995 došlo z důvodů dalšího, samozřejmého rozvoje firmy k založení společnosti s ručením omezeným pod názvem VAREZ s. r. o. Postupně si nově vzniklá firma rozšířila svůj strojní a technologický park tak, aby byla připravena technicky pokrýt stále n"
-          },
-          {
-            "url": "https://trziste.epoptavka.cz/",
-            "title": "Tržiště | ePoptávka.cz",
-            "snippet": "Hledáte toho nejvhodnějšího řemeslníka, dodavatele anebo firmu ve vaší lokalitě? Díky největšímu poptávkovému systému nebude mít nouzi o zakázky a to, ať jste zedník, stavař, podnikatel anebo státní firma."
-          },
-          {
-            "url": "https://www.poptavky.cz/",
-            "title": "Monitoring obchodních příležitostí v ČR • Poptavky.cz",
-            "snippet": "Moderní pojetí služby Platíte vždy až za jednotlivou realizaci zakázky, žádné jiné poplatky nejsou potřeba."
-          },
-          {
-            "url": "https://poptavky.epoptavka.cz/",
-            "title": "Databáze poptávek",
-            "snippet": "Největší databáze obchodních příležitostí v ČR. Najděte poptávky, které pomohou v růstu Vašemu podnikání."
+            "url": "https://smlouvy.gov.cz/smlouva/soubor/222753/obj_825-2016.pdf",
+            "title": "OBJEDNÁVKA : 825 /16 - 0 -VU - Registr smluv",
+            "snippet": "0 - VUS Tomáš Majer Ke mlýnu 10 Praha-Újezd IČO: 71141162"
           }
         ],
         "errors": [
@@ -15349,26 +15266,28 @@
             ]
           },
           {
-            "url": "https://www.realcity.cz/en/property/to-rent-commercial-praha-8-rohanske-nabrezi-4431493",
+            "url": "https://www.cybo.com/CZ-biz/mct-rr",
             "result": "unreachable",
             "reason": "HTTP_403"
           },
           {
-            "url": "https://ceskadata.cz/09765221",
+            "url": "https://www.realcity.cz/en/property/to-rent-commercial-praha-k-cervenemu-dvoru-4434274",
             "result": "unreachable",
-            "reason": "HTTP_503"
+            "reason": "HTTP_403"
           },
           {
-            "url": "https://www.rsgroup.cz/",
+            "url": "https://ceskadata.cz/10676074",
             "result": "ambiguous",
             "evidence": [
               "Prague mentioned on website"
             ]
           },
           {
-            "url": "https://www.cybo.com/CZ-biz/a-t-r-i-u-m-s-r-o-vzorový-dům-tendence",
-            "result": "unreachable",
-            "reason": "HTTP_403"
+            "url": "https://www.sreality.cz/en/project-detail/slunecne-terasy-reporyje/40347",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
           },
           {
             "url": "https://www.skanska.com/cz/cs",
@@ -15385,18 +15304,14 @@
             ]
           },
           {
-            "url": "https://www.sreality.cz/en/project-detail/slunecne-terasy-reporyje/40157",
+            "url": "https://www.hays.cz/",
             "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
+            "evidence": []
           },
           {
-            "url": "https://zakazky.epoptavka.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
+            "url": "https://smlouvy.gov.cz/smlouva/soubor/222753/obj_825-2016.pdf",
+            "result": "unreachable",
+            "reason": "not_html"
           }
         ],
         "no_website_proven": false
@@ -15460,13 +15375,13 @@
         ]
       },
       "candidate_search_sources": [
-        "https://www.realcity.cz/en/property/to-rent-commercial-praha-8-rohanske-nabrezi-4431493",
-        "https://ceskadata.cz/09765221",
-        "https://www.rsgroup.cz/",
-        "https://www.cybo.com/CZ-biz/a-t-r-i-u-m-s-r-o-vzorový-dům-tendence",
+        "https://www.cybo.com/CZ-biz/mct-rr",
+        "https://www.realcity.cz/en/property/to-rent-commercial-praha-k-cervenemu-dvoru-4434274",
+        "https://ceskadata.cz/10676074",
+        "https://www.sreality.cz/en/project-detail/slunecne-terasy-reporyje/40347",
         "https://www.skanska.com/cz/cs",
         "https://vces.cz/",
-        "https://www.sreality.cz/en/project-detail/slunecne-terasy-reporyje/40157"
+        "https://www.hays.cz/"
       ],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
@@ -17061,19 +16976,55 @@
     "manual-jan-kazimour-architects": {
       "lead_id": "manual-jan-kazimour-architects",
       "name": "KAZIMOUR ARCHITEKTI — Ing. arch. Jan Kazimour",
-      "checked_at": "2026-11-20",
+      "checked_at": "2026-12-04",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
-        "status": "search_unavailable",
+        "status": "partial_search",
         "queries": [
           "\"KAZIMOUR ARCHITEKTI — Ing. arch. Jan Kazimour\" IČO 76291499 web",
           "\"KAZIMOUR ARCHITEKTI — Ing. arch. Jan Kazimour\" Praha Construction & property kontakt",
           "\"KAZIMOUR ARCHITEKTI — Ing. arch. Jan Kazimour\" \"Čajkovského 492/35\" web",
           "\"KAZIMOUR ARCHITEKTI — Ing. arch. Jan Kazimour\" Praha služby reference poptávka"
         ],
-        "successful_queries": 0,
-        "candidates": [],
+        "successful_queries": 1,
+        "candidates": [
+          {
+            "url": "https://rejstrik.penize.cz/jan-zak",
+            "title": "Jan Žák, Ján Žák - Obchodní rejstřík | Peníze.cz",
+            "snippet": "Jan Žák, Ján Žák výpis firem z Obchodního rejstříku, IČO firmy, adresa sídla firmy, pozice ve firmě, související firmy, vztahy ve firmách."
+          },
+          {
+            "url": "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+            "title": "Two-bedroom Apartment, 113 m², Praha 6, Na Petynce",
+            "snippet": "This spacious 3-room apartment with a kitchenette, measuring 113 m², plus two 12 m² terraces, is located on the second-to-top floor of the Kajetánka residential development in Břevnov, Prague 6. Its position makes it one of the best apartments in the entire development."
+          },
+          {
+            "url": "https://www.limoreal.sk/pleasure/oru",
+            "title": "U.S. Embassy Bratislava, Autor na U.S. Embassy in Slovakia ...",
+            "snippet": "Francouzský švindl svobody : Francouzská revoluce a veřejné mínění v českých zemích. Praha : Argo, , p. In PAVLÍČEK, Tomáš — PÍŠA, Peter — WÖGERBAUER, Michael eds. Nebezpečná literatura? Brno : Host, , p. Sociálne a kultúrne dejiny uhorského snemu v Social and cultural history of the Hungarian Parliament in the 18th .."
+          },
+          {
+            "url": "https://vces.cz/",
+            "title": "Skupina VCES",
+            "snippet": "Zaměřujeme se na generální dodávky staveb a komplexní development projektů. Patříme k předním stavebním společnostem působícím v České republice a na Slovensku."
+          },
+          {
+            "url": "https://www.skanska.com/cz/cs",
+            "title": "Skanska v České republice",
+            "snippet": "Skanska je jedna z největších stavebních a developerských společností na světě."
+          },
+          {
+            "url": "https://github.com/nextcloud/passman/blob/master/js/vendor/zxcvbn/zxcvbn.js.map",
+            "title": "passman/js/vendor/zxcvbn/zxcvbn.js.map at master · nextcloud ...",
+            "snippet": "🔐 Open source password manager with Nextcloud integration - nextcloud/passman"
+          },
+          {
+            "url": "https://cdn-media.empowertribe.com/8118fc33cca643768bd3b055ca47206e/8848157507614.pdf",
+            "title": "TPA_TPZ Series QSG",
+            "snippet": "Important Safety Instructions Terminals marked with this symbol carry electrical current of suffi cient magnitude to constitute risk of electric shock. Use only high-quality commercially-available speaker cables with plugs pre-installed. All other installation or modifi cation should be performed only by qualifi ed per"
+          }
+        ],
         "errors": [
           "DDGSException: No results found.",
           "DDGSException: No results found.",
@@ -17086,6 +17037,40 @@
             "url": "https://www.kazimour.com/",
             "result": "unreachable",
             "reason": "SSLError"
+          },
+          {
+            "url": "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.limoreal.sk/pleasure/oru",
+            "result": "ambiguous",
+            "evidence": []
+          },
+          {
+            "url": "https://vces.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.skanska.com/cz/cs",
+            "result": "unreachable",
+            "reason": "ReadTimeout"
+          },
+          {
+            "url": "https://github.com/nextcloud/passman/blob/master/js/vendor/zxcvbn/zxcvbn.js.map",
+            "result": "ambiguous",
+            "evidence": []
+          },
+          {
+            "url": "https://cdn-media.empowertribe.com/8118fc33cca643768bd3b055ca47206e/8848157507614.pdf",
+            "result": "unreachable",
+            "reason": "not_html"
           }
         ],
         "no_website_proven": false
@@ -17139,7 +17124,15 @@
           "Screenshots and DOM observations are not a human/AI aesthetic design review."
         ]
       },
-      "candidate_search_sources": [],
+      "candidate_search_sources": [
+        "https://rejstrik.penize.cz/jan-zak",
+        "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+        "https://www.limoreal.sk/pleasure/oru",
+        "https://vces.cz/",
+        "https://www.skanska.com/cz/cs",
+        "https://github.com/nextcloud/passman/blob/master/js/vendor/zxcvbn/zxcvbn.js.map",
+        "https://cdn-media.empowertribe.com/8118fc33cca643768bd3b055ca47206e/8848157507614.pdf"
+      ],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
       "contact_evidence": [],
@@ -79999,6 +79992,1886 @@
       "contact_method": "public_listing_not_owner_verified",
       "contact_evidence": [],
       "verified_site_public_contacts": {},
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30302145": {
+      "lead_id": "res-30302145",
+      "name": "Společenství vlastníků pro dům Smržových 1074",
+      "checked_at": "2026-12-04",
+      "engine_version": 8,
+      "state": "audited",
+      "discovery": {
+        "status": "searched",
+        "queries": [
+          "\"Společenství vlastníků pro dům Smržových 1074\" IČO 30302145 web",
+          "\"Společenství vlastníků pro dům Smržových 1074\" Praha Construction & property kontakt",
+          "\"Společenství vlastníků pro dům Smržových 1074\" \"Smržových 1074\" web",
+          "\"Společenství vlastníků pro dům Smržových 1074\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 2,
+        "candidates": [
+          {
+            "url": "https://rejstrik-firem.kurzy.cz/30302145/spolecenstvi-vlastniku-pro-dum-smrzovych-1074/",
+            "title": "Společenství vlastníků pro dům Smržových 1074 , Praha IČO ...",
+            "snippet": "Společenství vlastníků pro dům Smržových 1074 – obchodní rejstřík, aktuální výpis Datum vzniku a zápisu 25. listopad 2026 Spisová značka S 22993/MSPH Městský soud v Praze Obchodní firma Společenství vlastníků pro dům Smržových 1074 Sídlo Smržových 1074/2, Vysočany, 190 00 Praha Identifikační číslo 30302145 ..."
+          },
+          {
+            "url": "https://www.chytryrejstrik.cz/ico-30302145/spolecenstvi-vlastniku-pro-dum-smrzovych-1074",
+            "title": "Společenství vlastníků pro dům Smržových 1074 - registr SVJ",
+            "snippet": "Časté dotazy k SVJ Jaké má IČO Společenství vlastníků pro dům Smržových 1074 ? IČO SVJ je 30302145."
+          },
+          {
+            "url": "https://finstat.cz/30302145",
+            "title": "Společenství vlastníků pro dům Smržových 1074 - kategorie ...",
+            "snippet": "Přehled o Společenství vlastníků pro dům Smržových 1074, IČO 30302145: vznik, sídlo, NACE, právní forma, kategorie obratu, kategorie zaměstnanců a další."
+          },
+          {
+            "url": "https://finstat.cz/30302145/obchodni_rejstrik",
+            "title": "Společenství vlastníků pro dům Smržových 1074 - Obchodní ...",
+            "snippet": "Obchodní rejstřík pro Společenství vlastníků pro dům Smržových 1074, IČO 30302145: datum vzniku, základní kapitál, předměty podnikání, osoby ve firmě a další."
+          },
+          {
+            "url": "https://www.mesec.cz/rejstrik-firem/firma-spolecenstvi-vlastniku-pro-dum-smrzovych-1074-30302145",
+            "title": "Společenství vlastníků pro dům Smržových 1074, IČO (30302145 ...",
+            "snippet": "Najdete zde informace o Společenství vlastníků pro dům Smržových 1074. Výpis dat z živnostenského i obchodního rejstříku a ze statistického úřadu"
+          },
+          {
+            "url": "https://www.podnikani.cz/30302145/spolecenstvi-vlastniku-pro-dum-smrzovych-1074/",
+            "title": "Společenství vlastníků pro dům Smržových 1074 - obchodní ...",
+            "snippet": "Vizuální obchodní rejstřík, společnost zapsaná obchodním rejstříku Společenství vlastníků pro dům Smržových 1074 Smržových 1074/2, Vysočany (Praha 9), 190 00 Praha , IČO: 30302145, Právní forma: Společen.vlast.jednot."
+          },
+          {
+            "url": "https://fakturujzdarma.cz/osoba/80272182-fb22-4a5b-9f60-64bb4f3c8d83-martina-zelenkova",
+            "title": "Martina Zelenková (nar. 1968) — statutární orgán ve firmě ...",
+            "snippet": "Firma Společenství vlastníků pro dům Smržových 1074 (IČO 30302145) sídlí v obci Praha 9, v rejstříku je od roku 2026. Firma je aktivní, bez probíhající insolvence, není plátce DPH."
+          },
+          {
+            "url": "https://www.spravanemovitosti24.cz/",
+            "title": "Kompletní správa nemovitostí",
+            "snippet": "Kompletní správa nemovitostí pro společenství vlastníků, bytová družstva, fyzické a právnické osoby."
+          }
+        ],
+        "errors": [
+          "DDGSException: No results found.",
+          "DDGSException: No results found."
+        ],
+        "public_site_contacts": {
+          "emails": [],
+          "phones": [],
+          "source": "https://www.chytryrejstrik.cz/ico-30302145/spolecenstvi-vlastniku-pro-dum-smrzovych-1074",
+          "evidence": "Explicit mailto/tel links on identity-matched business website"
+        },
+        "contact_matches": [],
+        "website": "https://www.chytryrejstrik.cz/ico-30302145/spolecenstvi-vlastniku-pro-dum-smrzovych-1074",
+        "state": "VERIFIED_WEBSITE",
+        "identity": [
+          "Matching IČO on website",
+          "Matching business name on website",
+          "Matching Prague street address on website",
+          "Prague mentioned on website"
+        ],
+        "examined": [
+          {
+            "url": "https://www.chytryrejstrik.cz/ico-30302145/spolecenstvi-vlastniku-pro-dum-smrzovych-1074",
+            "result": "identity_match",
+            "evidence": [
+              "Matching IČO on website",
+              "Matching business name on website",
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30302145",
+        "legal_name": "Společenství vlastníků pro dům Smržových 1074",
+        "registered_at": "2026-11-25",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302145",
+        "decision_maker": {
+          "name": "JIŘÍ PELNÁŘ",
+          "role": "předseda výboru",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302145",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "contact_verified": false,
+        "statutory_members": [
+          {
+            "name": "JIŘÍ PELNÁŘ",
+            "role": "předseda výboru",
+            "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302145",
+            "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+          },
+          {
+            "name": "MARTINA ZELENKOVÁ",
+            "role": "člen výboru",
+            "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302145",
+            "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+          },
+          {
+            "name": "TOMÁŠ BĚLOHRADSKÝ",
+            "role": "člen výboru",
+            "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302145",
+            "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+          }
+        ]
+      },
+      "audit": {
+        "state": "observed",
+        "checked_at": "2026-12-04",
+        "website": "https://www.chytryrejstrik.cz/ico-30302145/spolecenstvi-vlastniku-pro-dum-smrzovych-1074",
+        "devices": {
+          "desktop": {
+            "title": "Společenství vlastníků pro dům Smržových 1074 - registr SVJ",
+            "description": "Společenství vlastníků pro dům Smržových 1074 Sídlo Praha. IČO: 30302145. Rejstřík firem. Rok založení 2026. Rizikové signály SVJ. ",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 159,
+            "small_text_elements": 1,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 44,
+            "contact_action": false,
+            "form_count": 1,
+            "booking_links": 0,
+            "http_status": 200
+          },
+          "navigation_errors": [],
+          "mobile": {
+            "title": "Společenství vlastníků pro dům Smržových 1074 - registr SVJ",
+            "description": "Společenství vlastníků pro dům Smržových 1074 Sídlo Praha. IČO: 30302145. Rejstřík firem. Rok založení 2026. Rizikové signály SVJ. ",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 122,
+            "small_text_elements": 7,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 44,
+            "contact_action": false,
+            "form_count": 1,
+            "booking_links": 0,
+            "http_status": 200
+          }
+        },
+        "transport": {
+          "state": "https_available",
+          "http_url": null,
+          "observed_url": "https://www.chytryrejstrik.cz/ico-30302145/spolecenstvi-vlastniku-pro-dum-smrzovych-1074"
+        },
+        "objective_issues": [],
+        "screenshots": "Attached as private GitHub Actions run artifact (browser screenshots).",
+        "visual_design_review": "human_review_required",
+        "website_score": null
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302145",
+          "date": "2026-11-25",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "Společenství vlastníků pro dům Smržových 1074 — research dossier",
+        "facts": [
+          "The business is listed at Smržových 1074, Praha, 19000.",
+          "An independently identity-matched business website was found: https://www.chytryrejstrik.cz/ico-30302145/spolecenstvi-vlastniku-pro-dum-smrzovych-1074.",
+          "ARES confirms registration for IČO 30302145 dated 2026-11-25."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Review existing website with the owner and establish a real unmet conversion goal before proposing a redesign.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302145",
+            "date": "2026-11-25",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30302145",
+          "https://www.chytryrejstrik.cz/ico-30302145/spolecenstvi-vlastniku-pro-dum-smrzovych-1074"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": {
+          "name": "JIŘÍ PELNÁŘ",
+          "role": "předseda výboru",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302145",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://rejstrik-firem.kurzy.cz/30302145/spolecenstvi-vlastniku-pro-dum-smrzovych-1074/",
+        "https://www.chytryrejstrik.cz/ico-30302145/spolecenstvi-vlastniku-pro-dum-smrzovych-1074",
+        "https://finstat.cz/30302145",
+        "https://finstat.cz/30302145/obchodni_rejstrik",
+        "https://www.mesec.cz/rejstrik-firem/firma-spolecenstvi-vlastniku-pro-dum-smrzovych-1074-30302145",
+        "https://www.podnikani.cz/30302145/spolecenstvi-vlastniku-pro-dum-smrzovych-1074/",
+        "https://fakturujzdarma.cz/osoba/80272182-fb22-4a5b-9f60-64bb4f3c8d83-martina-zelenkova"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {
+        "emails": [],
+        "phones": [],
+        "source": "https://www.chytryrejstrik.cz/ico-30302145/spolecenstvi-vlastniku-pro-dum-smrzovych-1074",
+        "evidence": "Explicit mailto/tel links on identity-matched business website"
+      },
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30302587": {
+      "lead_id": "res-30302587",
+      "name": "Zirvanta s.r.o.",
+      "checked_at": "2026-12-04",
+      "engine_version": 8,
+      "state": "researched",
+      "discovery": {
+        "status": "searched",
+        "queries": [
+          "\"Zirvanta s.r.o.\" IČO 30302587 web",
+          "\"Zirvanta s.r.o.\" Praha Construction & property kontakt",
+          "\"Zirvanta s.r.o.\" \"Kaprova 42\" web",
+          "\"Zirvanta s.r.o.\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 2,
+        "candidates": [
+          {
+            "url": "https://www.findglocal.com/CZ/Praha/109593551189001/Sídlo-bez-limitu-Praha",
+            "title": "Sídlo bez limitu Praha, Kaprova 42/14, Staré Město, Praha",
+            "snippet": "Apr 21, 2026 · Telefon +420608067888 Web https://sidlobezlimitu.cz/ Adresa Kaprova 42/14, Staré Město Praha 11000"
+          },
+          {
+            "url": "https://fakturujzdarma.cz/firma/30193915-willow-support-s-r-o",
+            "title": "Willow Support s.r.o., Praha 1 (IČO 30193915) — jednatel ...",
+            "snippet": "Willow Support s.r.o., IČO 30193915. Aktivní firma, bez probíhající insolvence. Společnost s ručením omezeným. Sídlo: Kaprova 42/14, 110 00 Praha 1, Česká republika. Statutární zástupce: Svetlana Brodová. Základní kapitál 1 000 Kč. Vystavte této firmě fakturu zdarma online."
+          },
+          {
+            "url": "https://behindstage.com/obchodni-podminky",
+            "title": "Obchodní podmínky – Behindstage",
+            "snippet": "1. Předmět úpravy Podmínek 1.1 Tyto Podmínky společnosti Behind Stage s.r.o., sídlem Kaprova 42/14, Staré Město, 110 00 Praha 1, identifikační číslo 116 70 649, vedená u Městského soudu v Praze pod spisovou značkou C 352637 (dále jen „Behind Stage“) upravují práva a povinnosti mezi společností Behind Stage a třetími os"
+          },
+          {
+            "url": "https://en.firmy.cz/branches/13307718-softbot-s-r-o",
+            "title": "SOFTBOT, s.r.o. branches - Firmy.cz",
+            "snippet": "Are you looking for the nearest branches SOFTBOT, s.r.o. in your area? Firmy.cz will help you find what you are looking for - on a map with up-to-date verified contacts and client reviews."
+          },
+          {
+            "url": "https://www.cyklomaratontour.cz/",
+            "title": "Home - Cyklomaraton",
+            "snippet": "60 km DECATHLON CYKLOMARATON Hradec Králové 30 km krátký závod 30 km krátký závod + Gravel NN Kids Race MTB - dětské závody Trasy vedou z 60 % po zpevněných lesních a polních cestách, 38 % v terénu a 2 % asfalt. Výklad trati je v neděli 30.05. 2027 v 11.45 hodin v místě startu."
+          },
+          {
+            "url": "https://www.firmy.cz/detail/14108773-walkora-cz-praha-stare-mesto.html",
+            "title": "Walkora.cz (Praha, Staré Město), IČO 23928361, adresa a ...",
+            "snippet": "Aktuální ověřené informace: adresa, IČO, telefon a e-mail Walkora.cz, Praha, Staré Město. Telefon: 607 572 …"
+          },
+          {
+            "url": "https://stehovani-mravenec.cz/",
+            "title": "Levné stěhování Praha a okolí od 800,-Kč/hod. Stěhování ...",
+            "snippet": "Potřebujete spolehlivé stěhování v Praze? Hledám nejlevnější přestěhování? Stěhování Mravenec nabízí profesionální služby pro byty, domy i firmy již od roku 2010. Žádné skryté poplatky. Získejte cenovou nabídku zdarma!"
+          },
+          {
+            "url": "https://dodavatele.epoptavka.cz/",
+            "title": "Katalog dodavatelů | ePoptávka.cz",
+            "snippet": "Katalog dodavatelů ePoptávka.cz. Více než 265 000 dodavatelů. Firmy, živnostníci, řemeslnicí ze všech oblastí podnikání a koutů České republiky."
+          },
+          {
+            "url": "https://www.epoptavka.cz/",
+            "title": "Poptávky a zakázky | ePoptávka.cz",
+            "snippet": "Hledáte toho nejvhodnějšího řemeslníka, dodavatele anebo firmu ve vaší lokalitě? Díky největšímu poptávkovému systému nebude mít nouzi o zakázky a to, ať jste zedník, stavař, podnikatel anebo státní firma."
+          },
+          {
+            "url": "https://zakazky.epoptavka.cz/",
+            "title": "Poptávky od veřejných subjektů | ePoptávka.cz",
+            "snippet": "Poptávky od veřejných subjektů FAQ Poptávky od veřejných subjektů jsou podlimitní veřejné zakázky a veřejné zakázky malého rozsahu. Vypisují je veřejné subjekty a subjekty státní správy z ČR – krajské a obecní úřady, státní školská zařízení i další instituce."
+          },
+          {
+            "url": "https://www.poptavky.cz/",
+            "title": "Monitoring obchodních příležitostí v ČR • Poptavky.cz",
+            "snippet": "Poptávka: mezistátní přeprava balíku, Praha - Frankfurt nad Odrou, 12 kg Doprava Doprava Kurýrní služby okres Praha 4. 12. 2026 (dnes)"
+          },
+          {
+            "url": "https://poptavky.epoptavka.cz/",
+            "title": "Databáze poptávek",
+            "snippet": "Poptávám: dodavatele potravinářského zboží – bílý cukr před 4 minutami Česká republika Potravinářství Firma Praha 1 zadáno 5 poptávek"
+          },
+          {
+            "url": "https://apsystem.cz/",
+            "title": "APsystem - Home - Specialista nejen na bytové domy",
+            "snippet": "Zajišťujeme služby pro bytové domy. Řešíme kamerové systémy, zvonkové systémy, přístupové systémy, LED osvětlení, Kabelové trasy, úklidové práce, telekomunikace, elektronické zabezpečovací systémy a rekonstrukce elektroinstalací."
+          },
+          {
+            "url": "https://jiva.cz/",
+            "title": "JIVA Jirák – Nerezová zařízení na míru od roku 1935",
+            "snippet": "JIVA Jirák – rodinná výroba z nerezu od roku 1935. Velkokuchyně, výdejní linky, vybavení nemocnic, městský mobiliář. Návrh, výroba ve Vestci u Prahy, montáž a servis."
+          }
+        ],
+        "errors": [
+          "DDGSException: No results found.",
+          "DDGSException: No results found."
+        ],
+        "state": "AMBIGUOUS",
+        "website": "",
+        "examined": [
+          {
+            "url": "https://www.findglocal.com/CZ/Praha/109593551189001/Sídlo-bez-limitu-Praha",
+            "result": "unreachable",
+            "reason": "HTTP_403"
+          },
+          {
+            "url": "https://fakturujzdarma.cz/firma/30193915-willow-support-s-r-o",
+            "result": "ambiguous",
+            "evidence": [
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://behindstage.com/obchodni-podminky",
+            "result": "ambiguous",
+            "evidence": [
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.cyklomaratontour.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://stehovani-mravenec.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://dodavatele.epoptavka.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.epoptavka.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://zakazky.epoptavka.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.poptavky.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30302587",
+        "legal_name": "Zirvanta s.r.o.",
+        "registered_at": "2026-11-25",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302587",
+        "decision_maker": {
+          "name": "PETR VYSKOČIL",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302587",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "contact_verified": false,
+        "statutory_members": [
+          {
+            "name": "PETR VYSKOČIL",
+            "role": "Jednatel",
+            "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302587",
+            "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+          }
+        ]
+      },
+      "audit": {
+        "state": "not_run",
+        "reason": "No independently verified company website"
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302587",
+          "date": "2026-11-25",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "Zirvanta s.r.o. — research dossier",
+        "facts": [
+          "The business is listed at Kaprova 42, Praha, 11000.",
+          "Independent searches did not verify a standalone business website. This is NOT proof no website exists.",
+          "ARES confirms registration for IČO 30302587 dated 2026-11-25."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Confirm current official website and booking channel with the business before proposing a website.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302587",
+            "date": "2026-11-25",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30302587"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": {
+          "name": "PETR VYSKOČIL",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302587",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://www.findglocal.com/CZ/Praha/109593551189001/Sídlo-bez-limitu-Praha",
+        "https://fakturujzdarma.cz/firma/30193915-willow-support-s-r-o",
+        "https://behindstage.com/obchodni-podminky",
+        "https://en.firmy.cz/branches/13307718-softbot-s-r-o",
+        "https://www.cyklomaratontour.cz/",
+        "https://www.firmy.cz/detail/14108773-walkora-cz-praha-stare-mesto.html",
+        "https://stehovani-mravenec.cz/"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {},
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30302935": {
+      "lead_id": "res-30302935",
+      "name": "Kitty Katty Production s.r.o.",
+      "checked_at": "2026-12-04",
+      "engine_version": 8,
+      "state": "audited",
+      "discovery": {
+        "status": "searched",
+        "queries": [
+          "\"Kitty Katty Production s.r.o.\" IČO 30302935 web",
+          "\"Kitty Katty Production s.r.o.\" Praha Construction & property kontakt",
+          "\"Kitty Katty Production s.r.o.\" \"Bělehradská 858\" web",
+          "\"Kitty Katty Production s.r.o.\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 3,
+        "candidates": [
+          {
+            "url": "https://rejstrik-firem.kurzy.cz/30302935/kitty-katty-production-sro/",
+            "title": "Kitty Katty Production s.r.o. , Praha IČO 30302935 - Obchodní ...",
+            "snippet": "Kitty Katty Production s.r.o., Bělehradská, Praha, výpis z obchodního rejstříku - adresa sídla firmy, majitelé, vedení firmy, založení a vznik obchodní ..."
+          },
+          {
+            "url": "https://www.podnikani.cz/30302935/kitty-katty-production-sro/",
+            "title": "Kitty Katty Production s.r.o. - obchodní rejstřík ...",
+            "snippet": "Hledej Kitty Katty Production s.r.o. - obchodní rejstřík, vizualizace vztahů firem - obchodní rejstřík, vizualizace vztahů firem. * Vizuální obchodní rejstřík, společnost zapsaná obchodním rejstříku Kitty Katty Production s.r.o. Bělehradská 858/23, Vinohrady (Praha 2), 120 00 Praha , IČO: 30302935, Zákl. kapitál: 2000 "
+          },
+          {
+            "url": "https://rejstr.cz/30302935/kitty-katty-production",
+            "title": "Kitty Katty Production s.r.o., IČO 30302935 | rejstr.cz",
+            "snippet": "Kitty Katty Production s.r.o. (IČO 30302935) je aktivní společnost s ručením omezeným se sídlem Praha. V rejstříku od 25. 11. 2026."
+          },
+          {
+            "url": "https://www.chytryrejstrik.cz/ico-30302935/kitty-katty-production-s-r-o",
+            "title": "Kitty Katty Production s.r.o. - rizika, majitel, obchodní ...",
+            "snippet": "Kde sídlí Kitty Katty Production s.r.o. Sídlo firmy je Bělehradská 858, 12000 Praha."
+          },
+          {
+            "url": "https://www.mesec.cz/rejstrik-firem/firma-kitty-katty-production-s-r-o-30302935",
+            "title": "Kitty Katty Production s.r.o., IČO: (30302935), výpis z ...",
+            "snippet": "Najdete zde informace o Kitty Katty Production s.r.o.. Výpis dat z živnostenského i obchodního rejstříku a ze statistického úřadu"
+          },
+          {
+            "url": "https://rejstrik-firem.kurzy.cz/07720335/kitty-prague-sro/",
+            "title": "Kitty Prague s.r.o. , Praha IČO 07720335 - Obchodní rejstřík ...",
+            "snippet": "Jaký je kontakt na firmu Kitty Prague s.r.o.? Tel. 770 122 472. Další kontakty na firmu Kitty Prague s.r.o. Kitty Prague s.r.o. – obchodní rejstřík, aktuální výpis."
+          },
+          {
+            "url": "https://www.dnb.com/business-directory/company-profiles.kitty_prague_sro.95a38830932d56d11320c9b8ac36fd1a.html",
+            "title": "Kitty Prague s.r.o. Company Profile | Praha, Hlavní město ...",
+            "snippet": "Find company research, competitor information, contact details & financial data for Kitty Prague s.r.o. of Praha, Hlavní město Praha. Get the latest business insights from Dun & Bradstreet."
+          },
+          {
+            "url": "https://kittykatproduction.com/",
+            "title": "KITTYKATPRODUCTION.COM",
+            "snippet": "KITTYKATPRODUCTION.COM"
+          },
+          {
+            "url": "https://www.trikamon.cz/",
+            "title": "Kamenictví Praha, kamenické práce | TRIKAMON s.r.o.",
+            "snippet": "trikamon@trikamon.cz (+420) 605 274 957 Úvod O nás Naše služby Materiály Reference Fotogalerie Poptávka Kontakt"
+          },
+          {
+            "url": "https://zakazky.epoptavka.cz/",
+            "title": "Poptávky od veřejných subjektů | ePoptávka.cz",
+            "snippet": "Poptávky od veřejných subjektů FAQ Poptávky od veřejných subjektů jsou podlimitní veřejné zakázky a veřejné zakázky malého rozsahu. Vypisují je veřejné subjekty a subjekty státní správy z ČR – krajské a obecní úřady, státní školská zařízení i další instituce."
+          },
+          {
+            "url": "https://www.epoptavka.cz/",
+            "title": "Poptávky a zakázky | ePoptávka.cz",
+            "snippet": "Hledáte toho nejvhodnějšího řemeslníka, dodavatele anebo firmu ve vaší lokalitě? Díky největšímu poptávkovému systému nebude mít nouzi o zakázky a to, ať jste zedník, stavař, podnikatel anebo státní firma."
+          },
+          {
+            "url": "https://www.poptavky.cz/",
+            "title": "Monitoring obchodních příležitostí v ČR • Poptavky.cz",
+            "snippet": "Poptávka: mezistátní přeprava balíku, Praha - Frankfurt nad Odrou, 12 kg Doprava Doprava Kurýrní služby okres Praha 4. 12. 2026 (dnes)"
+          },
+          {
+            "url": "https://apsystem.cz/",
+            "title": "APsystem - Home - Specialista nejen na bytové domy",
+            "snippet": "Zajišťujeme služby pro bytové domy. Řešíme kamerové systémy, zvonkové systémy, přístupové systémy, LED osvětlení, Kabelové trasy, úklidové práce, telekomunikace, elektronické zabezpečovací systémy a rekonstrukce elektroinstalací."
+          }
+        ],
+        "errors": [
+          "DDGSException: No results found."
+        ],
+        "public_site_contacts": {
+          "emails": [],
+          "phones": [],
+          "source": "https://rejstr.cz/30302935/kitty-katty-production",
+          "evidence": "Explicit mailto/tel links on identity-matched business website"
+        },
+        "contact_matches": [],
+        "website": "https://rejstr.cz/30302935/kitty-katty-production",
+        "state": "VERIFIED_WEBSITE",
+        "identity": [
+          "Matching IČO on website",
+          "Matching business name on website",
+          "Matching Prague street address on website",
+          "Prague mentioned on website"
+        ],
+        "examined": [
+          {
+            "url": "https://www.podnikani.cz/30302935/kitty-katty-production-sro/",
+            "result": "ambiguous",
+            "evidence": []
+          },
+          {
+            "url": "https://rejstr.cz/30302935/kitty-katty-production",
+            "result": "identity_match",
+            "evidence": [
+              "Matching IČO on website",
+              "Matching business name on website",
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30302935",
+        "legal_name": "Kitty Katty Production s.r.o.",
+        "registered_at": "2026-11-25",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302935",
+        "decision_maker": {
+          "name": "KATEŘINA TOMAŠCOVÁ",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302935",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "contact_verified": false,
+        "statutory_members": [
+          {
+            "name": "KATEŘINA TOMAŠCOVÁ",
+            "role": "Jednatel",
+            "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302935",
+            "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+          }
+        ]
+      },
+      "audit": {
+        "state": "observed",
+        "checked_at": "2026-12-04",
+        "website": "https://rejstr.cz/30302935/kitty-katty-production",
+        "devices": {
+          "desktop": {
+            "title": "Kitty Katty Production s.r.o., IČO 30302935 | rejstr.cz",
+            "description": "Kitty Katty Production s.r.o. (IČO 30302935) je aktivní společnost s ručením omezeným se sídlem Praha. V rejstříku od 25. 11. 2026.",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 99,
+            "small_text_elements": 2,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 13,
+            "contact_action": false,
+            "form_count": 1,
+            "booking_links": 0,
+            "http_status": 200
+          },
+          "navigation_errors": [],
+          "mobile": {
+            "title": "Kitty Katty Production s.r.o., IČO 30302935 | rejstr.cz",
+            "description": "Kitty Katty Production s.r.o. (IČO 30302935) je aktivní společnost s ručením omezeným se sídlem Praha. V rejstříku od 25. 11. 2026.",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 99,
+            "small_text_elements": 1,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 13,
+            "contact_action": false,
+            "form_count": 1,
+            "booking_links": 0,
+            "http_status": 200
+          }
+        },
+        "transport": {
+          "state": "https_available",
+          "http_url": null,
+          "observed_url": "https://rejstr.cz/30302935/kitty-katty-production"
+        },
+        "objective_issues": [],
+        "screenshots": "Attached as private GitHub Actions run artifact (browser screenshots).",
+        "visual_design_review": "human_review_required",
+        "website_score": null
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302935",
+          "date": "2026-11-25",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "Kitty Katty Production s.r.o. — research dossier",
+        "facts": [
+          "The business is listed at Bělehradská 858, Praha, 12000.",
+          "An independently identity-matched business website was found: https://rejstr.cz/30302935/kitty-katty-production.",
+          "ARES confirms registration for IČO 30302935 dated 2026-11-25."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Review existing website with the owner and establish a real unmet conversion goal before proposing a redesign.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302935",
+            "date": "2026-11-25",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30302935",
+          "https://rejstr.cz/30302935/kitty-katty-production"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": {
+          "name": "KATEŘINA TOMAŠCOVÁ",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302935",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://rejstrik-firem.kurzy.cz/30302935/kitty-katty-production-sro/",
+        "https://www.podnikani.cz/30302935/kitty-katty-production-sro/",
+        "https://rejstr.cz/30302935/kitty-katty-production",
+        "https://www.chytryrejstrik.cz/ico-30302935/kitty-katty-production-s-r-o",
+        "https://www.mesec.cz/rejstrik-firem/firma-kitty-katty-production-s-r-o-30302935",
+        "https://rejstrik-firem.kurzy.cz/07720335/kitty-prague-sro/",
+        "https://www.dnb.com/business-directory/company-profiles.kitty_prague_sro.95a38830932d56d11320c9b8ac36fd1a.html"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {
+        "emails": [],
+        "phones": [],
+        "source": "https://rejstr.cz/30302935/kitty-katty-production",
+        "evidence": "Explicit mailto/tel links on identity-matched business website"
+      },
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30302951": {
+      "lead_id": "res-30302951",
+      "name": "Dmytro Boichuk",
+      "checked_at": "2026-12-04",
+      "engine_version": 8,
+      "state": "audited",
+      "discovery": {
+        "status": "partial_search",
+        "queries": [
+          "\"Dmytro Boichuk\" IČO 30302951 web",
+          "\"Dmytro Boichuk\" Praha Construction & property kontakt",
+          "\"Dmytro Boichuk\" \"Sekaninova 1668\" web",
+          "\"Dmytro Boichuk\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 1,
+        "candidates": [
+          {
+            "url": "https://www.mesec.cz/rejstrik-firem/firma-dmytro-boichuk-30302951",
+            "title": "Dmytro Boichuk, IČO: (30302951), výpis z rejstříků firem a ...",
+            "snippet": "Najdete zde informace o Dmytro Boichuk. Výpis dat z živnostenského i obchodního rejstříku a ze statistického úřadu"
+          }
+        ],
+        "errors": [
+          "DDGSException: No results found.",
+          "DDGSException: No results found.",
+          "DDGSException: No results found."
+        ],
+        "public_site_contacts": {
+          "emails": [
+            "info@iinfo.cz"
+          ],
+          "phones": [],
+          "source": "https://www.mesec.cz/rejstrik-firem/firma-dmytro-boichuk-30302951",
+          "evidence": "Explicit mailto/tel links on identity-matched business website"
+        },
+        "contact_matches": [],
+        "website": "https://www.mesec.cz/rejstrik-firem/firma-dmytro-boichuk-30302951",
+        "state": "VERIFIED_WEBSITE",
+        "identity": [
+          "Matching IČO on website",
+          "Matching business name on website",
+          "Matching Prague street address on website",
+          "Prague mentioned on website"
+        ],
+        "examined": [
+          {
+            "url": "https://www.mesec.cz/rejstrik-firem/firma-dmytro-boichuk-30302951",
+            "result": "identity_match",
+            "evidence": [
+              "Matching IČO on website",
+              "Matching business name on website",
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30302951",
+        "legal_name": "Dmytro Boichuk",
+        "registered_at": "2026-11-25",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302951",
+        "decision_maker": {
+          "name": "Dmytro Boichuk",
+          "role": "Registered sole trader",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302951",
+          "verified_scope": "Registered operator; purchasing authority unverified"
+        },
+        "contact_verified": false,
+        "statutory_members": [],
+        "director_lookup_status": "HTTPError"
+      },
+      "audit": {
+        "state": "observed",
+        "checked_at": "2026-12-04",
+        "website": "https://www.mesec.cz/rejstrik-firem/firma-dmytro-boichuk-30302951",
+        "devices": {
+          "desktop": {
+            "title": "Dmytro Boichuk, IČO: (30302951), výpis z rejstříků firem a OSVČ - Firmy.euro.cz",
+            "description": "Najdete zde informace o Dmytro Boichuk. Výpis dat z živnostenského i obchodního rejstříku a ze statistického úřadu",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 95,
+            "small_text_elements": 0,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 9,
+            "contact_action": true,
+            "form_count": 0,
+            "booking_links": 0,
+            "http_status": 200
+          },
+          "navigation_errors": [],
+          "mobile": {
+            "title": "Dmytro Boichuk, IČO: (30302951), výpis z rejstříků firem a OSVČ - Firmy.euro.cz",
+            "description": "Najdete zde informace o Dmytro Boichuk. Výpis dat z živnostenského i obchodního rejstříku a ze statistického úřadu",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 90,
+            "small_text_elements": 0,
+            "broken_images": 0,
+            "images_missing_alt": 2,
+            "images_count": 11,
+            "contact_action": true,
+            "form_count": 0,
+            "booking_links": 0,
+            "http_status": 200
+          }
+        },
+        "transport": {
+          "state": "https_available",
+          "http_url": null,
+          "observed_url": "https://www.mesec.cz/rejstrik-firem/firma-dmytro-boichuk-30302951"
+        },
+        "objective_issues": [],
+        "screenshots": "Attached as private GitHub Actions run artifact (browser screenshots).",
+        "visual_design_review": "human_review_required",
+        "website_score": null
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302951",
+          "date": "2026-11-25",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "Dmytro Boichuk — research dossier",
+        "facts": [
+          "The business is listed at Sekaninova 1668, Praha, 12800.",
+          "An independently identity-matched business website was found: https://www.mesec.cz/rejstrik-firem/firma-dmytro-boichuk-30302951.",
+          "ARES confirms registration for IČO 30302951 dated 2026-11-25."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Review existing website with the owner and establish a real unmet conversion goal before proposing a redesign.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302951",
+            "date": "2026-11-25",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30302951",
+          "https://www.mesec.cz/rejstrik-firem/firma-dmytro-boichuk-30302951"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": {
+          "name": "Dmytro Boichuk",
+          "role": "Registered sole trader",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30302951",
+          "verified_scope": "Registered operator; purchasing authority unverified"
+        },
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://www.mesec.cz/rejstrik-firem/firma-dmytro-boichuk-30302951"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {
+        "emails": [
+          "info@iinfo.cz"
+        ],
+        "phones": [],
+        "source": "https://www.mesec.cz/rejstrik-firem/firma-dmytro-boichuk-30302951",
+        "evidence": "Explicit mailto/tel links on identity-matched business website"
+      },
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30303095": {
+      "lead_id": "res-30303095",
+      "name": "Creche Chodov s.r.o.",
+      "checked_at": "2026-12-04",
+      "engine_version": 8,
+      "state": "audited",
+      "discovery": {
+        "status": "searched",
+        "queries": [
+          "\"Creche Chodov s.r.o.\" IČO 30303095 web",
+          "\"Creche Chodov s.r.o.\" Praha Construction & property kontakt",
+          "\"Creche Chodov s.r.o.\" \"Pod Harfou 938\" web",
+          "\"Creche Chodov s.r.o.\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 3,
+        "candidates": [
+          {
+            "url": "https://www.podnikani.cz/30303095/creche-chodov-sro/",
+            "title": "Creche Chodov s.r.o. - obchodní rejstřík, vizualizace vztahů ...",
+            "snippet": "Vizuální obchodní rejstřík, společnost zapsaná obchodním rejstříku Creche Chodov s.r.o. Pod Harfou 938/60, Vysočany, 19000 Praha 9 , IČO: 30303095, Zákl. kapitál: 10000 Kč"
+          },
+          {
+            "url": "https://ceskadata.cz/30303095",
+            "title": "Creche Chodov s.r.o., Praha – majitelé a vedení, IČO 30303095",
+            "snippet": "Creche Chodov s.r.o. (IČO 30303095): společnost s ručením omezeným v Praze, vznik 2026. Pronájem a správa vlastních nebo pronajatých nemovitostí. Vedení a vlastníci, postavení v oboru a konkurence."
+          },
+          {
+            "url": "https://www.trademarkelite.com/wipo/trademark/trademark-detail/1172168/StaroPrazske",
+            "title": "StaroPrazske, A World Intellectual Property Organization ...",
+            "snippet": "The legal correspondent for StaroPrazske trademark is Mgr. Jitka Vejražková , Pod Harfou 938/58, CZ-190 00 Praha 9, Vysočany, CZECH REPUBLIC . The current status of the StaroPrazske filing is LIVE."
+          },
+          {
+            "url": "https://www.firmy.cz/Remesla-a-sluzby/Pujcovny/Provozovatele-vyhernich-automatu-a-videoloternich-terminalu/kraj-ustecky/litomerice/1929-steti",
+            "title": "Provozovatelé výherních automatů a videoloterních terminálů ...",
+            "snippet": "JALUS, a.s. Provozovatelé výherních automatů a videoloterních terminálů Pod Harfou 938/60, Praha, Vysočany"
+          },
+          {
+            "url": "https://www.databaze-ico.cz/subjekt/alfafit-decinska-distribucni-mlm-sro-praha-23913916",
+            "title": "AlfaFIT děčínská distribuční MLM s.r.o. – IČO 23913916, Praha",
+            "snippet": "Nov 22, 2025 · AlfaFIT děčínská distribuční MLM s.r.o. působí od roku 2025 v Praze v oboru velkoobchod. 1 jednatel, 1 společník. V reportu i mapa vztahů."
+          },
+          {
+            "url": "https://www.dnesniobed.cz/restaurace-hospoda/obec=Praha-9",
+            "title": "Restaurace PRAHA 9 | DnešníOběd.cz",
+            "snippet": "Vyberte si restauraci a oběd ve Vaší oblíbené lokalitě PRAHA 9"
+          },
+          {
+            "url": "https://www.eurobydleni.cz/prodej-zarizeneho-bytu-2kk-18-m2-chytra-domacnost-praha-9-vysocany/detail/10231277/",
+            "title": "Prodej bytu 1+kk Praha 9, Vysočany za pěkných 6 025 800 Kč s ...",
+            "snippet": "Prohlédněte si pěkný byt 1+kk v lokalitě Praha 9, Vysočany . Velikost bytu 1+kk je 17 m2 s cenou 6 025 800 Kč ️. Vyberte si tuto nemovitost případně navštivte i jiné byty 1+kk v Praha 9, Vysočany ⭐. Pozitivní přednosti bytu 1+kk jsou , stav je uveden jako po rekonstrukci, osobní vlastnictví, umístěný v lokalitě, kde je"
+          },
+          {
+            "url": "https://dodavatele.epoptavka.cz/",
+            "title": "Katalog dodavatelů | ePoptávka.cz",
+            "snippet": "Katalog dodavatelů ePoptávka.cz. Více než 265 000 dodavatelů. Firmy, živnostníci, řemeslnicí ze všech oblastí podnikání a koutů České republiky."
+          },
+          {
+            "url": "https://www.epoptavka.cz/",
+            "title": "Poptávky a zakázky | ePoptávka.cz",
+            "snippet": "Hledáte toho nejvhodnějšího řemeslníka, dodavatele anebo firmu ve vaší lokalitě? Díky největšímu poptávkovému systému nebude mít nouzi o zakázky a to, ať jste zedník, stavař, podnikatel anebo státní firma."
+          },
+          {
+            "url": "https://zakazky.epoptavka.cz/",
+            "title": "Poptávky od veřejných subjektů | ePoptávka.cz",
+            "snippet": "Poptávky od veřejných subjektů FAQ Poptávky od veřejných subjektů jsou podlimitní veřejné zakázky a veřejné zakázky malého rozsahu. Vypisují je veřejné subjekty a subjekty státní správy z ČR – krajské a obecní úřady, státní školská zařízení i další instituce."
+          },
+          {
+            "url": "https://www.poptavky.cz/",
+            "title": "Monitoring obchodních příležitostí v ČR • Poptavky.cz",
+            "snippet": "Poptávka: mezistátní přeprava balíku, Praha - Frankfurt nad Odrou, 12 kg Doprava Doprava Kurýrní služby okres Praha 4. 12. 2026 (dnes)"
+          },
+          {
+            "url": "https://www.ceskehostesky.cz/",
+            "title": "České hostesky | Modelky a hostesky pro Vaše akce do 48h",
+            "snippet": "Profesionální agentura České modelky s.r.o. – zajistíme atraktivní hostesky a modelky pro Vaše obchodní, společenské a kulturní akce po celé ČR a SR. Databáze 22 000+ hostesek, odpověď do 2 hodin."
+          },
+          {
+            "url": "https://printprague.cz/",
+            "title": "Tiskárna PrintPrague.cz – tisk a reklamní výroba v Praze",
+            "snippet": "Tiskárna PrintPrague.cz v Praze. Tiskoviny, potisk textilu, polepy výloh a vozidel pro firmy. Kompletní výroba od jednoho spolehlivého dodavatele."
+          }
+        ],
+        "errors": [
+          "DDGSException: No results found."
+        ],
+        "public_site_contacts": {
+          "emails": [
+            "info@ceskadata.cz"
+          ],
+          "phones": [],
+          "source": "https://ceskadata.cz/30303095",
+          "evidence": "Explicit mailto/tel links on identity-matched business website"
+        },
+        "contact_matches": [],
+        "website": "https://ceskadata.cz/30303095",
+        "state": "VERIFIED_WEBSITE",
+        "identity": [
+          "Matching IČO on website",
+          "Matching business name on website",
+          "Matching Prague street address on website",
+          "Prague mentioned on website"
+        ],
+        "examined": [
+          {
+            "url": "https://www.podnikani.cz/30303095/creche-chodov-sro/",
+            "result": "ambiguous",
+            "evidence": []
+          },
+          {
+            "url": "https://ceskadata.cz/30303095",
+            "result": "identity_match",
+            "evidence": [
+              "Matching IČO on website",
+              "Matching business name on website",
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30303095",
+        "legal_name": "Creche Chodov s.r.o.",
+        "registered_at": "2026-11-25",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303095",
+        "decision_maker": {
+          "name": "MARTIN LIPŠ",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303095",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "contact_verified": false,
+        "statutory_members": [
+          {
+            "name": "MARTIN LIPŠ",
+            "role": "Jednatel",
+            "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303095",
+            "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+          }
+        ]
+      },
+      "audit": {
+        "state": "observed",
+        "checked_at": "2026-12-04",
+        "website": "https://ceskadata.cz/30303095",
+        "devices": {
+          "desktop": {
+            "title": "Creche Chodov s.r.o., Praha – majitelé a vedení, IČO 30303095",
+            "description": "Creche Chodov s.r.o. (IČO 30303095): společnost s ručením omezeným v Praze, vznik 2026. Pronájem a správa vlastních nebo pronajatých nemovitostí. Vedení a vlastníci, postavení v oboru a konkurence.",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 207,
+            "small_text_elements": 16,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 0,
+            "contact_action": true,
+            "form_count": 3,
+            "booking_links": 0,
+            "http_status": 200
+          },
+          "navigation_errors": [],
+          "mobile": {
+            "title": "Creche Chodov s.r.o., Praha – majitelé a vedení, IČO 30303095",
+            "description": "Creche Chodov s.r.o. (IČO 30303095): společnost s ručením omezeným v Praze, vznik 2026. Pronájem a správa vlastních nebo pronajatých nemovitostí. Vedení a vlastníci, postavení v oboru a konkurence.",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 163,
+            "small_text_elements": 9,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 0,
+            "contact_action": true,
+            "form_count": 3,
+            "booking_links": 0,
+            "http_status": 200
+          }
+        },
+        "transport": {
+          "state": "https_available",
+          "http_url": null,
+          "observed_url": "https://ceskadata.cz/30303095"
+        },
+        "objective_issues": [],
+        "screenshots": "Attached as private GitHub Actions run artifact (browser screenshots).",
+        "visual_design_review": "human_review_required",
+        "website_score": null
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303095",
+          "date": "2026-11-25",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "Creche Chodov s.r.o. — research dossier",
+        "facts": [
+          "The business is listed at Pod Harfou 938, Praha, 19000.",
+          "An independently identity-matched business website was found: https://ceskadata.cz/30303095.",
+          "ARES confirms registration for IČO 30303095 dated 2026-11-25."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Review existing website with the owner and establish a real unmet conversion goal before proposing a redesign.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303095",
+            "date": "2026-11-25",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30303095",
+          "https://ceskadata.cz/30303095"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": {
+          "name": "MARTIN LIPŠ",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303095",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://www.podnikani.cz/30303095/creche-chodov-sro/",
+        "https://ceskadata.cz/30303095",
+        "https://www.trademarkelite.com/wipo/trademark/trademark-detail/1172168/StaroPrazske",
+        "https://www.firmy.cz/Remesla-a-sluzby/Pujcovny/Provozovatele-vyhernich-automatu-a-videoloternich-terminalu/kraj-ustecky/litomerice/1929-steti",
+        "https://www.databaze-ico.cz/subjekt/alfafit-decinska-distribucni-mlm-sro-praha-23913916",
+        "https://www.dnesniobed.cz/restaurace-hospoda/obec=Praha-9",
+        "https://www.eurobydleni.cz/prodej-zarizeneho-bytu-2kk-18-m2-chytra-domacnost-praha-9-vysocany/detail/10231277/"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {
+        "emails": [
+          "info@ceskadata.cz"
+        ],
+        "phones": [],
+        "source": "https://ceskadata.cz/30303095",
+        "evidence": "Explicit mailto/tel links on identity-matched business website"
+      },
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30303192": {
+      "lead_id": "res-30303192",
+      "name": "Creche Černý Most s.r.o.",
+      "checked_at": "2026-12-04",
+      "engine_version": 8,
+      "state": "researched",
+      "discovery": {
+        "status": "partial_search",
+        "queries": [
+          "\"Creche Černý Most s.r.o.\" IČO 30303192 web",
+          "\"Creche Černý Most s.r.o.\" Praha Construction & property kontakt",
+          "\"Creche Černý Most s.r.o.\" \"Pod Harfou 938\" web",
+          "\"Creche Černý Most s.r.o.\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 1,
+        "candidates": [
+          {
+            "url": "https://www.epoptavka.cz/",
+            "title": "Poptávky a zakázky | ePoptávka.cz",
+            "snippet": "Hledáte toho nejvhodnějšího řemeslníka, dodavatele anebo firmu ve vaší lokalitě? Díky největšímu poptávkovému systému nebude mít nouzi o zakázky a to, ať jste zedník, stavař, podnikatel anebo státní firma."
+          },
+          {
+            "url": "https://www.krejchplus.cz/",
+            "title": "KREJCH PLUS | Úklidové služby a revize hasicích přístrojů",
+            "snippet": "KREJCH PLUS s.r.o. – profesionální úklidy SVJ, kanceláří, hal, obchodních prostor a domácností. Tepování a revize hasicích přístrojů v Kadani, Klášterci nad Ohří, Chomutově a Ústeckém kraji."
+          },
+          {
+            "url": "https://zakazky.epoptavka.cz/",
+            "title": "Poptávky od veřejných subjektů | ePoptávka.cz",
+            "snippet": "Poptávky od veřejných subjektů FAQ Poptávky od veřejných subjektů jsou podlimitní veřejné zakázky a veřejné zakázky malého rozsahu. Vypisují je veřejné subjekty a subjekty státní správy z ČR – krajské a obecní úřady, státní školská zařízení i další instituce."
+          },
+          {
+            "url": "https://www.poptavky.cz/",
+            "title": "Monitoring obchodních příležitostí v ČR • Poptavky.cz",
+            "snippet": "Poptávka: mezistátní přeprava balíku, Praha - Frankfurt nad Odrou, 12 kg Doprava Doprava Kurýrní služby okres Praha 4. 12. 2026 (dnes)"
+          },
+          {
+            "url": "https://apsystem.cz/",
+            "title": "APsystem - Home - Specialista nejen na bytové domy",
+            "snippet": "Zajišťujeme služby pro bytové domy. Řešíme kamerové systémy, zvonkové systémy, přístupové systémy, LED osvětlení, Kabelové trasy, úklidové práce, telekomunikace, elektronické zabezpečovací systémy a rekonstrukce elektroinstalací."
+          },
+          {
+            "url": "https://poptavky.epoptavka.cz/",
+            "title": "Databáze poptávek",
+            "snippet": "Poptávám: dodavatele potravinářského zboží – bílý cukr před 4 minutami Česká republika Potravinářství Firma Praha 1 zadáno 5 poptávek"
+          },
+          {
+            "url": "https://www.tsr.cz/",
+            "title": "TSR | Největší zpracovatel kovového odpadu v ČR | Sběrné suroviny",
+            "snippet": "TSR je největší zpracovatel kovového odpadu v České republice. Specializuje se také na výkup papíru, plastu, barerií, kabelů a mnoho dalšího."
+          }
+        ],
+        "errors": [
+          "DDGSException: No results found.",
+          "DDGSException: No results found.",
+          "DDGSException: No results found."
+        ],
+        "state": "AMBIGUOUS",
+        "website": "",
+        "examined": [
+          {
+            "url": "https://www.epoptavka.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.krejchplus.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://zakazky.epoptavka.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.poptavky.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://apsystem.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://poptavky.epoptavka.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.tsr.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30303192",
+        "legal_name": "Creche Černý Most s.r.o.",
+        "registered_at": "2026-11-25",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303192",
+        "decision_maker": {
+          "name": "MARTIN LIPŠ",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303192",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "contact_verified": false,
+        "statutory_members": [
+          {
+            "name": "MARTIN LIPŠ",
+            "role": "Jednatel",
+            "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303192",
+            "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+          }
+        ]
+      },
+      "audit": {
+        "state": "not_run",
+        "reason": "No independently verified company website"
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303192",
+          "date": "2026-11-25",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "Creche Černý Most s.r.o. — research dossier",
+        "facts": [
+          "The business is listed at Pod Harfou 938, Praha, 19000.",
+          "Independent searches did not verify a standalone business website. This is NOT proof no website exists.",
+          "ARES confirms registration for IČO 30303192 dated 2026-11-25."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Confirm current official website and booking channel with the business before proposing a website.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303192",
+            "date": "2026-11-25",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30303192"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": {
+          "name": "MARTIN LIPŠ",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303192",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://www.epoptavka.cz/",
+        "https://www.krejchplus.cz/",
+        "https://zakazky.epoptavka.cz/",
+        "https://www.poptavky.cz/",
+        "https://apsystem.cz/",
+        "https://poptavky.epoptavka.cz/",
+        "https://www.tsr.cz/"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {},
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30303371": {
+      "lead_id": "res-30303371",
+      "name": "DC Network Heat s. r. o.",
+      "checked_at": "2026-12-04",
+      "engine_version": 8,
+      "state": "audited",
+      "discovery": {
+        "status": "searched",
+        "queries": [
+          "\"DC Network Heat s. r. o.\" IČO 30303371 web",
+          "\"DC Network Heat s. r. o.\" Praha Specialized B2B kontakt",
+          "\"DC Network Heat s. r. o.\" \"Příčná 1892\" web",
+          "\"DC Network Heat s. r. o.\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 4,
+        "candidates": [
+          {
+            "url": "https://ceskadata.cz/30303371",
+            "title": "DC Network Heat s. r. o., Praha – majitelé a vedení, IČO 30303371",
+            "snippet": "DC Network Heat s. r. o. (IČO 30303371): společnost s ručením omezeným v Praze, vznik 2026. Ostatní úklidové činnosti. Vedení a vlastníci, postavení v oboru a konkurence."
+          },
+          {
+            "url": "https://www.chytryrejstrik.cz/ico-30303371/dc-network-heat-s-r-o",
+            "title": "DC Network Heat s. r. o. - rizika, majitel, obchodní rejstřík",
+            "snippet": "Časté dotazy k firmě Jaké má IČO DC Network Heat s. r. o. ? IČO firmy je 30303371."
+          },
+          {
+            "url": "https://finstat.cz/30303371",
+            "title": "DC Network Heat s. r. o. - kategorie obratu a zaměstnanců ...",
+            "snippet": "Společnost DC Network Heat s. r. o. byla založena 25. listopadu 2026 jedním společníkem."
+          },
+          {
+            "url": "https://rejstriky.finance.cz/firma-dc-network-heat-s-r-o-30303371",
+            "title": "DC Network Heat s. r. o. IČO 30303371 kontakty 30.11.2026 ...",
+            "snippet": "Tato stránka obsahuje výpis dat z různých rejstříků pro firmu DC Network Heat s. r. o., která sídlí v obci a bylo jí přiděleno IČO 30303371."
+          },
+          {
+            "url": "https://ceskadata.cz/30303516",
+            "title": "ZEPHYRIX CZ s. r. o., Praha – majitelé a vedení, IČO 30303516",
+            "snippet": "ZEPHYRIX CZ s. r. o. (IČO 30303516): společnost s ručením omezeným v Praze, vznik 2026. Výroba elektronických součástek. Vedení a vlastníci, postavení v oboru a konkurence."
+          },
+          {
+            "url": "https://www.podnikatel.cz/rejstrik/heat-praha-s-r-o-27115577/",
+            "title": "Heat Praha s.r.o. - IČO 27115577 - Obchodní rejstřík na ...",
+            "snippet": "Podrobnosti o firmě Heat Praha s.r.o. - IČO 27115577 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických subjektů, insolvenčního…"
+          },
+          {
+            "url": "https://rejstrik-firem.kurzy.cz/04031679/kp-heat-sro/",
+            "title": "KP heat s.r.o. , Brno IČO 04031679 - Obchodní rejstřík firem",
+            "snippet": "Oct 19, 2015 · Tato stránka obsahuje aktuální výpis údajů firmy KP heat s.r.o. Údaje byly staženy 7. května 2021 z datové služby justice.cz dle IČO 04031679 a údaje ve výpise nebyly dle systému ARES do dnešního dne změněny. Z důvodu ochrany osobních údajů nejsou na stránce data narození a úplné adresy fyzických osob."
+          },
+          {
+            "url": "https://rejstriky.finance.cz/firma-dc-network-heat-s-r-o-30303371/kontakty",
+            "title": "DC Network Heat s. r. o. IČO 30303371 kontakty 30.11.2026 ...",
+            "snippet": "Tato stránka obsahuje výpis dat z různých rejstříků pro firmu DC Network Heat s. r. o., která sídlí v obci a bylo jí přiděleno IČO 30303371. Výpis obsahuje aktuální i historická data z obchodního rejstříku (Justice.cz) včetně sbírky listin a živnostenského rejstříku (RŽP)."
+          },
+          {
+            "url": "https://cz.linkedin.com/in/fkfrantisekkovac",
+            "title": "František Kovač – Senior manager. Writer and Broadcaster ...modni-frizer-jasna-zagreb-email-kontakt | B2B companies and ...data/cs_word_100k.txt at master · cuihao381/data · GitHub",
+            "snippet": "Specialized support for B2B clients, focused on mobile data services. Sale of telco products and services in cooperation with internal sales representatives, brand stores, and external business partners. Working with Customer Relationship Management and Enterprise Resource Planning systems. All Companies and suppliers "
+          },
+          {
+            "url": "https://www.europages.co.uk/companies/modni-frizer-jasna-zagreb-email-kontakt.html",
+            "title": "modni-frizer-jasna-zagreb-email-kontakt | B2B companies and ...",
+            "snippet": "All Companies and suppliers for modni-frizer-jasna-zagreb-email-kontakt Find wholesalers and contact them directly Leading B2B martketplace Find companies now!"
+          },
+          {
+            "url": "https://github.com/cuihao381/data/blob/master/cs_word_100k.txt",
+            "title": "data/cs_word_100k.txt at master · cuihao381/data · GitHub",
+            "snippet": "Contribute to cuihao381/data development by creating an account on GitHub."
+          },
+          {
+            "url": "https://fakturujzdarma.cz/firma/30150957-autonomia-build-s-r-o",
+            "title": "Autonomia Build s.r.o., Praha 1 (IČO 30150957) — jednatel Jan ...",
+            "snippet": "Autonomia Build s.r.o., IČO 30150957. Aktivní firma, bez probíhající insolvence. Společnost s ručením omezeným. Sídlo: Příčná 1892/4, 110 00 Praha 1, Česká republika. Statutární zástupce: Jan Komrska. Základní kapitál 10 000 Kč. Vystavte této firmě fakturu zdarma online."
+          },
+          {
+            "url": "https://www.tramako.cz/en/privacy-policy/",
+            "title": "Privacy policy - TRAMAKO",
+            "snippet": "01 Who the controller is The controller is TRAMAKO s.r.o., Company ID 19669861, with its registered office at Příčná 1892/4, Nové Město, 110 00 Praha, Czech Republic, registered with the Municipal Court in Prague, file C 389963."
+          },
+          {
+            "url": "https://www.databaze-ico.cz/subjekt/talisa-cz-sro-v-likvidaci-praha-48952346",
+            "title": "TALISA - CZ, s.r.o. v likvidaci – IČO 48952346, Praha",
+            "snippet": "Feb 4, 2026 · TALISA - CZ, s.r.o. v likvidaci se sídlem v Praze je v likvidaci, vznikla v roce 1994. 1 jednatel, 1 společník. V reportu i mapa vztahů."
+          }
+        ],
+        "errors": [],
+        "public_site_contacts": {
+          "emails": [
+            "info@ceskadata.cz"
+          ],
+          "phones": [],
+          "source": "https://ceskadata.cz/30303371",
+          "evidence": "Explicit mailto/tel links on identity-matched business website"
+        },
+        "contact_matches": [],
+        "website": "https://ceskadata.cz/30303371",
+        "state": "VERIFIED_WEBSITE",
+        "identity": [
+          "Matching IČO on website",
+          "Matching business name on website",
+          "Matching Prague street address on website",
+          "Prague mentioned on website"
+        ],
+        "examined": [
+          {
+            "url": "https://ceskadata.cz/30303371",
+            "result": "identity_match",
+            "evidence": [
+              "Matching IČO on website",
+              "Matching business name on website",
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30303371",
+        "legal_name": "DC Network Heat s. r. o.",
+        "registered_at": "2026-11-25",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303371",
+        "decision_maker": null,
+        "contact_verified": false,
+        "statutory_members": []
+      },
+      "audit": {
+        "state": "observed",
+        "checked_at": "2026-12-04",
+        "website": "https://ceskadata.cz/30303371",
+        "devices": {
+          "desktop": {
+            "title": "DC Network Heat s. r. o., Praha – majitelé a vedení, IČO 30303371",
+            "description": "DC Network Heat s. r. o. (IČO 30303371): společnost s ručením omezeným v Praze, vznik 2026. Ostatní úklidové činnosti. Vedení a vlastníci, postavení v oboru a konkurence.",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 206,
+            "small_text_elements": 17,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 0,
+            "contact_action": true,
+            "form_count": 3,
+            "booking_links": 0,
+            "http_status": 200
+          },
+          "navigation_errors": [],
+          "mobile": {
+            "title": "DC Network Heat s. r. o., Praha – majitelé a vedení, IČO 30303371",
+            "description": "DC Network Heat s. r. o. (IČO 30303371): společnost s ručením omezeným v Praze, vznik 2026. Ostatní úklidové činnosti. Vedení a vlastníci, postavení v oboru a konkurence.",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 165,
+            "small_text_elements": 12,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 0,
+            "contact_action": true,
+            "form_count": 3,
+            "booking_links": 0,
+            "http_status": 200
+          }
+        },
+        "transport": {
+          "state": "https_available",
+          "http_url": null,
+          "observed_url": "https://ceskadata.cz/30303371"
+        },
+        "objective_issues": [],
+        "screenshots": "Attached as private GitHub Actions run artifact (browser screenshots).",
+        "visual_design_review": "human_review_required",
+        "website_score": null
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303371",
+          "date": "2026-11-25",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "DC Network Heat s. r. o. — research dossier",
+        "facts": [
+          "The business is listed at Příčná 1892, Praha, 11000.",
+          "An independently identity-matched business website was found: https://ceskadata.cz/30303371.",
+          "ARES confirms registration for IČO 30303371 dated 2026-11-25."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Review existing website with the owner and establish a real unmet conversion goal before proposing a redesign.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303371",
+            "date": "2026-11-25",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30303371",
+          "https://ceskadata.cz/30303371"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": null,
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://ceskadata.cz/30303371",
+        "https://www.chytryrejstrik.cz/ico-30303371/dc-network-heat-s-r-o",
+        "https://finstat.cz/30303371",
+        "https://rejstriky.finance.cz/firma-dc-network-heat-s-r-o-30303371",
+        "https://ceskadata.cz/30303516",
+        "https://www.podnikatel.cz/rejstrik/heat-praha-s-r-o-27115577/",
+        "https://rejstrik-firem.kurzy.cz/04031679/kp-heat-sro/"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {
+        "emails": [
+          "info@ceskadata.cz"
+        ],
+        "phones": [],
+        "source": "https://ceskadata.cz/30303371",
+        "evidence": "Explicit mailto/tel links on identity-matched business website"
+      },
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30303851": {
+      "lead_id": "res-30303851",
+      "name": "Ivan Tofan",
+      "checked_at": "2026-12-04",
+      "engine_version": 8,
+      "state": "audited",
+      "discovery": {
+        "status": "partial_search",
+        "queries": [
+          "\"Ivan Tofan\" IČO 30303851 web",
+          "\"Ivan Tofan\" Praha Construction & property kontakt",
+          "\"Ivan Tofan\" \"Vokrojova 3377\" web",
+          "\"Ivan Tofan\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 1,
+        "candidates": [
+          {
+            "url": "https://www.mesec.cz/rejstrik-firem/firma-ivan-tofan-30303851",
+            "title": "Ivan Tofan, IČO: (30303851), výpis z rejstříků firem a OSVČ ...",
+            "snippet": "Najdete zde informace o Ivan Tofan. Výpis dat z živnostenského i obchodního rejstříku a ze statistického úřadu"
+          },
+          {
+            "url": "https://www.finmag.cz/obchodni-rejstrik/ares/17886732-ivan-tofan",
+            "title": "Ivan Tofan, IČO: 17886732 - ARES - Finmag.cz",
+            "snippet": "Ivan Tofan, IČO: 17886732 - RES Obchodní firma Ivan Tofan se sídlem Brno - Žebětín, Ostrovačická 1037/1a, 64100 a identifikačním číslem (IČO) 17886732."
+          },
+          {
+            "url": "https://infobiz.md/en/company/advanced?name=IVAN+TOFAN",
+            "title": "IVAN TOFAN - infobiz.md",
+            "snippet": "Possible affiliates IVAN TOFAN More details Check it out Company registration date Licensed activities Organizational-legal form Societate cu răspundere limitată Întreprindere individuală Cooperativă de producție (inclusiv agricole) Societate pe acțiuni Societate pe acțiuni de tip închis Întreprindere municipală Alte f"
+          },
+          {
+            "url": "https://www.podnikatel.cz/rejstrik/ivan-tofan-17886732/",
+            "title": "Ivan Tofan - IČO 17886732 - Obchodní rejstřík na Podnikatel.cz",
+            "snippet": "Podrobnosti o firmě Ivan Tofan - IČO 17886732 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických subjektů, insolvenčního rejstříku…"
+          },
+          {
+            "url": "https://www.linkedin.com/pub/dir/Ivan/Tofan",
+            "title": "6 \"Ivan Tofan\" profiles | LinkedIn",
+            "snippet": "View the profiles of professionals named \"Ivan Tofan\" on LinkedIn. There are 6 professionals named \"Ivan Tofan\", who use LinkedIn to exchange information, ideas, and opportunities."
+          },
+          {
+            "url": "https://www.finmag.cz/obchodni-rejstrik/osoba/ivan-tofan",
+            "title": "Ivan Tofan - obchodní rejstřík - Finmag.cz",
+            "snippet": "Níže naleznete seznam osob se jménem Ivan Tofan a seznam firem a subjektů, ve kterých tyto osoby figurují."
+          },
+          {
+            "url": "https://rejstriky.finance.cz/firma-ivan-tofan-17886732",
+            "title": "Ivan Tofan Brno IČO 17886732 kontakty 11.11.2024 - Finance.cz",
+            "snippet": "Tato stránka obsahuje výpis dat z různých rejstříků pro firmu Ivan Tofan, která sídlí v obci Brno a bylo jí přiděleno IČO 17886732. Výpis obsahuje aktuální i historická data z obchodního rejstříku (Justice.cz) včetně sbírky listin a živnostenského rejstříku (RŽP)."
+          }
+        ],
+        "errors": [
+          "DDGSException: No results found.",
+          "DDGSException: No results found.",
+          "DDGSException: No results found."
+        ],
+        "public_site_contacts": {
+          "emails": [
+            "info@iinfo.cz"
+          ],
+          "phones": [],
+          "source": "https://www.mesec.cz/rejstrik-firem/firma-ivan-tofan-30303851",
+          "evidence": "Explicit mailto/tel links on identity-matched business website"
+        },
+        "contact_matches": [],
+        "website": "https://www.mesec.cz/rejstrik-firem/firma-ivan-tofan-30303851",
+        "state": "VERIFIED_WEBSITE",
+        "identity": [
+          "Matching IČO on website",
+          "Matching business name on website",
+          "Matching Prague street address on website",
+          "Prague mentioned on website"
+        ],
+        "examined": [
+          {
+            "url": "https://www.mesec.cz/rejstrik-firem/firma-ivan-tofan-30303851",
+            "result": "identity_match",
+            "evidence": [
+              "Matching IČO on website",
+              "Matching business name on website",
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30303851",
+        "legal_name": "Ivan Tofan",
+        "registered_at": "2026-11-25",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303851",
+        "decision_maker": {
+          "name": "Ivan Tofan",
+          "role": "Registered sole trader",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303851",
+          "verified_scope": "Registered operator; purchasing authority unverified"
+        },
+        "contact_verified": false,
+        "statutory_members": [],
+        "director_lookup_status": "HTTPError"
+      },
+      "audit": {
+        "state": "observed",
+        "checked_at": "2026-12-04",
+        "website": "https://www.mesec.cz/rejstrik-firem/firma-ivan-tofan-30303851",
+        "devices": {
+          "desktop": {
+            "title": "Ivan Tofan, IČO: (30303851), výpis z rejstříků firem a OSVČ - Firmy.euro.cz",
+            "description": "Najdete zde informace o Ivan Tofan. Výpis dat z živnostenského i obchodního rejstříku a ze statistického úřadu",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 95,
+            "small_text_elements": 0,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 9,
+            "contact_action": true,
+            "form_count": 0,
+            "booking_links": 0,
+            "http_status": 200
+          },
+          "navigation_errors": [],
+          "mobile": {
+            "title": "Ivan Tofan, IČO: (30303851), výpis z rejstříků firem a OSVČ - Firmy.euro.cz",
+            "description": "Najdete zde informace o Ivan Tofan. Výpis dat z živnostenského i obchodního rejstříku a ze statistického úřadu",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 72,
+            "small_text_elements": 0,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 9,
+            "contact_action": true,
+            "form_count": 0,
+            "booking_links": 0,
+            "http_status": 200
+          }
+        },
+        "transport": {
+          "state": "https_available",
+          "http_url": null,
+          "observed_url": "https://www.mesec.cz/rejstrik-firem/firma-ivan-tofan-30303851"
+        },
+        "objective_issues": [],
+        "screenshots": "Attached as private GitHub Actions run artifact (browser screenshots).",
+        "visual_design_review": "human_review_required",
+        "website_score": null
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303851",
+          "date": "2026-11-25",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "Ivan Tofan — research dossier",
+        "facts": [
+          "The business is listed at Vokrojova 3377, Praha, 14300.",
+          "An independently identity-matched business website was found: https://www.mesec.cz/rejstrik-firem/firma-ivan-tofan-30303851.",
+          "ARES confirms registration for IČO 30303851 dated 2026-11-25."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Review existing website with the owner and establish a real unmet conversion goal before proposing a redesign.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303851",
+            "date": "2026-11-25",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30303851",
+          "https://www.mesec.cz/rejstrik-firem/firma-ivan-tofan-30303851"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": {
+          "name": "Ivan Tofan",
+          "role": "Registered sole trader",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303851",
+          "verified_scope": "Registered operator; purchasing authority unverified"
+        },
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://www.mesec.cz/rejstrik-firem/firma-ivan-tofan-30303851",
+        "https://www.finmag.cz/obchodni-rejstrik/ares/17886732-ivan-tofan",
+        "https://infobiz.md/en/company/advanced?name=IVAN+TOFAN",
+        "https://www.podnikatel.cz/rejstrik/ivan-tofan-17886732/",
+        "https://www.linkedin.com/pub/dir/Ivan/Tofan",
+        "https://www.finmag.cz/obchodni-rejstrik/osoba/ivan-tofan",
+        "https://rejstriky.finance.cz/firma-ivan-tofan-17886732"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {
+        "emails": [
+          "info@iinfo.cz"
+        ],
+        "phones": [],
+        "source": "https://www.mesec.cz/rejstrik-firem/firma-ivan-tofan-30303851",
+        "evidence": "Explicit mailto/tel links on identity-matched business website"
+      },
       "owner_verified": false,
       "buyer_interest_verified": false
     }
