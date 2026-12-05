@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-04T16:40:44.728288+00:00",
+  "generated_at": "2026-12-05T16:48:23.299390+00:00",
   "mode": "evidence_based_no_ai",
   "status": "completed",
   "searched_today": 16,
@@ -12462,7 +12462,7 @@
     "osm-node-360656890": {
       "lead_id": "osm-node-360656890",
       "name": "Chirš",
-      "checked_at": "2026-11-28",
+      "checked_at": "2026-12-05",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -12711,7 +12711,7 @@
     "osm-node-3625292409": {
       "lead_id": "osm-node-3625292409",
       "name": "Realitka Green",
-      "checked_at": "2026-11-28",
+      "checked_at": "2026-12-05",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -13507,7 +13507,7 @@
     "osm-node-4469950883": {
       "lead_id": "osm-node-4469950883",
       "name": "Archer Reality",
-      "checked_at": "2026-11-28",
+      "checked_at": "2026-12-05",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -13785,7 +13785,7 @@
     "osm-node-4534814978": {
       "lead_id": "osm-node-4534814978",
       "name": "Atelier T-plan",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-05",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -15850,7 +15850,7 @@
     "osm-node-7837764654": {
       "lead_id": "osm-node-7837764654",
       "name": "Ateliér Emil",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-05",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -27360,7 +27360,7 @@
     "osm-node-10994350329": {
       "lead_id": "osm-node-10994350329",
       "name": "Bytcentrum",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-05",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -27652,7 +27652,7 @@
     "osm-node-11225321358": {
       "lead_id": "osm-node-11225321358",
       "name": "Collection MSJ",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-05",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -28201,7 +28201,7 @@
     "osm-node-11227630033": {
       "lead_id": "osm-node-11227630033",
       "name": "domark",
-      "checked_at": "2026-11-29",
+      "checked_at": "2026-12-05",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -81870,6 +81870,1765 @@
         ],
         "phones": [],
         "source": "https://www.mesec.cz/rejstrik-firem/firma-ivan-tofan-30303851",
+        "evidence": "Explicit mailto/tel links on identity-matched business website"
+      },
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30303869": {
+      "lead_id": "res-30303869",
+      "name": "MONTEVOLT s.r.o.",
+      "checked_at": "2026-12-05",
+      "engine_version": 8,
+      "state": "researched",
+      "discovery": {
+        "status": "partial_search",
+        "queries": [
+          "\"MONTEVOLT s.r.o.\" IČO 30303869 web",
+          "\"MONTEVOLT s.r.o.\" Praha Construction & property kontakt",
+          "\"MONTEVOLT s.r.o.\" \"Dandova 2619\" web",
+          "\"MONTEVOLT s.r.o.\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 1,
+        "candidates": [
+          {
+            "url": "https://rejstriky.finance.cz/adresa-praha-dandova-2619-13-26678641",
+            "title": "Dandova 2619/13 Praha 19300 (04.12.2026) - Rejstříky.finance.czRITNOVO s.r.o., Praha 20 (IČO 30259037) — jednatel Pavel ...Revio s.r.o., Praha – majitelé a vedení, IČO 30277035Face",
+            "snippet": "Dec 20, 2024 · Dandova 2619/13 Praha 19300 – seznam všech firem a osob, které se na této adrese nachází a mají záznam ve veřejných rejstřících, mapa, GPS souřadnice RITNOVO s.r.o., IČO 30259037. Aktivní firma, bez probíhající insolvence. Společnost s ručením omezeným. Sídlo: Dandova 2619/13, 193 00 Praha 20, Česká repu"
+          },
+          {
+            "url": "https://fakturujzdarma.cz/firma/30259037-ritnovo-s-r-o",
+            "title": "RITNOVO s.r.o., Praha 20 (IČO 30259037) — jednatel Pavel ...",
+            "snippet": "RITNOVO s.r.o., IČO 30259037. Aktivní firma, bez probíhající insolvence. Společnost s ručením omezeným. Sídlo: Dandova 2619/13, 193 00 Praha 20, Česká republika. Obor: opravy výrobků. Statutární zástupce: Pavel Ritschel. Základní kapitál 20 000 Kč. Vystavte této firmě fakturu zdarma online."
+          },
+          {
+            "url": "https://ares.cz/subjekt/05454930-proventa-consulting-osoba-rizikoveho-kapitalu-s-r-o/",
+            "title": "Proventa Consulting, osoba rizikového kapitálu, s.r.o. — IČO ...",
+            "snippet": "Jul 16, 2026 · Proventa Consulting, osoba rizikového kapitálu, s.r.o. (IČO 05454930) je společnost s ručením omezeným, se sídlem Dandova 2619/13, 19300 Praha, vznik 06.10.2016. Hlavní činnost: Ostatní finanční činnosti (CZ-NACE 66300). Počet zaměstnanců podle ČSÚ: 1–5 zaměstnanců."
+          },
+          {
+            "url": "https://ceskadata.cz/30277035",
+            "title": "Revio s.r.o., Praha – majitelé a vedení, IČO 30277035",
+            "snippet": "Revio s.r.o. (IČO 30277035): společnost s ručením omezeným v Praze, vznik 2026. Velkoobchod, kromě motorových vozidel. Vedení a vlastníci, postavení v oboru a konkurence."
+          },
+          {
+            "url": "https://facefitnessacademy.cz/",
+            "title": "Face Fitness Academy Prague — první fitko pro obličej v ČR",
+            "snippet": "První fitko pro obličej v ČR. Naučíme tě pečovat o obličej pohybem, masáží, prací s lymfou a pravidelnou rutinou — doma, živě v Praze i v profesním vzdělávání."
+          },
+          {
+            "url": "https://www.databaze-ico.cz/subjekt/sunshine-homes-sro-v-likvidaci-praha-28864441",
+            "title": "SUNSHINE HOMES s.r.o. v likvidaci – IČO 28864441, Praha",
+            "snippet": "Oct 14, 2026 · SUNSHINE HOMES s.r.o. v likvidaci se sídlem v Praze je v likvidaci, vznikla v roce 2009. 1 jednatel. V reportu i mapa vztahů."
+          },
+          {
+            "url": "https://www.atlasfiriem.info/katalog/elektro-a-pocitace/softver/svet-strana-1.html",
+            "title": "Predaj a vývoj softvéru | Atlasfiriem",
+            "snippet": "Výber www stránok a firiem v sekcii Predaj a vývoj softvéru pre Svet a okolie na Atlasfiriem.info."
+          }
+        ],
+        "errors": [
+          "DDGSException: No results found.",
+          "DDGSException: No results found.",
+          "DDGSException: No results found."
+        ],
+        "state": "AMBIGUOUS",
+        "website": "",
+        "examined": [
+          {
+            "url": "https://fakturujzdarma.cz/firma/30259037-ritnovo-s-r-o",
+            "result": "ambiguous",
+            "evidence": [
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://ares.cz/subjekt/05454930-proventa-consulting-osoba-rizikoveho-kapitalu-s-r-o/",
+            "result": "unreachable",
+            "reason": "HTTP_403"
+          },
+          {
+            "url": "https://ceskadata.cz/30277035",
+            "result": "ambiguous",
+            "evidence": [
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://facefitnessacademy.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.databaze-ico.cz/subjekt/sunshine-homes-sro-v-likvidaci-praha-28864441",
+            "result": "unreachable",
+            "reason": "HTTP_503"
+          },
+          {
+            "url": "https://www.atlasfiriem.info/katalog/elektro-a-pocitace/softver/svet-strana-1.html",
+            "result": "ambiguous",
+            "evidence": [
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30303869",
+        "legal_name": "MONTEVOLT s.r.o.",
+        "registered_at": "2026-11-25",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303869",
+        "decision_maker": {
+          "name": "MIHAI LÂZI",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303869",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "contact_verified": false,
+        "statutory_members": [
+          {
+            "name": "MIHAI LÂZI",
+            "role": "Jednatel",
+            "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303869",
+            "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+          }
+        ]
+      },
+      "audit": {
+        "state": "not_run",
+        "reason": "No independently verified company website"
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303869",
+          "date": "2026-11-25",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "MONTEVOLT s.r.o. — research dossier",
+        "facts": [
+          "The business is listed at Dandova 2619, Praha, 19300.",
+          "Independent searches did not verify a standalone business website. This is NOT proof no website exists.",
+          "ARES confirms registration for IČO 30303869 dated 2026-11-25."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Confirm current official website and booking channel with the business before proposing a website.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303869",
+            "date": "2026-11-25",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30303869"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": {
+          "name": "MIHAI LÂZI",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303869",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://rejstriky.finance.cz/adresa-praha-dandova-2619-13-26678641",
+        "https://fakturujzdarma.cz/firma/30259037-ritnovo-s-r-o",
+        "https://ares.cz/subjekt/05454930-proventa-consulting-osoba-rizikoveho-kapitalu-s-r-o/",
+        "https://ceskadata.cz/30277035",
+        "https://facefitnessacademy.cz/",
+        "https://www.databaze-ico.cz/subjekt/sunshine-homes-sro-v-likvidaci-praha-28864441",
+        "https://www.atlasfiriem.info/katalog/elektro-a-pocitace/softver/svet-strana-1.html"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {},
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30303931": {
+      "lead_id": "res-30303931",
+      "name": "Urban project s.r.o.",
+      "checked_at": "2026-12-05",
+      "engine_version": 8,
+      "state": "researched",
+      "discovery": {
+        "status": "partial_search",
+        "queries": [
+          "\"Urban project s.r.o.\" IČO 30303931 web",
+          "\"Urban project s.r.o.\" Praha Construction & property kontakt",
+          "\"Urban project s.r.o.\" \"Korunní 1166\" web",
+          "\"Urban project s.r.o.\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 1,
+        "candidates": [
+          {
+            "url": "https://rejstrik-firem.kurzy.cz/30303931/urban-project-sro/",
+            "title": "Urban project s.r.o. , IČO 30303931 - Obchodní rejstřík firem",
+            "snippet": "5 days ago · Datum vzniku a zápisu 25. listopad 2026 Spisová značka C 460786/MSPH Městský soud v Praze Obchodní firma Urban project s.r.o. Sídlo Korunní 1166/41, Vinohrady, 120 00 Praha 2 Identifikační číslo 30303931 Právní forma Společnost s r.o. Předmět podnikání projektová činnost ve výstavbě provádění staveb, jejic"
+          },
+          {
+            "url": "https://ceskadata.cz/10676074",
+            "title": "SIBRINA property s.r.o., Praha – majitelé a vedení, IČO 10676074",
+            "snippet": "SIBRINA property s.r.o. (IČO 10676074): společnost s ručením omezeným v Praze, vznik 2021, 1 - 5 zaměstnanců. Pronájem a správa vlastních nebo pronajatých nemovitostí. Vedení a vlastníci, postavení v oboru a konkurence."
+          },
+          {
+            "url": "https://www.cybo.com/CZ-biz/abc-instalatéři_1s",
+            "title": "ABC instalatéři - Machkova 2128/5, 149 00 Praha 4 ... - Cybo",
+            "snippet": "ABC instalatéři Prague postal code 149 00. See Google profile, Phone, Website and more for this business. Review on Cybo."
+          },
+          {
+            "url": "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+            "title": "Two-bedroom Apartment, 113 m², Praha 6, Na Petynce",
+            "snippet": "This spacious 3-room apartment with a kitchenette, measuring 113 m², plus two 12 m² terraces, is located on the second-to-top floor of the Kajetánka residential development in Břevnov, Prague 6. Its position makes it one of the best apartments in the entire development."
+          },
+          {
+            "url": "https://ctp.eu/",
+            "title": "Parkmakers - Commercial Real Estate Developer And Manager",
+            "snippet": "CTP is Europe’s largest listed owner, developer, and manager of logistics and industrial real estate by gross lettable area across 11 countries. Full-service developer and property manager."
+          },
+          {
+            "url": "https://vces.cz/",
+            "title": "Skupina VCES",
+            "snippet": "Zaměřujeme se na generální dodávky staveb a komplexní development projektů. Patříme k předním stavebním společnostem působícím v České republice a na Slovensku."
+          },
+          {
+            "url": "https://www.hays.cz/",
+            "title": "Pracovní příležitosti v České republice | Personální agentura ...",
+            "snippet": "Jste připraveni získat novou, lepší práci? Nabízíme příležitosti na trvalý i dočasný pracovní poměr nebo na kontrakt po celé České republice. Využijte zkušeností a podpory našich odborných."
+          }
+        ],
+        "errors": [
+          "DDGSException: No results found.",
+          "DDGSException: No results found.",
+          "DDGSException: No results found."
+        ],
+        "state": "AMBIGUOUS",
+        "website": "",
+        "examined": [
+          {
+            "url": "https://ceskadata.cz/10676074",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.cybo.com/CZ-biz/abc-instalatéři_1s",
+            "result": "unreachable",
+            "reason": "HTTP_403"
+          },
+          {
+            "url": "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://ctp.eu/",
+            "result": "ambiguous",
+            "evidence": [
+              "Matching distinctive business-name words on website",
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://vces.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.hays.cz/",
+            "result": "ambiguous",
+            "evidence": []
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30303931",
+        "legal_name": "Urban project s.r.o.",
+        "registered_at": "2026-11-25",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303931",
+        "decision_maker": {
+          "name": "PETRA SCHOVANCOVÁ",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303931",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "contact_verified": false,
+        "statutory_members": [
+          {
+            "name": "PETRA SCHOVANCOVÁ",
+            "role": "Jednatel",
+            "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303931",
+            "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+          }
+        ]
+      },
+      "audit": {
+        "state": "not_run",
+        "reason": "No independently verified company website"
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303931",
+          "date": "2026-11-25",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "Urban project s.r.o. — research dossier",
+        "facts": [
+          "The business is listed at Korunní 1166, Praha, 12000.",
+          "Independent searches did not verify a standalone business website. This is NOT proof no website exists.",
+          "ARES confirms registration for IČO 30303931 dated 2026-11-25."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Confirm current official website and booking channel with the business before proposing a website.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303931",
+            "date": "2026-11-25",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30303931"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": {
+          "name": "PETRA SCHOVANCOVÁ",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30303931",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://rejstrik-firem.kurzy.cz/30303931/urban-project-sro/",
+        "https://ceskadata.cz/10676074",
+        "https://www.cybo.com/CZ-biz/abc-instalatéři_1s",
+        "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+        "https://ctp.eu/",
+        "https://vces.cz/",
+        "https://www.hays.cz/"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {},
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30304091": {
+      "lead_id": "res-30304091",
+      "name": "Huateng Industrial Engineering Technologies s.r.o.",
+      "checked_at": "2026-12-05",
+      "engine_version": 8,
+      "state": "researched",
+      "discovery": {
+        "status": "partial_search",
+        "queries": [
+          "\"Huateng Industrial Engineering Technologies s.r.o.\" IČO 30304091 web",
+          "\"Huateng Industrial Engineering Technologies s.r.o.\" Praha Construction & property kontakt",
+          "\"Huateng Industrial Engineering Technologies s.r.o.\" \"Revoluční 1082\" web",
+          "\"Huateng Industrial Engineering Technologies s.r.o.\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 1,
+        "candidates": [
+          {
+            "url": "https://www.hochtief.com/",
+            "title": "Global Construction & Infrastructure Group – HOCHTIEF",
+            "snippet": "HOCHTIEF is an engineering-led global infrastructure group delivering construction, services and PPP concessions across Australia, North America and Europe."
+          },
+          {
+            "url": "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+            "title": "Two-bedroom Apartment, 113 m², Praha 6, Na Petynce",
+            "snippet": "This spacious 3-room apartment with a kitchenette, measuring 113 m², plus two 12 m² terraces, is located on the second-to-top floor of the Kajetánka residential development in Břevnov, Prague 6. Its position makes it one of the best apartments in the entire development."
+          },
+          {
+            "url": "https://bremerbau.com/",
+            "title": "Home - BREMER SE",
+            "snippet": "BREMER is a family business and specializes in the planning and implementation of all services from a single source in the field of construction and real estate."
+          },
+          {
+            "url": "https://vces.cz/",
+            "title": "Skupina VCES",
+            "snippet": "Zaměřujeme se na generální dodávky staveb a komplexní development projektů. Patříme k předním stavebním společnostem působícím v České republice a na Slovensku."
+          },
+          {
+            "url": "https://github.com/nextcloud/passman/blob/master/js/vendor/zxcvbn/zxcvbn.js.map",
+            "title": "passman/js/vendor/zxcvbn/zxcvbn.js.map at master - GitHub",
+            "snippet": "🔐 Open source password manager with Nextcloud integration - nextcloud/passman"
+          },
+          {
+            "url": "https://www.linkedin.com/search/results/all/",
+            "title": "LinkedIn",
+            "snippet": "We would like to show you a description here but the site won’t allow us."
+          },
+          {
+            "url": "https://www.expats.cz/",
+            "title": "Expats.cz for news, jobs and real estate in Prague and the ...",
+            "snippet": "16 hours ago · We are the Czech Republic's leading English-language media supporting English speakers with helpful services such as latest news, job offers, real estate listings and more."
+          }
+        ],
+        "errors": [
+          "DDGSException: No results found.",
+          "DDGSException: No results found.",
+          "DDGSException: No results found."
+        ],
+        "state": "AMBIGUOUS",
+        "website": "",
+        "examined": [
+          {
+            "url": "https://www.hochtief.com/",
+            "result": "ambiguous",
+            "evidence": []
+          },
+          {
+            "url": "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://bremerbau.com/en/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://vces.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://github.com/nextcloud/passman/blob/master/js/vendor/zxcvbn/zxcvbn.js.map",
+            "result": "ambiguous",
+            "evidence": []
+          },
+          {
+            "url": "https://www.expats.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30304091",
+        "legal_name": "Huateng Industrial Engineering Technologies s.r.o.",
+        "registered_at": "2026-11-25",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304091",
+        "decision_maker": {
+          "name": "SHANGLI TENG",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304091",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "contact_verified": false,
+        "statutory_members": [
+          {
+            "name": "SHANGLI TENG",
+            "role": "Jednatel",
+            "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304091",
+            "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+          }
+        ]
+      },
+      "audit": {
+        "state": "not_run",
+        "reason": "No independently verified company website"
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304091",
+          "date": "2026-11-25",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "Huateng Industrial Engineering Technologies s.r.o. — research dossier",
+        "facts": [
+          "The business is listed at Revoluční 1082, Praha, 11000.",
+          "Independent searches did not verify a standalone business website. This is NOT proof no website exists.",
+          "ARES confirms registration for IČO 30304091 dated 2026-11-25."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Confirm current official website and booking channel with the business before proposing a website.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304091",
+            "date": "2026-11-25",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30304091"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": {
+          "name": "SHANGLI TENG",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304091",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://www.hochtief.com/",
+        "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+        "https://bremerbau.com/",
+        "https://vces.cz/",
+        "https://github.com/nextcloud/passman/blob/master/js/vendor/zxcvbn/zxcvbn.js.map",
+        "https://www.linkedin.com/search/results/all/",
+        "https://www.expats.cz/"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {},
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30304377": {
+      "lead_id": "res-30304377",
+      "name": "Demonix CZ s.r.o.",
+      "checked_at": "2026-12-05",
+      "engine_version": 8,
+      "state": "researched",
+      "discovery": {
+        "status": "searched",
+        "queries": [
+          "\"Demonix CZ s.r.o.\" IČO 30304377 web",
+          "\"Demonix CZ s.r.o.\" Praha Construction & property kontakt",
+          "\"Demonix CZ s.r.o.\" \"Ortenovo náměstí 1488\" web",
+          "\"Demonix CZ s.r.o.\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 3,
+        "candidates": [
+          {
+            "url": "https://rejstrik-firem.kurzy.cz/30304377/demonix-cz-sro/",
+            "title": "Demonix CZ s.r.o. , Praha IČO 30304377 - Obchodní rejstřík ...",
+            "snippet": "Demonix CZ s.r.o., Ortenovo náměstí, Praha, výpis z obchodního rejstříku - adresa sídla firmy, majitelé, vedení firmy, založení a vznik obchodní ..."
+          },
+          {
+            "url": "https://www.podnikani.cz/30304377/demonix-cz-sro/",
+            "title": "Demonix CZ s.r.o. - obchodní rejstřík, vizualizace vztahů ...",
+            "snippet": "Hledej Demonix CZ s.r.o. - obchodní rejstřík, vizualizace vztahů firem - obchodní rejstřík, vizualizace vztahů firem. * Vizuální obchodní rejstřík, společnost zapsaná obchodním rejstříku Demonix CZ s.r.o. Ortenovo náměstí 1488/13, Holešovice (Praha 7), 170 00 Praha , IČO: 30304377, Zákl. kapitál: 10000 Kč"
+          },
+          {
+            "url": "https://rejstrik-firem.kurzy.cz/30304377/demonix-cz-sro/sbirka-listin/",
+            "title": "Demonix CZ s.r.o. - Sbírka listin - Kurzy.cz",
+            "snippet": "Sbírka listin - Demonix CZ s.r.o. Zdroje dat a ochrana osobních údajů Kurzy.cz zobrazují pouze údaje z otevřených dat, z informací zveřejněných orgány veřejné správy nebo z databází, které zpracováváme jako zpracovatel na základě smlouvy s jiným správcem (např. ŽivéFirmy.cz). Osobní údaje jsou zveřejňovány v souladu s "
+          },
+          {
+            "url": "https://www.realcity.cz/en/property/to-rent-commercial-praha-k-cervenemu-dvoru-4434274",
+            "title": "To rent commercial - Praha, K Červenému dvoru - REALCITY.cz",
+            "snippet": "3 days ago · Other listings from this agency Last update02.12.2026 Contract ID0c3f0a3e-9605-4756-bd00-43e32313aac8 Flooring39 m² Tenureother ownership Construction typemixed Property conditionvery good condition more information"
+          },
+          {
+            "url": "https://www.digireality.cz/inzerat/6b11bc40d85dc359abdc4880",
+            "title": "Apartment for sale, 3+kk - 2 bedrooms, 58m 2 Praha",
+            "snippet": "2 days ago · Kontakt a info We are pleased to offer for sale a bright, fully renovated 2-bedroom apartment (3+kk) located on the 4th floor of a well-maintained residential building with an elevator, situated on a quiet street in Prague 5 – Smíchov."
+          },
+          {
+            "url": "https://www.hays.cz/",
+            "title": "Pracovní příležitosti v České republice | Personální agentura ...",
+            "snippet": "Jste připraveni získat novou, lepší práci? Nabízíme příležitosti na trvalý i dočasný pracovní poměr nebo na kontrakt po celé České republice. Využijte zkušeností a podpory našich odborných."
+          },
+          {
+            "url": "https://vces.cz/",
+            "title": "Skupina VCES",
+            "snippet": "Zaměřujeme se na generální dodávky staveb a komplexní development projektů. Patříme k předním stavebním společnostem působícím v České republice a na Slovensku."
+          },
+          {
+            "url": "https://rejstrik.penize.cz/jan-zak",
+            "title": "Jan Žák, Ján Žák - Obchodní rejstřík | Peníze.cz",
+            "snippet": "Jan Žák, Ján Žák výpis firem z Obchodního rejstříku, IČO firmy, adresa sídla firmy, pozice ve firmě, související firmy, vztahy ve firmách."
+          },
+          {
+            "url": "https://www.epoptavka.cz/",
+            "title": "Poptávky a zakázky | ePoptávka.cz",
+            "snippet": "Hledáte toho nejvhodnějšího řemeslníka, dodavatele anebo firmu ve vaší lokalitě? Díky největšímu poptávkovému systému nebude mít nouzi o zakázky a to, ať jste zedník, stavař, podnikatel anebo státní firma."
+          },
+          {
+            "url": "https://zakazky.epoptavka.cz/",
+            "title": "Poptávky od veřejných subjektů | ePoptávka.cz",
+            "snippet": "Poptávky od veřejných subjektů FAQ Poptávky od veřejných subjektů jsou podlimitní veřejné zakázky a veřejné zakázky malého rozsahu. Vypisují je veřejné subjekty a subjekty státní správy z ČR – krajské a obecní úřady, státní školská zařízení i další instituce."
+          },
+          {
+            "url": "https://www.poptavky.cz/",
+            "title": "Monitoring obchodních příležitostí v ČR • Poptavky.cz",
+            "snippet": "Poptávka: kompletní výměna alespoň 4 střešních oken v Praze Řemeslné práce Řemeslné práce Montáž oken, dveří a vrat okres Praha 4. 12. 2026 (včera)"
+          },
+          {
+            "url": "https://www.inetprint.cz/",
+            "title": "Propagační předměty v Praze pohodlně on-line | inetprint.cz",
+            "snippet": "Nejširší výběr propagačních předmětů a skutečně udržitelných produktů na jednom místě. Služby kreativního grafického studia. Spolehlivost, rychlost, transparentnost. Showroom v Praze, rezervace on-line."
+          },
+          {
+            "url": "https://www.mha.cz/",
+            "title": "MHA - REALIZUJEME MARKETING,",
+            "snippet": "REALIZUJEME MARKETING, KTERÝ JE VIDĚT Od nápadu až po dokončený projekt. Vše z jednoho místa. naše služby poptávka"
+          },
+          {
+            "url": "https://poptavky.epoptavka.cz/",
+            "title": "Databáze poptávek",
+            "snippet": "Poptávky ePoptávka.cz spojuje poptávající s dodavateli zboží a služeb ze stovek oborů. Poptávajícím přináší časovou i finanční úsporu. Dodavatelům nabízí přes 12 tisíc nových obchodních příležitostí měsíčně."
+          }
+        ],
+        "errors": [
+          "DDGSException: No results found."
+        ],
+        "state": "AMBIGUOUS",
+        "website": "",
+        "examined": [
+          {
+            "url": "https://www.podnikani.cz/30304377/demonix-cz-sro/",
+            "result": "ambiguous",
+            "evidence": []
+          },
+          {
+            "url": "https://www.realcity.cz/en/property/to-rent-commercial-praha-k-cervenemu-dvoru-4434274",
+            "result": "unreachable",
+            "reason": "HTTP_403"
+          },
+          {
+            "url": "https://www.digireality.cz/inzerat/6b11bc40d85dc359abdc4880",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.hays.cz/",
+            "result": "ambiguous",
+            "evidence": []
+          },
+          {
+            "url": "https://vces.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.epoptavka.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://zakazky.epoptavka.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.poptavky.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.inetprint.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30304377",
+        "legal_name": "Demonix CZ s.r.o.",
+        "registered_at": "2026-11-25",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304377",
+        "decision_maker": {
+          "name": "SERHII KOHUT",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304377",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "contact_verified": false,
+        "statutory_members": [
+          {
+            "name": "SERHII KOHUT",
+            "role": "Jednatel",
+            "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304377",
+            "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+          }
+        ]
+      },
+      "audit": {
+        "state": "not_run",
+        "reason": "No independently verified company website"
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304377",
+          "date": "2026-11-25",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "Demonix CZ s.r.o. — research dossier",
+        "facts": [
+          "The business is listed at Ortenovo náměstí 1488, Praha, 17000.",
+          "Independent searches did not verify a standalone business website. This is NOT proof no website exists.",
+          "ARES confirms registration for IČO 30304377 dated 2026-11-25."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Confirm current official website and booking channel with the business before proposing a website.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304377",
+            "date": "2026-11-25",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30304377"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": {
+          "name": "SERHII KOHUT",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304377",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://rejstrik-firem.kurzy.cz/30304377/demonix-cz-sro/",
+        "https://www.podnikani.cz/30304377/demonix-cz-sro/",
+        "https://rejstrik-firem.kurzy.cz/30304377/demonix-cz-sro/sbirka-listin/",
+        "https://www.realcity.cz/en/property/to-rent-commercial-praha-k-cervenemu-dvoru-4434274",
+        "https://www.digireality.cz/inzerat/6b11bc40d85dc359abdc4880",
+        "https://www.hays.cz/",
+        "https://vces.cz/"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {},
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30304687": {
+      "lead_id": "res-30304687",
+      "name": "Dapos-ElNet s.r.o.",
+      "checked_at": "2026-12-05",
+      "engine_version": 8,
+      "state": "researched",
+      "discovery": {
+        "status": "partial_search",
+        "queries": [
+          "\"Dapos-ElNet s.r.o.\" IČO 30304687 web",
+          "\"Dapos-ElNet s.r.o.\" Praha Construction & property kontakt",
+          "\"Dapos-ElNet s.r.o.\" \"Plzeňská 3352\" web",
+          "\"Dapos-ElNet s.r.o.\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 1,
+        "candidates": [
+          {
+            "url": "https://ceskadata.cz/10676074",
+            "title": "SIBRINA property s.r.o., Praha – majitelé a vedení, IČO 10676074",
+            "snippet": "SIBRINA property s.r.o. (IČO 10676074): společnost s ručením omezeným v Praze, vznik 2021, 1 - 5 zaměstnanců. Pronájem a správa vlastních nebo pronajatých nemovitostí. Vedení a vlastníci, postavení v oboru a konkurence."
+          },
+          {
+            "url": "https://www.cybo.com/CZ-biz/abc-instalatéři_1s",
+            "title": "ABC instalatéři - Machkova 2128/5, 149 00 Praha 4 ... - Cybo",
+            "snippet": "ABC instalatéři Prague postal code 149 00. See Google profile, Phone, Website and more for this business. Review on Cybo."
+          },
+          {
+            "url": "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+            "title": "Two-bedroom Apartment, 113 m², Praha 6, Na Petynce",
+            "snippet": "This spacious 3-room apartment with a kitchenette, measuring 113 m², plus two 12 m² terraces, is located on the second-to-top floor of the Kajetánka residential development in Břevnov, Prague 6. Its position makes it one of the best apartments in the entire development."
+          },
+          {
+            "url": "https://ctp.eu/",
+            "title": "Parkmakers - Commercial Real Estate Developer And Manager",
+            "snippet": "CTP is Europe’s largest listed owner, developer, and manager of logistics and industrial real estate by gross lettable area across 11 countries. Full-service developer and property manager."
+          },
+          {
+            "url": "https://vces.cz/",
+            "title": "Skupina VCES",
+            "snippet": "Zaměřujeme se na generální dodávky staveb a komplexní development projektů. Patříme k předním stavebním společnostem působícím v České republice a na Slovensku."
+          },
+          {
+            "url": "https://www.hays.cz/",
+            "title": "Pracovní příležitosti v České republice | Personální agentura ...",
+            "snippet": "Jste připraveni získat novou, lepší práci? Nabízíme příležitosti na trvalý i dočasný pracovní poměr nebo na kontrakt po celé České republice. Využijte zkušeností a podpory našich odborných."
+          },
+          {
+            "url": "https://www.developmentnews.cz/wp-content/uploads/2026/12/DNFM_6_30N_listovaci.pdf",
+            "title": "DEVELOPMENT",
+            "snippet": "Gerflor nabízí řešení napříč segmenty Při přípravě nových developerských projektů hraje výběr podlahových systémů stále důležitější roli. Nejde pouze o estetiku interiéru, ale také o životnost, náklady na údržbu, rychlost realizace a komfort uživatelů. Právě proto se investoři a developeři stále častěji zaměřují na řeš"
+          }
+        ],
+        "errors": [
+          "DDGSException: No results found.",
+          "DDGSException: No results found.",
+          "DDGSException: No results found."
+        ],
+        "state": "AMBIGUOUS",
+        "website": "",
+        "examined": [
+          {
+            "url": "https://ceskadata.cz/10676074",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.cybo.com/CZ-biz/abc-instalatéři_1s",
+            "result": "unreachable",
+            "reason": "HTTP_403"
+          },
+          {
+            "url": "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://ctp.eu/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://vces.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.hays.cz/",
+            "result": "ambiguous",
+            "evidence": []
+          },
+          {
+            "url": "https://www.developmentnews.cz/wp-content/uploads/2026/12/DNFM_6_30N_listovaci.pdf",
+            "result": "unreachable",
+            "reason": "not_html"
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30304687",
+        "legal_name": "Dapos-ElNet s.r.o.",
+        "registered_at": "2026-11-27",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304687",
+        "decision_maker": {
+          "name": "DAVID POSPÍŠIL",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304687",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "contact_verified": false,
+        "statutory_members": [
+          {
+            "name": "DAVID POSPÍŠIL",
+            "role": "Jednatel",
+            "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304687",
+            "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+          }
+        ]
+      },
+      "audit": {
+        "state": "not_run",
+        "reason": "No independently verified company website"
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304687",
+          "date": "2026-11-27",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "Dapos-ElNet s.r.o. — research dossier",
+        "facts": [
+          "The business is listed at Plzeňská 3352, Praha, 15000.",
+          "Independent searches did not verify a standalone business website. This is NOT proof no website exists.",
+          "ARES confirms registration for IČO 30304687 dated 2026-11-27."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Confirm current official website and booking channel with the business before proposing a website.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304687",
+            "date": "2026-11-27",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30304687"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": {
+          "name": "DAVID POSPÍŠIL",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304687",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://ceskadata.cz/10676074",
+        "https://www.cybo.com/CZ-biz/abc-instalatéři_1s",
+        "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+        "https://ctp.eu/",
+        "https://vces.cz/",
+        "https://www.hays.cz/",
+        "https://www.developmentnews.cz/wp-content/uploads/2026/12/DNFM_6_30N_listovaci.pdf"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {},
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30304717": {
+      "lead_id": "res-30304717",
+      "name": "Develop Kraliky s.r.o.",
+      "checked_at": "2026-12-05",
+      "engine_version": 8,
+      "state": "researched",
+      "discovery": {
+        "status": "searched",
+        "queries": [
+          "\"Develop Kraliky s.r.o.\" IČO 30304717 web",
+          "\"Develop Kraliky s.r.o.\" Praha Construction & property kontakt",
+          "\"Develop Kraliky s.r.o.\" \"Kurzova 2222\" web",
+          "\"Develop Kraliky s.r.o.\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 2,
+        "candidates": [
+          {
+            "url": "https://www.realcity.cz/en/property/to-rent-commercial-praha-k-cervenemu-dvoru-4434274",
+            "title": "To rent commercial - Praha, K Červenému dvoru - REALCITY.cz",
+            "snippet": "3 days ago · Other listings from this agency Last update02.12.2026 Contract ID0c3f0a3e-9605-4756-bd00-43e32313aac8 Flooring39 m² Tenureother ownership Construction typemixed Property conditionvery good condition more information"
+          },
+          {
+            "url": "https://ctp.eu/",
+            "title": "Parkmakers - Commercial Real Estate Developer And Manager",
+            "snippet": "CTP is Europe’s largest listed owner, developer, and manager of logistics and industrial real estate by gross lettable area across 11 countries. Full-service developer and property manager."
+          },
+          {
+            "url": "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+            "title": "Two-bedroom Apartment, 113 m², Praha 6, Na Petynce",
+            "snippet": "This spacious 3-room apartment with a kitchenette, measuring 113 m², plus two 12 m² terraces, is located on the second-to-top floor of the Kajetánka residential development in Břevnov, Prague 6. Its position makes it one of the best apartments in the entire development."
+          },
+          {
+            "url": "https://www.developmentnews.cz/wp-content/uploads/2026/12/DNFM_6_30N_listovaci.pdf",
+            "title": "DEVELOPMENT",
+            "snippet": "Gerflor nabízí řešení napříč segmenty Při přípravě nových developerských projektů hraje výběr podlahových systémů stále důležitější roli. Nejde pouze o estetiku interiéru, ale také o životnost, náklady na údržbu, rychlost realizace a komfort uživatelů. Právě proto se investoři a developeři stále častěji zaměřují na řeš"
+          },
+          {
+            "url": "https://vces.cz/",
+            "title": "Skupina VCES",
+            "snippet": "Zaměřujeme se na generální dodávky staveb a komplexní development projektů. Patříme k předním stavebním společnostem působícím v České republice a na Slovensku."
+          },
+          {
+            "url": "https://www.hays.cz/",
+            "title": "Pracovní příležitosti v České republice | Personální agentura ...",
+            "snippet": "Jste připraveni získat novou, lepší práci? Nabízíme příležitosti na trvalý i dočasný pracovní poměr nebo na kontrakt po celé České republice. Využijte zkušeností a podpory našich odborných."
+          },
+          {
+            "url": "https://cz.linkedin.com/in/antoninkrejcik",
+            "title": "Antonin Krejcik – TZB Master pro ty co hledají kvalitu a ...",
+            "snippet": "TZB Master pro ty co hledají kvalitu a zodpovědnost. Hledám řešení při realizaci složitých instalací. · Autorské dozory v Ruské Federaci a projekční práce čistých prostor farmaceutických provozů. Vedení týmu TZB a Elektro včetně projektové dokumentace od roku 2015 do současnosti v oblasti administrativních budov a fit-"
+          },
+          {
+            "url": "https://fakturujzdarma.cz/firma/30196876-two-rivers-agency-s-r-o",
+            "title": "Two Rivers Agency s.r.o., Praha 13 (IČO 30196876) — jednatel ...",
+            "snippet": "Two Rivers Agency s.r.o., IČO 30196876. Aktivní firma, bez probíhající insolvence. Společnost s ručením omezeným. Sídlo: Kurzova 2222/16, 155 00 Praha 13, Česká republika. Obor: odborné služby. Statutární zástupce: Drahomír Benc. Základní kapitál 20 000 Kč. Vystavte této firmě fakturu zdarma online."
+          },
+          {
+            "url": "https://www.brainmat.cz/zasady-osobnich-udaju-skoly",
+            "title": "Zásady zpracování osobních údajů pro školy | BrainMat",
+            "snippet": "1. Správce osobních údajů Správcem Vašich osobních údajů je společnost Smart Vend s.r.o., IČO: 23561408 se sídlem Kurzova 2222/16, Stodůlky, 155 00 Praha 5, zapsaná v obchodním rejstříku vedeném u Městského soudu v Praze, sp. zn. C 428546 (dále jen „ Správce “ nebo „my“)."
+          },
+          {
+            "url": "https://www.expats.cz/directory/listing/helplii-fcbgl",
+            "title": "Helplii - Prague, Czech Republic",
+            "snippet": "Find trusted local help in Czechia, in English. Post a task for free, get offers from verified providers and choose the one that suits you."
+          },
+          {
+            "url": "https://rejstrik-firem.kurzy.cz/30315387/meta-devhouse-sro/statisticky-urad/",
+            "title": "META-DevHouse s.r.o. , IČO 30315387 - data ze statistického ...",
+            "snippet": "META-DevHouse s.r.o., IČO 30315387 data ze statistického úřadu české republiky. Databáze IČO. Předměty činnosti ze statistického úřadu."
+          },
+          {
+            "url": "https://www.databaze-ico.cz/subjekt/etilia-sro-praha-24196380",
+            "title": "Etilia s.r.o. – IČO 24196380, Praha · jednatelé a majitelé",
+            "snippet": "Aug 10, 2023 · Etilia s.r.o. působí už 14 let v Praze v oboru pronájem a správa vlastních nebo pronajatých nemovitostí. 1 jednatel, 1 společník. Údaje z registrů zdarma."
+          },
+          {
+            "url": "https://goodlok.cz/",
+            "title": "Goodlok",
+            "snippet": "Coldpress zeleninové a ovocné freshe, kombuchy, shoty a další zdravé pití. Jungmaňák v Praze, s rozvozem po Praze přes mobilní appku."
+          },
+          {
+            "url": "https://ares.cz/subjekt/19942991-soneta-foundation-z-s/",
+            "title": "soneta foundation, z.s. — IČO 19942991 | ARES.CZ",
+            "snippet": "Oct 23, 2025 · Detail subjektu soneta foundation, z.s. (IČO 19942991). Sídlo, DIČ, předmět činnosti, statutární orgány a další veřejné údaje z rejstříků."
+          }
+        ],
+        "errors": [
+          "DDGSException: No results found.",
+          "DDGSException: No results found."
+        ],
+        "state": "AMBIGUOUS",
+        "website": "",
+        "examined": [
+          {
+            "url": "https://www.realcity.cz/en/property/to-rent-commercial-praha-k-cervenemu-dvoru-4434274",
+            "result": "unreachable",
+            "reason": "HTTP_403"
+          },
+          {
+            "url": "https://ctp.eu/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.developmentnews.cz/wp-content/uploads/2026/12/DNFM_6_30N_listovaci.pdf",
+            "result": "unreachable",
+            "reason": "not_html"
+          },
+          {
+            "url": "https://vces.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.hays.cz/",
+            "result": "ambiguous",
+            "evidence": []
+          },
+          {
+            "url": "https://fakturujzdarma.cz/firma/30196876-two-rivers-agency-s-r-o",
+            "result": "ambiguous",
+            "evidence": [
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.brainmat.cz/zasady-osobnich-udaju-skoly",
+            "result": "ambiguous",
+            "evidence": [
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.expats.cz/directory/listing/helplii-fcbgl",
+            "result": "ambiguous",
+            "evidence": [
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30304717",
+        "legal_name": "Develop Kraliky s.r.o.",
+        "registered_at": "2026-11-25",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304717",
+        "decision_maker": {
+          "name": "JAROMÍR JANKŮ",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304717",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "contact_verified": false,
+        "statutory_members": [
+          {
+            "name": "JAROMÍR JANKŮ",
+            "role": "Jednatel",
+            "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304717",
+            "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+          }
+        ]
+      },
+      "audit": {
+        "state": "not_run",
+        "reason": "No independently verified company website"
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304717",
+          "date": "2026-11-25",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "Develop Kraliky s.r.o. — research dossier",
+        "facts": [
+          "The business is listed at Kurzova 2222, Praha, 15500.",
+          "Independent searches did not verify a standalone business website. This is NOT proof no website exists.",
+          "ARES confirms registration for IČO 30304717 dated 2026-11-25."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Confirm current official website and booking channel with the business before proposing a website.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304717",
+            "date": "2026-11-25",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30304717"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": {
+          "name": "JAROMÍR JANKŮ",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30304717",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://www.realcity.cz/en/property/to-rent-commercial-praha-k-cervenemu-dvoru-4434274",
+        "https://ctp.eu/",
+        "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+        "https://www.developmentnews.cz/wp-content/uploads/2026/12/DNFM_6_30N_listovaci.pdf",
+        "https://vces.cz/",
+        "https://www.hays.cz/",
+        "https://cz.linkedin.com/in/antoninkrejcik"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {},
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30305136": {
+      "lead_id": "res-30305136",
+      "name": "Šulcův Dvůr s.r.o.",
+      "checked_at": "2026-12-05",
+      "engine_version": 8,
+      "state": "researched",
+      "discovery": {
+        "status": "searched",
+        "queries": [
+          "\"Šulcův Dvůr s.r.o.\" IČO 30305136 web",
+          "\"Šulcův Dvůr s.r.o.\" Praha Construction & property kontakt",
+          "\"Šulcův Dvůr s.r.o.\" \"Příčná 1892\" web",
+          "\"Šulcův Dvůr s.r.o.\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 2,
+        "candidates": [
+          {
+            "url": "https://www.realcity.cz/en/property/to-rent-commercial-praha-k-cervenemu-dvoru-4434274",
+            "title": "To rent commercial - Praha, K Červenému dvoru - REALCITY.cz",
+            "snippet": "3 days ago · Other listings from this agency Last update02.12.2026 Contract ID0c3f0a3e-9605-4756-bd00-43e32313aac8 Flooring39 m² Tenureother ownership Construction typemixed Property conditionvery good condition more information"
+          },
+          {
+            "url": "https://ceskadata.cz/10676074",
+            "title": "SIBRINA property s.r.o., Praha – majitelé a vedení, IČO 10676074",
+            "snippet": "SIBRINA property s.r.o. (IČO 10676074): společnost s ručením omezeným v Praze, vznik 2021, 1 - 5 zaměstnanců. Pronájem a správa vlastních nebo pronajatých nemovitostí. Vedení a vlastníci, postavení v oboru a konkurence."
+          },
+          {
+            "url": "https://rejstrik-firem.kurzy.cz/24871915/j-k-energy-sro/",
+            "title": "J & K Energy s.r.o. , Praha IČO 24871915 - Obchodní rejstřík ...",
+            "snippet": "J & K Energy s.r.o. – obchodní rejstřík, aktuální výpis Datum vzniku a zápisu 25. březen 2026 Spisová značka C 445033/MSPH Městský soud v Praze Obchodní firma J & K Energy s.r.o. Sídlo Dobratická 522, Letňany, 199 00 Praha 18 Identifikační číslo 24871915 Právní forma Společnost s r.o. Předmět podnikání pronájem nemovit"
+          },
+          {
+            "url": "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+            "title": "Two-bedroom Apartment, 113 m², Praha 6, Na Petynce",
+            "snippet": "This spacious 3-room apartment with a kitchenette, measuring 113 m², plus two 12 m² terraces, is located on the second-to-top floor of the Kajetánka residential development in Břevnov, Prague 6."
+          },
+          {
+            "url": "https://vces.cz/",
+            "title": "Skupina VCES",
+            "snippet": "Zaměřujeme se na generální dodávky staveb a komplexní development projektů. Patříme k předním stavebním společnostem působícím v České republice a na Slovensku."
+          },
+          {
+            "url": "https://www.developmentnews.cz/wp-content/uploads/2026/12/DNFM_6_30N_listovaci.pdf",
+            "title": "DEVELOPMENT",
+            "snippet": "Gerflor nabízí řešení napříč segmenty Při přípravě nových developerských projektů hraje výběr podlahových systémů stále důležitější roli. Nejde pouze o estetiku interiéru, ale také o životnost, náklady na údržbu, rychlost realizace a komfort uživatelů. Právě proto se investoři a developeři stále častěji zaměřují na řeš"
+          },
+          {
+            "url": "https://cz.linkedin.com/in/antoninkrejcik",
+            "title": "Antonin Krejcik – TZB Master pro ty co hledají kvalitu a ...",
+            "snippet": "TZB Master pro ty co hledají kvalitu a zodpovědnost. Hledám řešení při realizaci složitých instalací. · Autorské dozory v Ruské Federaci a projekční práce čistých prostor farmaceutických provozů. Vedení týmu TZB a Elektro včetně projektové dokumentace od roku 2015 do současnosti v oblasti administrativních budov a fit-"
+          },
+          {
+            "url": "https://www.votop.net/",
+            "title": "VOTOP | voda topení plyn Praha",
+            "snippet": "Poptávka služeb Co nabízíme Provádíme veškeré topenářské, instalatérské a plynařské práce. Zajišťujeme dodávky a montáže kotlů, ohřívačů, tepelných čerpadel a klimatizací, vč. uvedení do provozu a pravidelného ročního servisu."
+          },
+          {
+            "url": "https://www.epoptavka.cz/",
+            "title": "Poptávky a zakázky | ePoptávka.cz",
+            "snippet": "Hledáte toho nejvhodnějšího řemeslníka, dodavatele anebo firmu ve vaší lokalitě? Díky největšímu poptávkovému systému nebude mít nouzi o zakázky a to, ať jste zedník, stavař, podnikatel anebo státní firma."
+          },
+          {
+            "url": "https://zakazky.epoptavka.cz/",
+            "title": "Poptávky od veřejných subjektů | ePoptávka.cz",
+            "snippet": "Poptávky od veřejných subjektů FAQ Poptávky od veřejných subjektů jsou podlimitní veřejné zakázky a veřejné zakázky malého rozsahu. Vypisují je veřejné subjekty a subjekty státní správy z ČR – krajské a obecní úřady, státní školská zařízení i další instituce."
+          },
+          {
+            "url": "https://www.ssi.cz/",
+            "title": "Simple solutions for integrated facility management - SSI ...",
+            "snippet": "May 11, 2026 · Kompletní služby pro váš objekt Simple solutions for integrated facility management Naše společnosti"
+          },
+          {
+            "url": "https://www.poptavky.cz/",
+            "title": "Monitoring obchodních příležitostí v ČR • Poptavky.cz",
+            "snippet": "Poptávka: kompletní výměna alespoň 4 střešních oken v Praze Řemeslné práce Řemeslné práce Montáž oken, dveří a vrat okres Praha 4. 12. 2026 (včera)"
+          },
+          {
+            "url": "https://apsystem.cz/",
+            "title": "APsystem - Home - Specialista nejen na bytové domy",
+            "snippet": "Zajišťujeme služby pro bytové domy. Řešíme kamerové systémy, zvonkové systémy, přístupové systémy, LED osvětlení, Kabelové trasy, úklidové práce, telekomunikace, elektronické zabezpečovací systémy a rekonstrukce elektroinstalací."
+          },
+          {
+            "url": "https://poptavky.epoptavka.cz/",
+            "title": "Databáze poptávek",
+            "snippet": "Největší databáze obchodních příležitostí v ČR. Najděte poptávky, které pomohou v růstu Vašemu podnikání."
+          }
+        ],
+        "errors": [
+          "DDGSException: No results found.",
+          "DDGSException: No results found."
+        ],
+        "state": "AMBIGUOUS",
+        "website": "",
+        "examined": [
+          {
+            "url": "https://www.realcity.cz/en/property/to-rent-commercial-praha-k-cervenemu-dvoru-4434274",
+            "result": "unreachable",
+            "reason": "HTTP_403"
+          },
+          {
+            "url": "https://ceskadata.cz/10676074",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://vces.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.developmentnews.cz/wp-content/uploads/2026/12/DNFM_6_30N_listovaci.pdf",
+            "result": "unreachable",
+            "reason": "not_html"
+          },
+          {
+            "url": "https://www.votop.net/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.epoptavka.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://zakazky.epoptavka.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.ssi.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30305136",
+        "legal_name": "Šulcův Dvůr s.r.o.",
+        "registered_at": "2026-11-27",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30305136",
+        "decision_maker": {
+          "name": "LUCIE VAVŘINOVÁ",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30305136",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "contact_verified": false,
+        "statutory_members": [
+          {
+            "name": "LUCIE VAVŘINOVÁ",
+            "role": "Jednatel",
+            "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30305136",
+            "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+          },
+          {
+            "name": "JIŘÍ VAVŘINA",
+            "role": "Jednatel",
+            "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30305136",
+            "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+          }
+        ]
+      },
+      "audit": {
+        "state": "not_run",
+        "reason": "No independently verified company website"
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30305136",
+          "date": "2026-11-27",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "Šulcův Dvůr s.r.o. — research dossier",
+        "facts": [
+          "The business is listed at Příčná 1892, Praha, 11000.",
+          "Independent searches did not verify a standalone business website. This is NOT proof no website exists.",
+          "ARES confirms registration for IČO 30305136 dated 2026-11-27."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Confirm current official website and booking channel with the business before proposing a website.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30305136",
+            "date": "2026-11-27",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30305136"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": {
+          "name": "LUCIE VAVŘINOVÁ",
+          "role": "Jednatel",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30305136",
+          "verified_scope": "Public statutory member; marketing purchasing authority unverified"
+        },
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://www.realcity.cz/en/property/to-rent-commercial-praha-k-cervenemu-dvoru-4434274",
+        "https://ceskadata.cz/10676074",
+        "https://rejstrik-firem.kurzy.cz/24871915/j-k-energy-sro/",
+        "https://www.philip-frank.com/en/estate/1108-apartment-two-bedroom-praha-6-na-petynce/",
+        "https://vces.cz/",
+        "https://www.developmentnews.cz/wp-content/uploads/2026/12/DNFM_6_30N_listovaci.pdf",
+        "https://cz.linkedin.com/in/antoninkrejcik"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {},
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30305942": {
+      "lead_id": "res-30305942",
+      "name": "Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny",
+      "checked_at": "2026-12-05",
+      "engine_version": 8,
+      "state": "audited",
+      "discovery": {
+        "status": "searched",
+        "queries": [
+          "\"Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny\" IČO 30305942 web",
+          "\"Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny\" Praha Construction & property kontakt",
+          "\"Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny\" \"Nekvasilova 692\" web",
+          "\"Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 3,
+        "candidates": [
+          {
+            "url": "https://rejstr.cz/30305942/spolecenstvi-vlastniku-pro-dum-ktery-je-soucasti-pozemku",
+            "title": "Společenství vlastníků pro dům, který je součástí pozemku ...",
+            "snippet": "Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny (IČO 30305942) je aktivní společenství vlastníků jednotek se sídlem Praha. V rejstříku od 26. 11. 2026."
+          },
+          {
+            "url": "https://rejstrik.fakturaonline.cz/firma/spolecenstvi-vlastniku-pro-dum-ktery-je-soucasti-pozemku-parc-c-452-4-k-u-zbyny-30305942",
+            "title": "Společenství vlastníků pro dům, který je součástí pozemku ...",
+            "snippet": "Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny, IČO 30305942. Sídlo: Praha. Právní forma: společenství ..."
+          },
+          {
+            "url": "https://ceskadata.cz/30305942",
+            "title": "Společenství vlastníků pro dům, který je součástí pozemku ...",
+            "snippet": "Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny (IČO 30305942): společenství vlastníků jednotek v Praze, vznik 2026. Pronájem a správa vlastních nebo pronajatých nemovitostí. Vedení a vlastníci, postavení v oboru a konkurence."
+          },
+          {
+            "url": "https://www.podnikani.cz/30305942/spolecenstvi-vlastniku-pro-dum-ktery-je-soucasti-pozemku-parc-c-452-4-k-u-zbyny/",
+            "title": "Společenství vlastníků pro dům, který je součástí pozemku ...",
+            "snippet": "Obrázek základních vztahů Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny * Upozornění : Zobrazení vztahů fyzických a právnických osob v obchodním či jiném rejstříku na stránkách Podnikani.cz je pouze informativní. Cílem naší aplikace je pomoci uživatelům najít rychle co možná nejví"
+          },
+          {
+            "url": "https://finstat.cz/30305942/sbirka_listin",
+            "title": "Společenství vlastníků pro dům, který je součástí pozemku ...",
+            "snippet": "Sbírka listin pro Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny, IČO 30305942: chronologický seznam účetních závěrek, uložených záznamů a právních dokumentů."
+          },
+          {
+            "url": "https://rejstrik-firem.kurzy.cz/24871915/j-k-energy-sro/",
+            "title": "J & K Energy s.r.o. , Praha IČO 24871915 - Obchodní rejstřík ...",
+            "snippet": "J & K Energy s.r.o. – obchodní rejstřík, aktuální výpis Datum vzniku a zápisu 25. březen 2026 Spisová značka C 445033/MSPH Městský soud v Praze Obchodní firma J & K Energy s.r.o. Sídlo Dobratická 522, Letňany, 199 00 Praha 18 Identifikační číslo 24871915 Právní forma Společnost s r.o. Předmět podnikání pronájem nemovit"
+          },
+          {
+            "url": "https://ceskadata.cz/10676074",
+            "title": "SIBRINA property s.r.o., Praha – majitelé a vedení, IČO 10676074",
+            "snippet": "SIBRINA property s.r.o. (IČO 10676074): společnost s ručením omezeným v Praze, vznik 2021, 1 - 5 zaměstnanců. Pronájem a správa vlastních nebo pronajatých nemovitostí. Vedení a vlastníci, postavení v oboru a konkurence."
+          },
+          {
+            "url": "https://dashboard.shadowserver.org/statistics/iot-devices/time-series/?date_range=7&type=ai-attack-framework&limit=100&group_by=vendor&stacking=overlap&auto_update=on",
+            "title": "Time series · IoT device statistics · The Shadowserver Foundation",
+            "snippet": "T P S . 0x0011 123 1Password 3Com 3CX 3S-GmbH 3S-Smart Software Solutions A.Eberle A10 Networks aaPanel AB Regin ABB ABB Oy / ABB Inc ABB Stotz Kontakt Abelko Innovation Abies Technology, Inc. Accedian Networks Accuenergy CANADA Inc. Ackee Acromag, Inc. ACS Motion Control, Ltd. Actifio Activepieces ADB ADFWEB.com ADFwe"
+          },
+          {
+            "url": "https://github.com/Karmaz95/crimson/blob/master/words/dir",
+            "title": "crimson/words/dir at master · Karmaz95/crimson · GitHub",
+            "snippet": "Web Application Security Testing Tools. Contribute to Karmaz95/crimson development by creating an account on GitHub."
+          },
+          {
+            "url": "https://www.instagram.com/wix/",
+            "title": "Wix (@wix) • Instagram photos and videos",
+            "snippet": "907K Followers, 208 Following, 2,640 Posts - Wix (@wix) on Instagram: \"Wix is a website builder and domain registrar. Compare plans, create a website, online store or blog with AI, or build it from Claude or ChatGPT.\""
+          },
+          {
+            "url": "https://mv.gov.cz/",
+            "title": "Ministerstvo vnitra - Ministerstvo vnitra České republiky",
+            "snippet": "Přísnější migrační pravidla. Poslanci schválili bezpečnostní novelu Přísnější postih za organizování nelegální migrace, efektivní řízení v oblasti azylu a pobytu cizinců nebo nová pravidla dočasné ochrany. To upravuje bezpečnostní novela, kterou ve třetím čtení schválila Poslanecká sněmovna. Hlavním cílem návrhu je pos"
+          },
+          {
+            "url": "https://rejstrik-firem.kurzy.cz/30305942/spolecenstvi-vlastniku-pro-dum-ktery-je-soucasti-pozemku-parc-c-452-4-k-u-zbyny/",
+            "title": "Společenství vlastníků pro dům, který je součástí pozemku ...",
+            "snippet": "Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny – obchodní rejstřík, aktuální výpis Datum vzniku a zápisu 26. listopad 2026 Spisová značka S 22985/MSPH Městský soud v Praze Obchodní firma Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny Sídlo Nekv"
+          },
+          {
+            "url": "https://www.cka.cz/++api++/souteze/databaze/navrh-architektonickeho-reseni-zakladni-skoly-rohan-praha-8/@@download/report",
+            "title": "PROTOKOL Z PRŮBĚHU SOUTĚŽE O NÁVRH - cka.cz",
+            "snippet": "Dne 21.9.2021 se od 9:00 v Grabově vile, budově Úřadu městské části Praha 8, na adrese Na Košince 502/1, Praha 8 uskutečnila ustavující schůze poroty architektonické soutěže o návrh s názvem „Návrh architektonického řešení základní školy Rohan, Praha 8“ (dále jen „Soutěž“ či „Soutěž o návrh“), jejímž zadavatelem je měs"
+          },
+          {
+            "url": "https://mapy.com/cs/?q=Kadeřnictví&cat=1",
+            "title": "Kadeřnictví - mapy.com",
+            "snippet": "Smart Lashes Kosmetika Nekvasilova 692/27, Praha 8 - Karlín, Česko 227 272 400 Web Zavřeno otevírá dnes od 9"
+          }
+        ],
+        "errors": [
+          "DDGSException: No results found."
+        ],
+        "public_site_contacts": {
+          "emails": [],
+          "phones": [],
+          "source": "https://rejstr.cz/30305942/spolecenstvi-vlastniku-pro-dum-ktery-je-soucasti-pozemku",
+          "evidence": "Explicit mailto/tel links on identity-matched business website"
+        },
+        "contact_matches": [],
+        "website": "https://rejstr.cz/30305942/spolecenstvi-vlastniku-pro-dum-ktery-je-soucasti-pozemku",
+        "state": "VERIFIED_WEBSITE",
+        "identity": [
+          "Matching IČO on website",
+          "Matching business name on website",
+          "Matching Prague street address on website",
+          "Prague mentioned on website"
+        ],
+        "examined": [
+          {
+            "url": "https://rejstr.cz/30305942/spolecenstvi-vlastniku-pro-dum-ktery-je-soucasti-pozemku",
+            "result": "identity_match",
+            "evidence": [
+              "Matching IČO on website",
+              "Matching business name on website",
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30305942",
+        "legal_name": "Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny",
+        "registered_at": "2026-11-26",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30305942",
+        "decision_maker": null,
+        "contact_verified": false,
+        "statutory_members": []
+      },
+      "audit": {
+        "state": "observed",
+        "checked_at": "2026-12-05",
+        "website": "https://rejstr.cz/30305942/spolecenstvi-vlastniku-pro-dum-ktery-je-soucasti-pozemku",
+        "devices": {
+          "desktop": {
+            "title": "Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny, IČO 30305942 | rejstr.cz",
+            "description": "Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny (IČO 30305942) je aktivní společenství vlastníků jednotek se sídlem Praha. V rejstříku od 26. 11. 2026.",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 91,
+            "small_text_elements": 2,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 13,
+            "contact_action": false,
+            "form_count": 1,
+            "booking_links": 0,
+            "http_status": 200
+          },
+          "navigation_errors": [],
+          "mobile": {
+            "title": "Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny, IČO 30305942 | rejstr.cz",
+            "description": "Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny (IČO 30305942) je aktivní společenství vlastníků jednotek se sídlem Praha. V rejstříku od 26. 11. 2026.",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 91,
+            "small_text_elements": 1,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 13,
+            "contact_action": false,
+            "form_count": 1,
+            "booking_links": 0,
+            "http_status": 200
+          }
+        },
+        "transport": {
+          "state": "https_available",
+          "http_url": null,
+          "observed_url": "https://rejstr.cz/30305942/spolecenstvi-vlastniku-pro-dum-ktery-je-soucasti-pozemku"
+        },
+        "objective_issues": [],
+        "screenshots": "Attached as private GitHub Actions run artifact (browser screenshots).",
+        "visual_design_review": "human_review_required",
+        "website_score": null
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30305942",
+          "date": "2026-11-26",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "Společenství vlastníků pro dům, který je součástí pozemku parc. č. 452/4, k.ú. Zbyny — research dossier",
+        "facts": [
+          "The business is listed at Nekvasilova 692, Praha, 18600.",
+          "An independently identity-matched business website was found: https://rejstr.cz/30305942/spolecenstvi-vlastniku-pro-dum-ktery-je-soucasti-pozemku.",
+          "ARES confirms registration for IČO 30305942 dated 2026-11-26."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Review existing website with the owner and establish a real unmet conversion goal before proposing a redesign.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30305942",
+            "date": "2026-11-26",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30305942",
+          "https://rejstr.cz/30305942/spolecenstvi-vlastniku-pro-dum-ktery-je-soucasti-pozemku"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": null,
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://rejstr.cz/30305942/spolecenstvi-vlastniku-pro-dum-ktery-je-soucasti-pozemku",
+        "https://rejstrik.fakturaonline.cz/firma/spolecenstvi-vlastniku-pro-dum-ktery-je-soucasti-pozemku-parc-c-452-4-k-u-zbyny-30305942",
+        "https://ceskadata.cz/30305942",
+        "https://www.podnikani.cz/30305942/spolecenstvi-vlastniku-pro-dum-ktery-je-soucasti-pozemku-parc-c-452-4-k-u-zbyny/",
+        "https://finstat.cz/30305942/sbirka_listin",
+        "https://rejstrik-firem.kurzy.cz/24871915/j-k-energy-sro/",
+        "https://ceskadata.cz/10676074"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {
+        "emails": [],
+        "phones": [],
+        "source": "https://rejstr.cz/30305942/spolecenstvi-vlastniku-pro-dum-ktery-je-soucasti-pozemku",
         "evidence": "Explicit mailto/tel links on identity-matched business website"
       },
       "owner_verified": false,
