@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-07T21:23:22.225695+00:00",
+  "generated_at": "2026-12-08T20:02:04.525288+00:00",
   "mode": "evidence_based_no_ai",
   "status": "completed",
   "searched_today": 16,
@@ -5045,86 +5045,84 @@
     "res-30050472": {
       "lead_id": "res-30050472",
       "name": "Tridentstav KV s.r.o.",
-      "checked_at": "2026-10-24",
+      "checked_at": "2026-12-08",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
-        "status": "partial_search",
+        "status": "searched",
         "queries": [
           "\"Tridentstav KV s.r.o.\" IČO 30050472 web",
           "\"Tridentstav KV s.r.o.\" Praha Construction & property kontakt",
           "\"Tridentstav KV s.r.o.\" \"Kaprova 42\" web",
           "\"Tridentstav KV s.r.o.\" Praha služby reference poptávka"
         ],
-        "successful_queries": 1,
+        "successful_queries": 3,
         "candidates": [
           {
             "url": "https://rejstrik-firem.kurzy.cz/30050472/tridentstav-kv-sro/",
             "title": "Tridentstav KV s.r.o. , Praha IČO 30050472 - Obchodní ...",
-            "snippet": "Tridentstav KV s.r.o., Kaprova, Praha, výpis z obchodního rejstříku - adresa sídla firmy, majitelé, vedení firmy, založení a vznik obchodní společnosti ..."
+            "snippet": "Tato stránka obsahuje aktuální výpis údajů firmy Tridentstav KV s.r.o. Údaje byly staženy 26. září 2026 z datové služby justice.cz dle IČO 30050472 a údaje ve výpise nebyly dle systému ARES do dnešního dne změněny."
           },
           {
-            "url": "https://rytinafacility.cz/",
-            "title": "RYTINA – Malířské a úklidové služby Praha",
-            "snippet": "Malířské práce a úklidové služby pro domácnosti, firmy a SVJ v Praze a okolí. Malování bytů, kanceláří, společných prostor a profesionální úklid."
+            "url": "https://hartstav.wbs.cz/",
+            "title": "Služby | DČOV, VRTANÁ STUDNA, STAVEBNÍ POVOLENÍ,INŽENÝRING, PRAHA",
+            "snippet": "Služby Online poptávka (nebo 604 959 468) Engineering Stavební a technický dozor Projekt na klíč (včetně engineeringu) Rozpočty Energetické poradenství EKIS Dřevostavby Pasivní dům Fotogalerie Zakázky Reference Realizace Kooperanti Filozofie firmy Kontakt"
           },
           {
-            "url": "https://dodavatele.epoptavka.cz/",
-            "title": "Katalog dodavatelů | ePoptávka.cz",
-            "snippet": "Katalog dodavatelů ePoptávka.cz. Více než 265 000 dodavatelů. Firmy, živnostníci, řemeslnicí ze všech oblastí podnikání a koutů České republiky."
+            "url": "https://www.trikamon.cz/",
+            "title": "Kamenictví Praha, kamenické práce | TRIKAMON s.r.o.",
+            "snippet": "Kamenictví Trikamon s.r.o. Poskytujeme kamenické práce - realizace zakázek od zaměření výroby, montáže až po chemickou ochranu kamene."
           },
           {
-            "url": "https://zakazky.epoptavka.cz/",
-            "title": "Poptávky od veřejných subjektů | ePoptávka.cz",
-            "snippet": "Poptávky od veřejných subjektů FAQ Poptávky od veřejných subjektů jsou podlimitní veřejné zakázky a veřejné zakázky malého rozsahu. Vypisují je veřejné subjekty a subjekty státní správy z ČR – krajské a obecní úřady, státní školská zařízení i další instituce."
+            "url": "https://www.poptavky.cz/",
+            "title": "Monitoring obchodních příležitostí v ČR • Poptavky.cz",
+            "snippet": "Poptávka: termovizní analýza úniků tepla bytového domu, Praha Služby Poradenství Energetické audity Služby Poradenství Provádění analýz okres Praha 8. 12. 2026 (dnes)"
           },
           {
-            "url": "https://www.epoptavka.cz/",
-            "title": "Poptávky a zakázky | ePoptávka.cz",
-            "snippet": "Hledáte toho nejvhodnějšího řemeslníka, dodavatele anebo firmu ve vaší lokalitě? Díky největšímu poptávkovému systému nebude mít nouzi o zakázky a to, ať jste zedník, stavař, podnikatel anebo státní firma."
-          },
-          {
-            "url": "https://www.facebook.com/groups/bydleni.nabidka.poptavka/",
-            "title": "Praha - BYDLENÍ SPOLUBYDLENÍ NABÍDKA , POPTÁVKA - Facebook",
-            "snippet": "1 day ago · Skupina je určena pro NABÍDKU a POPTÁVKU bydlení či SPOLUBYDLENÍ v Praze a okolí. Skupinu pro Vás dlouhodobě spravuje Smart Homes a Expert Rent V případě..."
+            "url": "https://www.poptavej.cz/",
+            "title": "Poptávky a veřejné zakázky | Poptávej.cz",
+            "snippet": "Poptávej.cz je poptávkový systém zaměřený na porovnání nabídky služeb a zboží z celé ČR, kde je zadání poptávky zcela zdarma. Každá poptávka zároveň slouží jako zdroj obchodních příležitostí pro firmy."
           },
           {
             "url": "https://poptavky.epoptavka.cz/",
             "title": "Databáze poptávek",
-            "snippet": "Poptávám: znalecký posudek na odhad bytu před 5 hodinami Praha Služby Dušan K. Praha 10-Vršovice"
+            "snippet": "Poptávám: úklid kanceláří, 1× týdně před 4 hodinami Praha Služby Firma Praha 4 Kunratice zadáno 35 poptávek"
+          },
+          {
+            "url": "https://www.tsrcr.cz/",
+            "title": "TSR | Největší zpracovatel kovového odpadu v ČR | Sběrné suroviny",
+            "snippet": "TSR je největší zpracovatel kovového odpadu v České republice. Specializuje se také na výkup papíru, plastu, barerií, kabelů a mnoho dalšího."
           }
         ],
         "errors": [
-          "DDGSException: No results found.",
-          "DDGSException: No results found.",
           "DDGSException: No results found."
         ],
         "state": "AMBIGUOUS",
         "website": "",
         "examined": [
           {
-            "url": "https://rytinafacility.cz/",
+            "url": "https://hartstav.wbs.cz/",
             "result": "ambiguous",
             "evidence": [
               "Prague mentioned on website"
             ]
           },
           {
-            "url": "https://dodavatele.epoptavka.cz/",
+            "url": "https://www.trikamon.cz/",
             "result": "ambiguous",
             "evidence": [
               "Prague mentioned on website"
             ]
           },
           {
-            "url": "https://zakazky.epoptavka.cz/",
+            "url": "https://www.poptavky.cz/",
             "result": "ambiguous",
             "evidence": [
               "Prague mentioned on website"
             ]
           },
           {
-            "url": "https://www.epoptavka.cz/",
+            "url": "https://www.poptavej.cz/",
             "result": "ambiguous",
             "evidence": [
               "Prague mentioned on website"
@@ -5132,6 +5130,13 @@
           },
           {
             "url": "https://poptavky.epoptavka.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.tsrcr.cz/",
             "result": "ambiguous",
             "evidence": [
               "Prague mentioned on website"
@@ -5199,12 +5204,12 @@
       },
       "candidate_search_sources": [
         "https://rejstrik-firem.kurzy.cz/30050472/tridentstav-kv-sro/",
-        "https://rytinafacility.cz/",
-        "https://dodavatele.epoptavka.cz/",
-        "https://zakazky.epoptavka.cz/",
-        "https://www.epoptavka.cz/",
-        "https://www.facebook.com/groups/bydleni.nabidka.poptavka/",
-        "https://poptavky.epoptavka.cz/"
+        "https://hartstav.wbs.cz/",
+        "https://www.trikamon.cz/",
+        "https://www.poptavky.cz/",
+        "https://www.poptavej.cz/",
+        "https://poptavky.epoptavka.cz/",
+        "https://www.tsrcr.cz/"
       ],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
@@ -17597,7 +17602,7 @@
     "osm-node-13865633001": {
       "lead_id": "osm-node-13865633001",
       "name": "Jaroslav Šimák",
-      "checked_at": "2026-11-21",
+      "checked_at": "2026-12-08",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -18144,7 +18149,7 @@
     "osm-node-449771792": {
       "lead_id": "osm-node-449771792",
       "name": "AURUS REALITY JUDr. ZÁHORSKÝ s.r.o.",
-      "checked_at": "2026-11-26",
+      "checked_at": "2026-12-08",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -19265,27 +19270,100 @@
     "res-01121499": {
       "lead_id": "res-01121499",
       "name": "Václav Růt",
-      "checked_at": "2026-10-09",
+      "checked_at": "2026-12-08",
       "engine_version": 8,
-      "state": "researched",
+      "state": "audited",
       "discovery": {
-        "status": "search_unavailable",
+        "status": "searched",
         "queries": [
           "\"Václav Růt\" IČO 01121499 web",
           "\"Václav Růt\" Praha Construction & property kontakt",
           "\"Václav Růt\" \"Čerpadlová 1034\" web",
           "\"Václav Růt\" Praha služby reference poptávka"
         ],
-        "successful_queries": 0,
-        "candidates": [],
+        "successful_queries": 3,
+        "candidates": [
+          {
+            "url": "https://rejstriky.finance.cz/firma-vaclav-rut-01121499/vedeni-firmy",
+            "title": "Václav Růt Praha IČO 01121499 kontakty 15.03.2025 - Finance.cz",
+            "snippet": "Tato stránka obsahuje výpis dat z různých rejstříků pro firmu Václav Růt, která sídlí v obci Praha a bylo jí přiděleno IČO 01121499. Výpis obsahuje aktuální i historická data z obchodního rejstříku (Justice.cz) včetně sbírky listin a živnostenského rejstříku (RŽP)."
+          },
+          {
+            "url": "https://www.podnikatel.cz/rejstrik/vaclav-rut-01121499/",
+            "title": "Václav Růt - IČO 01121499 - Obchodní rejstřík na Podnikatel.cz",
+            "snippet": "Podrobnosti o firmě Václav Růt - IČO 01121499 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických subjektů, insolvenčního rejstříku…"
+          },
+          {
+            "url": "https://cz.linkedin.com/in/rutvaclav",
+            "title": "Václav Růt – Senior Solutions Architect at Coupa | LinkedInVáclav Růt, Praha, IČO: 01121499 - ARES | Peníze.czVáclav Růt, Praha - rejstřík podnikatelůVáclav Růt (IČO 01121499) — Fi",
+            "snippet": "Senior Solutions Architect at Coupa · Pracovní zkušenosti: Coupa · Vzdělání: Vysoká škola ekonomická v Praze · Lokalita: Hlavní město Praha · Přes 500 spojení na LinkedIn. Podívejte se na profil... Registr ekonomických subjektů - Václav Růt, IČO: 01121499, sídlo firmy, předmět podnikání firmy Václav Růt. Václav Růt Síd"
+          },
+          {
+            "url": "https://rejstrik.penize.cz/ares/01121499-vaclav-rut",
+            "title": "Václav Růt, Praha, IČO: 01121499 - ARES | Peníze.cz",
+            "snippet": "Registr ekonomických subjektů - Václav Růt, IČO: 01121499, sídlo firmy, předmět podnikání firmy Václav Růt."
+          },
+          {
+            "url": "https://www.chytryrejstrik.cz/ico-01121499/vaclav-rut",
+            "title": "Václav Růt, Praha - rejstřík podnikatelů",
+            "snippet": "Václav Růt Sídlo Praha. IČO: 01121499. podnikatel je plátce DPH. Rejstřík podnikatelů. Firemní profil. Rok založení 2012."
+          },
+          {
+            "url": "https://firmastat.cz/firma/01121499",
+            "title": "Václav Růt (IČO 01121499) — Firmastat",
+            "snippet": "Václav Růt, IČO 01121499, Fyzická osoba podnikající dle živnostenského zákona, sídlo Čerpadlová 1034, 190 00 Praha. Aktivní subjekt — základní údaje, statutárn…"
+          },
+          {
+            "url": "https://rutvaclav.cz/",
+            "title": "Václav Růt — Solution Architect, Applied AI",
+            "snippet": "Solution architect and hands-on engineer. Enterprise integrations and applied AI — multi-agent systems, MCP servers, RAG pipelines. Get in touch if you need help on a project. Prague, Czechia."
+          },
+          {
+            "url": "https://www.ceskefirmy.online/subjekt/01121499.html",
+            "title": "Informace o subjektu Václav Růt, IČO:01121499 | ČeskéFirmy.online",
+            "snippet": "Prohlédněte si aktualizované informace o subjektu Václav Růt, IČO:01121499, Praha Vysočany (Praha 9) a podívejte se na aktuální údaje."
+          },
+          {
+            "url": "https://www.finmag.cz/obchodni-rejstrik/ares/01121499-vaclav-rut",
+            "title": "Václav Růt, IČO: 01121499 - ARES - Finmag.cz",
+            "snippet": "Obchodní firma Václav Růt se sídlem Praha - Vysočany, Čerpadlová 1034/2a, 19000 a identifikačním číslem (IČO) 01121499."
+          },
+          {
+            "url": "https://rejstrik.penize.cz/vaclav-rut",
+            "title": "Václav Rut, Václav Růt - Obchodní rejstřík | Peníze.cz",
+            "snippet": "Václav Rut, Václav Růt výpis firem z Obchodního rejstříku, IČO firmy, adresa sídla firmy, pozice ve firmě, související firmy, vztahy ve firmách."
+          }
+        ],
         "errors": [
-          "DDGSException: No results found.",
-          "DDGSException: No results found.",
           "DDGSException: No results found."
         ],
-        "state": "SEARCH_UNAVAILABLE",
-        "website": "",
-        "examined": [],
+        "public_site_contacts": {
+          "emails": [],
+          "phones": [],
+          "source": "https://www.chytryrejstrik.cz/ico-01121499/vaclav-rut",
+          "evidence": "Explicit mailto/tel links on identity-matched business website"
+        },
+        "contact_matches": [],
+        "website": "https://www.chytryrejstrik.cz/ico-01121499/vaclav-rut",
+        "state": "VERIFIED_WEBSITE",
+        "identity": [
+          "Matching IČO on website",
+          "Matching business name on website",
+          "Matching Prague street address on website",
+          "Prague mentioned on website"
+        ],
+        "examined": [
+          {
+            "url": "https://www.chytryrejstrik.cz/ico-01121499/vaclav-rut",
+            "result": "identity_match",
+            "evidence": [
+              "Matching IČO on website",
+              "Matching business name on website",
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          }
+        ],
         "no_website_proven": false
       },
       "registry": {
@@ -19305,24 +19383,70 @@
         "director_lookup_status": "HTTPError"
       },
       "audit": {
-        "state": "not_run",
-        "reason": "No independently verified company website"
+        "state": "observed",
+        "checked_at": "2026-12-08",
+        "website": "https://www.chytryrejstrik.cz/ico-01121499/vaclav-rut",
+        "devices": {
+          "desktop": {
+            "title": "Václav Růt, Praha - rejstřík podnikatelů",
+            "description": "Václav Růt Sídlo Praha. IČO: 01121499. podnikatel je plátce DPH. Rejstřík podnikatelů. Firemní profil. Rok založení 2012. ",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 170,
+            "small_text_elements": 1,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 45,
+            "contact_action": false,
+            "form_count": 1,
+            "booking_links": 0,
+            "http_status": 200
+          },
+          "navigation_errors": [],
+          "mobile": {
+            "title": "Václav Růt, Praha - rejstřík podnikatelů",
+            "description": "Václav Růt Sídlo Praha. IČO: 01121499. podnikatel je plátce DPH. Rejstřík podnikatelů. Firemní profil. Rok založení 2012. ",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 133,
+            "small_text_elements": 9,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 45,
+            "contact_action": false,
+            "form_count": 1,
+            "booking_links": 0,
+            "http_status": 200
+          }
+        },
+        "transport": {
+          "state": "https_available",
+          "http_url": null,
+          "observed_url": "https://www.chytryrejstrik.cz/ico-01121499/vaclav-rut"
+        },
+        "objective_issues": [],
+        "screenshots": "Attached as private GitHub Actions run artifact (browser screenshots).",
+        "visual_design_review": "human_review_required",
+        "website_score": null
       },
       "buying_signals": [],
       "dossier": {
         "title": "Václav Růt — research dossier",
         "facts": [
           "The business is listed at Čerpadlová 1034, Praha, 19000.",
-          "Independent searches did not verify a standalone business website. This is NOT proof no website exists.",
+          "An independently identity-matched business website was found: https://www.chytryrejstrik.cz/ico-01121499/vaclav-rut.",
           "ARES confirms registration for IČO 01121499 dated 2012-09-26."
         ],
         "offer": "B2B website with project references and enquiry workflow",
-        "outreach_angle": "Confirm current official website and booking channel with the business before proposing a website.",
+        "outreach_angle": "Review existing website with the owner and establish a real unmet conversion goal before proposing a redesign.",
         "observed_issues": [],
         "buying_signals": [],
         "sources": [
           "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
-          "https://ares.gov.cz/ekonomicke-subjekty?ico=01121499"
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=01121499",
+          "https://www.chytryrejstrik.cz/ico-01121499/vaclav-rut"
         ],
         "estimated_deal_czk": [
           30000,
@@ -19342,11 +19466,24 @@
           "Screenshots and DOM observations are not a human/AI aesthetic design review."
         ]
       },
-      "candidate_search_sources": [],
+      "candidate_search_sources": [
+        "https://rejstriky.finance.cz/firma-vaclav-rut-01121499/vedeni-firmy",
+        "https://www.podnikatel.cz/rejstrik/vaclav-rut-01121499/",
+        "https://cz.linkedin.com/in/rutvaclav",
+        "https://rejstrik.penize.cz/ares/01121499-vaclav-rut",
+        "https://www.chytryrejstrik.cz/ico-01121499/vaclav-rut",
+        "https://firmastat.cz/firma/01121499",
+        "https://rutvaclav.cz/"
+      ],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
       "contact_evidence": [],
-      "verified_site_public_contacts": {},
+      "verified_site_public_contacts": {
+        "emails": [],
+        "phones": [],
+        "source": "https://www.chytryrejstrik.cz/ico-01121499/vaclav-rut",
+        "evidence": "Explicit mailto/tel links on identity-matched business website"
+      },
       "owner_verified": false,
       "buyer_interest_verified": false
     },
@@ -19523,27 +19660,89 @@
     "res-01183648": {
       "lead_id": "res-01183648",
       "name": "Dipl.Ing. Hausenblas Karel",
-      "checked_at": "2026-10-09",
+      "checked_at": "2026-12-08",
       "engine_version": 8,
-      "state": "researched",
+      "state": "audited",
       "discovery": {
-        "status": "search_unavailable",
+        "status": "partial_search",
         "queries": [
           "\"Dipl.Ing. Hausenblas Karel\" IČO 01183648 web",
           "\"Dipl.Ing. Hausenblas Karel\" Praha Construction & property kontakt",
           "\"Dipl.Ing. Hausenblas Karel\" \"U Havlíčkových sadů 1526\" web",
           "\"Dipl.Ing. Hausenblas Karel\" Praha služby reference poptávka"
         ],
-        "successful_queries": 0,
-        "candidates": [],
+        "successful_queries": 1,
+        "candidates": [
+          {
+            "url": "https://ceskadata.cz/01183648",
+            "title": "Dipl.Ing. Hausenblas Karel, Praha – IČO 01183648",
+            "snippet": "Registr ekonomických subjektů u této firmy počet zaměstnanců neuvádí. Kde sídlí Dipl.Ing. Hausenblas Karel? Sídlo je zapsáno na adrese U Havlíčkových sadů 1526/7, Vinohrady (Praha 2), 12000 Praha. Na stejné adrese je zapsáno dalších 14 firem. Jaké IČO má Dipl.Ing. Hausenblas Karel? IČO je 01183648."
+          },
+          {
+            "url": "https://www.podnikatel.cz/rejstrik/dipl-ing-hausenblas-karel-01183648/",
+            "title": "Dipl.Ing. Hausenblas Karel - IČO 01183648 - Obchodní rejstřík ...",
+            "snippet": "Podrobnosti o firmě Dipl.Ing. Hausenblas Karel - IČO 01183648 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických subjektů,…"
+          },
+          {
+            "url": "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/dipl-ing-hausenblas-karel",
+            "title": "Dipl.-Ing. Karel Hausenblas - Česká komora architektů",
+            "snippet": "Dipl.-Ing. Karel Hausenblas Číslo autorizace 04037 Typ autorizace A: obor architektura (A.1) UP: obor územní plánování (A.2) Typ členství Aktivní člen Kontakt U Havlíčkových sadů 7 120 00 Praha 2 Hlavní město Praha Profesní datová schránka: smticvs kaha@centrum.cz 222 512 559"
+          },
+          {
+            "url": "https://rejstrik.penize.cz/ares/01183648-dipl-ing-hausenblas-karel",
+            "title": "Dipl.Ing. Hausenblas Karel, Praha, IČO: 01183648 - ARES ...",
+            "snippet": "Sep 23, 2026 · Tento výpis z RES obsahuje údaje o společnosti Dipl.Ing. Hausenblas Karel. Údaje byly staženy 29. 1. 2026 z datové služby dle IČO 01183648. Z důvodu ochrany osobních údajů nejsou na stránce data narození a úplné adresy fyzických osob."
+          },
+          {
+            "url": "https://www.mesec.cz/rejstrik-firem/firma-dipl-ing-hausenblas-karel-01183648",
+            "title": "Dipl.Ing. Hausenblas Karel, IČO: (01183648), výpis z ...",
+            "snippet": "Najdete zde informace o Dipl.Ing. Hausenblas Karel. Výpis dat z živnostenského i obchodního rejstříku a ze statistického úřadu"
+          },
+          {
+            "url": "https://firmastat.cz/firma/01183648",
+            "title": "Dipl.Ing. Hausenblas Karel (IČO 01183648) — Firmastat",
+            "snippet": "Dipl.Ing. Hausenblas Karel, IČO 01183648, Fyzická osoba podnikající dle jiných zákonů než živnostenského a zákona o zemědělství, sídlo U Havlíčkových sadů 1526…"
+          },
+          {
+            "url": "https://www.finmag.cz/obchodni-rejstrik/ares/01183648-dipl-ing-hausenblas-karel",
+            "title": "Dipl.Ing. Hausenblas Karel, IČO: 01183648 - ARES - Finmag.cz",
+            "snippet": "Údaje o Dipl.Ing. Hausenblas Karel, Praha - Vinohrady, U Havlíčkových sadů 1526/7, 12000, IČO: 01183648 byly staženy 2. 2. 2024 z webové stránky justice.cz a služby RES, která sdružuje několik veřejných rejstříků včetně obchodního rejstříku."
+          }
+        ],
         "errors": [
           "DDGSException: No results found.",
           "DDGSException: No results found.",
           "DDGSException: No results found."
         ],
-        "state": "SEARCH_UNAVAILABLE",
-        "website": "",
-        "examined": [],
+        "public_site_contacts": {
+          "emails": [
+            "info@ceskadata.cz"
+          ],
+          "phones": [],
+          "source": "https://ceskadata.cz/01183648",
+          "evidence": "Explicit mailto/tel links on identity-matched business website"
+        },
+        "contact_matches": [],
+        "website": "https://ceskadata.cz/01183648",
+        "state": "VERIFIED_WEBSITE",
+        "identity": [
+          "Matching IČO on website",
+          "Matching business name on website",
+          "Matching Prague street address on website",
+          "Prague mentioned on website"
+        ],
+        "examined": [
+          {
+            "url": "https://ceskadata.cz/01183648",
+            "result": "identity_match",
+            "evidence": [
+              "Matching IČO on website",
+              "Matching business name on website",
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          }
+        ],
         "no_website_proven": false
       },
       "registry": {
@@ -19558,24 +19757,70 @@
         "director_lookup_status": "HTTPError"
       },
       "audit": {
-        "state": "not_run",
-        "reason": "No independently verified company website"
+        "state": "observed",
+        "checked_at": "2026-12-08",
+        "website": "https://ceskadata.cz/01183648",
+        "devices": {
+          "desktop": {
+            "title": "Dipl.Ing. Hausenblas Karel, Praha – IČO 01183648",
+            "description": "Dipl.Ing. Hausenblas Karel (IČO 01183648): fyzická osoba podnikající dle jiných zákonů než živnostenského a zákona o zemědělství v Praze, vznik 2012. Architektonické činnosti. Postavení mezi podnikateli v oboru a městě.",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 211,
+            "small_text_elements": 16,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 0,
+            "contact_action": true,
+            "form_count": 2,
+            "booking_links": 0,
+            "http_status": 200
+          },
+          "navigation_errors": [],
+          "mobile": {
+            "title": "Dipl.Ing. Hausenblas Karel, Praha – IČO 01183648",
+            "description": "Dipl.Ing. Hausenblas Karel (IČO 01183648): fyzická osoba podnikající dle jiných zákonů než živnostenského a zákona o zemědělství v Praze, vznik 2012. Architektonické činnosti. Postavení mezi podnikateli v oboru a městě.",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 181,
+            "small_text_elements": 12,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 0,
+            "contact_action": true,
+            "form_count": 2,
+            "booking_links": 0,
+            "http_status": 200
+          }
+        },
+        "transport": {
+          "state": "https_available",
+          "http_url": null,
+          "observed_url": "https://ceskadata.cz/01183648"
+        },
+        "objective_issues": [],
+        "screenshots": "Attached as private GitHub Actions run artifact (browser screenshots).",
+        "visual_design_review": "human_review_required",
+        "website_score": null
       },
       "buying_signals": [],
       "dossier": {
         "title": "Dipl.Ing. Hausenblas Karel — research dossier",
         "facts": [
           "The business is listed at U Havlíčkových sadů 1526, Praha, 12000.",
-          "Independent searches did not verify a standalone business website. This is NOT proof no website exists.",
+          "An independently identity-matched business website was found: https://ceskadata.cz/01183648.",
           "ARES confirms registration for IČO 01183648 dated 2012-10-22."
         ],
         "offer": "B2B website with project references and enquiry workflow",
-        "outreach_angle": "Confirm current official website and booking channel with the business before proposing a website.",
+        "outreach_angle": "Review existing website with the owner and establish a real unmet conversion goal before proposing a redesign.",
         "observed_issues": [],
         "buying_signals": [],
         "sources": [
           "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
-          "https://ares.gov.cz/ekonomicke-subjekty?ico=01183648"
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=01183648",
+          "https://ceskadata.cz/01183648"
         ],
         "estimated_deal_czk": [
           30000,
@@ -19590,11 +19835,26 @@
           "Screenshots and DOM observations are not a human/AI aesthetic design review."
         ]
       },
-      "candidate_search_sources": [],
+      "candidate_search_sources": [
+        "https://ceskadata.cz/01183648",
+        "https://www.podnikatel.cz/rejstrik/dipl-ing-hausenblas-karel-01183648/",
+        "https://www.cka.cz/svet-architektury/architekti-a-projekty/seznam-architektu/dipl-ing-hausenblas-karel",
+        "https://rejstrik.penize.cz/ares/01183648-dipl-ing-hausenblas-karel",
+        "https://www.mesec.cz/rejstrik-firem/firma-dipl-ing-hausenblas-karel-01183648",
+        "https://firmastat.cz/firma/01183648",
+        "https://www.finmag.cz/obchodni-rejstrik/ares/01183648-dipl-ing-hausenblas-karel"
+      ],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
       "contact_evidence": [],
-      "verified_site_public_contacts": {},
+      "verified_site_public_contacts": {
+        "emails": [
+          "info@ceskadata.cz"
+        ],
+        "phones": [],
+        "source": "https://ceskadata.cz/01183648",
+        "evidence": "Explicit mailto/tel links on identity-matched business website"
+      },
       "owner_verified": false,
       "buyer_interest_verified": false
     },
@@ -19867,27 +20127,111 @@
     "res-01453467": {
       "lead_id": "res-01453467",
       "name": "TH Mácháč s.r.o.",
-      "checked_at": "2026-10-09",
+      "checked_at": "2026-12-08",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
-        "status": "search_unavailable",
+        "status": "partial_search",
         "queries": [
           "\"TH Mácháč s.r.o.\" IČO 01453467 web",
           "\"TH Mácháč s.r.o.\" Praha Construction & property kontakt",
           "\"TH Mácháč s.r.o.\" \"Sousedíkova 970\" web",
           "\"TH Mácháč s.r.o.\" Praha služby reference poptávka"
         ],
-        "successful_queries": 0,
-        "candidates": [],
+        "successful_queries": 1,
+        "candidates": [
+          {
+            "url": "https://www.dnb.com/business-directory/company-profiles.th_mácháč_sro.579b0ce25f22d50595eea0cff6a4ca38.html",
+            "title": "TH Mácháč s.r.o. Company Profile | Praha, Hlavní město Praha ...",
+            "snippet": "Find company research, competitor information, contact details & financial data for TH Mácháč s.r.o. of Praha, Hlavní město Praha. Get the latest business insights from Dun & Bradstreet."
+          },
+          {
+            "url": "https://www.epoptavka.cz/",
+            "title": "Poptávky a zakázky | ePoptávka.cz",
+            "snippet": "Hledáte toho nejvhodnějšího řemeslníka, dodavatele anebo firmu ve vaší lokalitě? Díky největšímu poptávkovému systému nebude mít nouzi o zakázky a to, ať jste zedník, stavař, podnikatel anebo státní firma."
+          },
+          {
+            "url": "https://zakazky.epoptavka.cz/",
+            "title": "Poptávky od veřejných subjektů | ePoptávka.cz",
+            "snippet": "Poptávky od veřejných subjektů FAQ Poptávky od veřejných subjektů jsou podlimitní veřejné zakázky a veřejné zakázky malého rozsahu. Vypisují je veřejné subjekty a subjekty státní správy z ČR – krajské a obecní úřady, státní školská zařízení i další instituce."
+          },
+          {
+            "url": "https://www.mha.cz/",
+            "title": "MHA - REALIZUJEME MARKETING,",
+            "snippet": "REALIZUJEME MARKETING, KTERÝ JE VIDĚT Od nápadu až po dokončený projekt. Vše z jednoho místa. naše služby poptávka"
+          },
+          {
+            "url": "https://www.poptavky.cz/",
+            "title": "Monitoring obchodních příležitostí v ČR • Poptavky.cz",
+            "snippet": "Poptávka: termovizní analýza úniků tepla bytového domu, Praha Služby Poradenství Energetické audity Služby Poradenství Provádění analýz okres Praha 8. 12. 2026 (dnes)"
+          },
+          {
+            "url": "https://www.poptavej.cz/",
+            "title": "Poptávky a veřejné zakázky | Poptávej.cz",
+            "snippet": "Poptávej.cz je poptávkový systém zaměřený na porovnání nabídky služeb a zboží z celé ČR, kde je zadání poptávky zcela zdarma. Každá poptávka zároveň slouží jako zdroj obchodních příležitostí pro firmy."
+          },
+          {
+            "url": "https://poptavky.epoptavka.cz/",
+            "title": "Databáze poptávek",
+            "snippet": "Poptávám: úklid kanceláří, 1× týdně před 4 hodinami Praha Služby Firma Praha 4 Kunratice zadáno 35 poptávek"
+          }
+        ],
         "errors": [
           "DDGSException: No results found.",
           "DDGSException: No results found.",
           "DDGSException: No results found."
         ],
-        "state": "SEARCH_UNAVAILABLE",
+        "state": "AMBIGUOUS",
         "website": "",
-        "examined": [],
+        "examined": [
+          {
+            "url": "https://www.dnb.com/business-directory/company-profiles.th_mácháč_sro.579b0ce25f22d50595eea0cff6a4ca38.html",
+            "result": "unreachable",
+            "reason": "HTTP_403"
+          },
+          {
+            "url": "https://www.epoptavka.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://zakazky.epoptavka.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.mha.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.poptavky.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.poptavej.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://poptavky.epoptavka.cz/",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          }
+        ],
         "no_website_proven": false
       },
       "registry": {
@@ -19950,7 +20294,15 @@
           "Screenshots and DOM observations are not a human/AI aesthetic design review."
         ]
       },
-      "candidate_search_sources": [],
+      "candidate_search_sources": [
+        "https://www.dnb.com/business-directory/company-profiles.th_mácháč_sro.579b0ce25f22d50595eea0cff6a4ca38.html",
+        "https://www.epoptavka.cz/",
+        "https://zakazky.epoptavka.cz/",
+        "https://www.mha.cz/",
+        "https://www.poptavky.cz/",
+        "https://www.poptavej.cz/",
+        "https://poptavky.epoptavka.cz/"
+      ],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
       "contact_evidence": [],
@@ -27360,7 +27712,7 @@
     "osm-node-10994350329": {
       "lead_id": "osm-node-10994350329",
       "name": "Bytcentrum",
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-08",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -27652,7 +28004,7 @@
     "osm-node-11225321358": {
       "lead_id": "osm-node-11225321358",
       "name": "Collection MSJ",
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-08",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -28201,7 +28553,7 @@
     "osm-node-11227630033": {
       "lead_id": "osm-node-11227630033",
       "name": "domark",
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-08",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -43809,7 +44161,7 @@
     "res-30142849": {
       "lead_id": "res-30142849",
       "name": "Volodymyr Nikonov",
-      "checked_at": "2026-10-24",
+      "checked_at": "2026-12-08",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -43820,119 +44172,15 @@
           "\"Volodymyr Nikonov\" \"Václavské náměstí 788\" web",
           "\"Volodymyr Nikonov\" Praha služby reference poptávka"
         ],
-        "successful_queries": 3,
-        "candidates": [
-          {
-            "url": "https://rejstriky.finance.cz/firma-volodymyr-nikonov-30142849",
-            "title": "Volodymyr Nikonov IČO 30142849 kontakty 19.10.2026 - Finance.cz",
-            "snippet": "Podrobnosti o firmě Volodymyr Nikonov IČO 30142849 kontakty 19.10.2026 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických subjektů…"
-          },
-          {
-            "url": "https://aleo.com/int/company/volodymyr-nikonov",
-            "title": "Company Volodymyr Nikonov, Gdańsk - NIP, KRS, REGON, opinions ...",
-            "snippet": "Check NIP, REGON and KRS of the Volodymyr Nikonov company. See the customers' opinions. Get to know the connections between companies. Data is fetched from CEIDG register."
-          },
-          {
-            "url": "https://rejstrik-firem.kurzy.cz/osoby/280047/",
-            "title": "VOLODYMYR NIKONOV - rejstříky, události | Kurzy.cz",
-            "snippet": "Statistické údaje o jméně Volodymyr Nikonov v rejstřících V existujících společnostech je zapsána 1 osoba. Jméno bylo nebo je zapsáno v 1 existující společnosti a má celkem 2 aktuální záznamy a nemá žádný historický záznam. Jméno nebylo zapsáno v žádné již zaniklé společnosti. Jméno Volodymyr Nikonov není zapsáno v živ"
-          },
-          {
-            "url": "https://rejstrik-firem.kurzy.cz/osoba/2686447/",
-            "title": "VOLODYMYR NIKONOV Ukrajina - Obchodní rejstřík | Kurzy.cz",
-            "snippet": "Souhrnné informace k osobě VOLODYMYR NIKONOV Ukrajina Tato stránka obsahuje informace o osobě VOLODYMYR NIKONOV Ukrajina, které jsou uvedeny ve veřejných rejstřících a jsou tedy ze zákona veřejné *. Osoba VOLODYMYR NIKONOV aktuálně působíaktuálně působí a působilav 1 společnostiv 1 společnosti."
-          },
-          {
-            "url": "https://rejstrik.penize.cz/volodymyr-nikonov",
-            "title": "Volodymyr Nikonov - Obchodní rejstřík | Peníze.cz",
-            "snippet": "Volodymyr Nikonov výpis firem z Obchodního rejstříku, IČO firmy, adresa sídla firmy, pozice ve firmě, související firmy, vztahy ve firmách."
-          },
-          {
-            "url": "https://monitorfirm.pb.pl/firma/volodymyr-nikonov/",
-            "title": "VOLODYMYR NIKONOV, NIP 5842826281. monitorfirm.pb.pl",
-            "snippet": "VOLODYMYR NIKONOV (NIP 5842826281). Dane firm. Numery REGON, KRS i NIP firmy, adres, kontakt, telefon, mapa, zarząd."
-          },
-          {
-            "url": "https://www.gowork.pl/volodymyr-nikonov,25656942/dane-kontaktowe-firmy",
-            "title": "Volodymyr Nikonov Warszawa - telefon, adres, NIP - GoWork.pl",
-            "snippet": "Zobacz dane kontaktowe, korespondencyjne i adresowe firmy Volodymyr Nikonov Gdańsk: adresy, NIP, numery telefonów, infolinie, email."
-          },
-          {
-            "url": "https://jasnadata.cz/person/7f75a38be5ce408e967fea91b47a3d2f47ecab17/companies/?page=1",
-            "title": "VOLODYMYR NIKONOV - Jasnadata.cz",
-            "snippet": "Bezplatné firemní údaje pro VOLODYMYR NIKONOV. Základní informace, vlastnictví, ředitelé a další"
-          },
-          {
-            "url": "https://www.facebook.com/volodymyr.nikonov/",
-            "title": "Volodymyr Nikonov - Facebook",
-            "snippet": "Volodymyr Nikonov is on Facebook. Join Facebook to connect with Volodymyr Nikonov and others you may know. Facebook gives people the power to share and makes the world more open and connected."
-          },
-          {
-            "url": "https://www.facebook.com/DaramisGroup/",
-            "title": "Daramis | Prague - Facebook",
-            "snippet": "Oct 15, 2026 · Daramis, Prague. 5,984 followers · 21 talking about this · 10 were here. Daramis je developerská společnost se zaměřením na rezidenční a komerční prostory a budovy."
-          },
-          {
-            "url": "https://cs.wikipedia.org/wiki/Stýblův_dům",
-            "title": "Stýblův dům – Wikipedie",
-            "snippet": "Stýblův dům je rohový kancelářský a prodejní dům postavený v novorenesančním stylu na křižovatce Václavského náměstí a Vodičkovy ulice, na adrese č. p. 788/30, 110 00 na Novém Městě, Praha 1. Budova vznikla jako moderní zázemí pro nakladatelství B. Stýblo vlastněné Adolfem B. Stýblem. Autorem návrhu byl stavitel a arch"
-          },
-          {
-            "url": "https://regiony.kurzy.cz/praha/vaclavske-namesti/788-30/firmy-vypis/",
-            "title": "Václavské náměstí 788/30, Nové Město, 110 00 Praha 1, objekt ...Václavské náměstí 788/30 (Adresa) • Mapy.comStýblův dům (Historická budova) • Mapy.comStýblův dům – WikipedieVáclavs",
-            "snippet": "Václavské náměstí 788/30, Nové Město, 110 00 Praha 1 - informace o poště a PSČ, údaje z katastru nemovitostí a katastrální mapa, statistické údaje o objektu, GPS pozice pro navigaci, informace o firmách, osobách a živnostech z veřejného rejstříku. Mapa Václavské náměstí 788/30 (Adresa) – detailní mapa okolí (základní, "
-          },
-          {
-            "url": "https://mapy.com/cs/?source=addr&id=9105574",
-            "title": "Václavské náměstí 788/30 (Adresa) • Mapy.com",
-            "snippet": "Mapa Václavské náměstí 788/30 (Adresa) – detailní mapa okolí (základní, turistická, satelitní, panoramatická, atd.), plánování trasy, GPS a mnoho dalšího na Mapy.com."
-          },
-          {
-            "url": "https://2gis.cz/praha/geo/12948484583872261",
-            "title": "Václavské náměstí, 788/30 on the map of Prahy — 2GIS",
-            "snippet": "Václavské náměstí, 788/30 on the map, entrances, zip code, companies in the building and easy ways to get to the place"
-          }
-        ],
+        "successful_queries": 2,
+        "candidates": [],
         "errors": [
+          "DDGSException: No results found.",
           "DDGSException: No results found."
         ],
-        "state": "AMBIGUOUS",
+        "state": "SEARCH_UNAVAILABLE",
         "website": "",
-        "examined": [
-          {
-            "url": "https://aleo.com/int/company/volodymyr-nikonov",
-            "result": "unreachable",
-            "reason": "HTTP_403"
-          },
-          {
-            "url": "https://monitorfirm.pb.pl/firma/volodymyr-nikonov/",
-            "result": "unreachable",
-            "reason": "HTTP_403"
-          },
-          {
-            "url": "https://www.gowork.pl/volodymyr-nikonov,25656942/dane-kontaktowe-firmy",
-            "result": "unreachable",
-            "reason": "HTTP_403"
-          },
-          {
-            "url": "https://jasnadata.cz/person/7f75a38be5ce408e967fea91b47a3d2f47ecab17/companies/?page=1",
-            "result": "unreachable",
-            "reason": "HTTP_523"
-          },
-          {
-            "url": "https://mapy.com/en/?source=addr&id=9105574",
-            "result": "ambiguous",
-            "evidence": []
-          },
-          {
-            "url": "https://2gis.cz/praha/geo/12948484583872261",
-            "result": "ambiguous",
-            "evidence": [
-              "Matching Prague street address on website",
-              "Prague mentioned on website"
-            ]
-          }
-        ],
+        "examined": [],
         "no_website_proven": false
       },
       "registry": {
@@ -44003,15 +44251,7 @@
           "Screenshots and DOM observations are not a human/AI aesthetic design review."
         ]
       },
-      "candidate_search_sources": [
-        "https://rejstriky.finance.cz/firma-volodymyr-nikonov-30142849",
-        "https://aleo.com/int/company/volodymyr-nikonov",
-        "https://rejstrik-firem.kurzy.cz/osoby/280047/",
-        "https://rejstrik-firem.kurzy.cz/osoba/2686447/",
-        "https://rejstrik.penize.cz/volodymyr-nikonov",
-        "https://monitorfirm.pb.pl/firma/volodymyr-nikonov/",
-        "https://www.gowork.pl/volodymyr-nikonov,25656942/dane-kontaktowe-firmy"
-      ],
+      "candidate_search_sources": [],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
       "contact_evidence": [],
@@ -44022,7 +44262,7 @@
     "res-30143608": {
       "lead_id": "res-30143608",
       "name": "Dmytro Makarenko",
-      "checked_at": "2026-10-24",
+      "checked_at": "2026-12-08",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -44033,55 +44273,98 @@
           "\"Dmytro Makarenko\" \"náměstí Přátelství 1518\" web",
           "\"Dmytro Makarenko\" Praha služby reference poptávka"
         ],
-        "successful_queries": 2,
+        "successful_queries": 3,
         "candidates": [
           {
             "url": "https://rejstriky.finance.cz/firma-dmytro-makarenko-30143608/kontakty",
             "title": "Dmytro Makarenko IČO 30143608 kontakty 18.10.2026 - Finance.cz",
-            "snippet": "Podrobnosti o firmě Dmytro Makarenko IČO 30143608 kontakty 18.10.2026 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických subjektů a…"
-          },
-          {
-            "url": "https://rejstriky.finance.cz/firma-dmytro-makarenko-30143608",
-            "title": "Dmytro Makarenko IČO 30143608 kontakty 20.10.2026 - Finance.cz",
-            "snippet": "Podrobnosti o firmě Dmytro Makarenko IČO 30143608 kontakty 20.10.2026 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických subjektů a…"
-          },
-          {
-            "url": "https://rejstrik-firem.kurzy.cz/osoba/1049710/",
-            "title": "Dmytro Makarenko Ukrajina - Obchodní rejstřík | Kurzy.cz",
-            "snippet": "Nov 4, 1998 · Souhrnné informace k osobě Dmytro Makarenko Ukrajina Tato stránka obsahuje informace o osobě Dmytro Makarenko Ukrajina, které jsou uvedeny ve veřejných rejstřících a jsou tedy ze zákona veřejné *. Osoba Dmytro Makarenko aktuálně působíaktuálně působí a působilav 1 společnostiv 1 společnosti."
-          },
-          {
-            "url": "https://de.linkedin.com/in/dmytro-makarenko-105582151",
-            "title": "Dmytro Makarenko – Berlin, Berlin, Deutschland | Berufliches ...Dmytro Makarenko, Kotljarevského Ivana, dům 43 v obchodním ...Dmytro Makarenko - C#/.NET Developer | LinkedInDmytro ",
-            "snippet": "Ort: Berlin · 500+ Kontakte auf LinkedIn. Sehen Sie sich das Profil von Dmytro Makarenko Dmytro Makarenko auf LinkedIn, einer professionellen Community mit mehr als 1 Milliarde Mitgliedern, an. Dmytro Makarenko, Kotljarevského Ivana, dům 43, Buča, Bučanský okres, Kyjevská oblast, 082 92, Ukrajina v obchodním rejstříku."
+            "snippet": "Tato stránka obsahuje výpis dat z různých rejstříků pro firmu Dmytro Makarenko, která sídlí v obci a bylo jí přiděleno IČO 30143608. Výpis obsahuje aktuální i historická data z obchodního rejstříku (Justice.cz) včetně sbírky listin a živnostenského rejstříku (RŽP)."
           },
           {
             "url": "https://www.podnikatel.cz/rejstrik/osoby/dmytro-makarenko-4276036/",
             "title": "Dmytro Makarenko, Kotljarevského Ivana, dům 43 v obchodním ...",
-            "snippet": "Dmytro Makarenko, Kotljarevského Ivana, dům 43, Buča, Bučanský okres, Kyjevská oblast, 082 92, Ukrajina v obchodním rejstříku. Adresa sídla, pozice ve…"
+            "snippet": "Osoby stejného jména Dmytro Makarenko Sídlo podnikání: Krym, Simferopol, Kozacka 16, Ukrajina Působí ve firmě SIRMA v.o.s."
           },
           {
-            "url": "https://www.linkedin.com/pub/dir/Dmytro+(Dima)/Makarenko",
-            "title": "Dmytro Makarenko - C#/.NET Developer | LinkedIn",
-            "snippet": "View Dmytro Makarenko’s profile on LinkedIn, a professional community of 1 billion members."
+            "url": "https://rejstrik-firem.kurzy.cz/osoba/3562565/",
+            "title": "Dmytro Makarenko Ukrajina - Obchodní rejstřík | Kurzy.cz",
+            "snippet": "Jun 22, 2022 · Souhrnné informace k osobě Dmytro Makarenko Ukrajina Tato stránka obsahuje informace o osobě Dmytro Makarenko Ukrajina, které jsou uvedeny ve veřejných rejstřících a jsou tedy ze zákona veřejné *."
           },
           {
-            "url": "https://www.zoominfo.com/p/Dmytro-Makarenko/7484570312",
-            "title": "Dmytro Makarenko Email & Phone Number | Frontend ... - ZoomInfo",
-            "snippet": "Get the details of Dmytro Makarenko's business profile including email address, phone number, work history and more."
+            "url": "https://www.gowork.pl/dmytro-makarenko,27318430/dane-kontaktowe-firmy",
+            "title": "Kontakt - Dmytro Makarenko Kraków - telefon, adres, NIP ...",
+            "snippet": "Zobacz dane kontaktowe, korespondencyjne i adresowe firmy Dmytro Makarenko Kraków: adresy, NIP, numery telefonów, infolinie, email."
+          },
+          {
+            "url": "https://www.finreg.sk/subjekt/18687677",
+            "title": "Dmytro Makarenko - finančný prehľad | FinReg.sk - finančný ...",
+            "snippet": "Oct 23, 2026 · Dmytro Makarenko (IČO 30143608, DIČ 18687677) – od 2026. Zisk, tržby, dlhy a daňové údaje. | FinReg.sk - finančný register"
+          },
+          {
+            "url": "https://www.zoominfo.com/p/Dmytro-Makarenko/-1622279580",
+            "title": "Dmytro Makarenko Email & Phone Number | Internet Trading ...",
+            "snippet": "Apr 3, 2024 · Get the details of Dmytro Makarenko's business profile including email address, phone number, work history and more."
+          },
+          {
+            "url": "https://www.podnikatel.cz/rejstrik/dmytro-makarenko-30143608/",
+            "title": "Dmytro Makarenko - IČO 30143608 - Obchodní rejstřík na ...",
+            "snippet": "Jakékoli požadavky na jejich úpravu či odstranění je proto nutné směřovat na zdroj MFČR, konkrétně na e-mail: ares@mfcr.cz. Data ohledně právní formy, předmětu podnikání, kapitálu, odpovědných osobách a ostatních skutečnostech jsou přebírána z veřejné databáze Ministerstva spravedlnosti ČR (MSČR)."
+          },
+          {
+            "url": "https://rejstrik-firem.kurzy.cz/osoba/1049710/",
+            "title": "Dmytro Makarenko Ukrajina - Obchodní rejstřík | Kurzy.cz",
+            "snippet": "Nov 4, 1998 · Dmytro Makarenko Ukrajina - Obchodní rejstřík, propojení na firmy, historie změn v rejstříku."
+          },
+          {
+            "url": "http://khai.edu/en/staff-member/dmytro-makarenko",
+            "title": "Dmytro Makarenko - khai.edu",
+            "snippet": "Dmytro Makarenko CV Senior Lecturer of the Department of Ecology and Technogenic Safety"
+          },
+          {
+            "url": "https://intergeo26-hintefairs.expoplatform.com/participants/77443",
+            "title": "Dmytro Makarenko - intergeo26-hintefairs.expoplatform.com",
+            "snippet": "My name is Dmytro Makarenko, Chairman of the State Service of Ukraine for Geodesy, Cartography and Cadastre (StateGeoCadastre)."
+          },
+          {
+            "url": "https://www.instagram.com/dm.makarenko/",
+            "title": "Dmytro Makarenko (@dm.makarenko) • Instagram photos and videos",
+            "snippet": "51 Followers, 298 Following, 17 Posts - Dmytro Makarenko (@dm.makarenko) on Instagram: \"\""
           }
         ],
         "errors": [
-          "DDGSException: No results found.",
           "DDGSException: No results found."
         ],
         "state": "AMBIGUOUS",
         "website": "",
         "examined": [
           {
-            "url": "https://www.zoominfo.com/p/Dmytro-Makarenko/7484570312",
+            "url": "https://www.gowork.pl/dmytro-makarenko,27318430/dane-kontaktowe-firmy",
             "result": "unreachable",
             "reason": "HTTP_403"
+          },
+          {
+            "url": "https://www.finreg.sk/subjekt/18687677",
+            "result": "unreachable",
+            "reason": "HTTP_403"
+          },
+          {
+            "url": "https://www.zoominfo.com/p/Dmytro-Makarenko/-1622279580",
+            "result": "unreachable",
+            "reason": "HTTP_403"
+          },
+          {
+            "url": "http://khai.edu/en/staff-member/dmytro-makarenko",
+            "result": "ambiguous",
+            "evidence": [
+              "Matching business name on website"
+            ]
+          },
+          {
+            "url": "https://intergeo26-hintefairs.expoplatform.com/participants/77443",
+            "result": "ambiguous",
+            "evidence": [
+              "Matching business name on website"
+            ]
           }
         ],
         "no_website_proven": false
@@ -44156,12 +44439,12 @@
       },
       "candidate_search_sources": [
         "https://rejstriky.finance.cz/firma-dmytro-makarenko-30143608/kontakty",
-        "https://rejstriky.finance.cz/firma-dmytro-makarenko-30143608",
-        "https://rejstrik-firem.kurzy.cz/osoba/1049710/",
-        "https://de.linkedin.com/in/dmytro-makarenko-105582151",
         "https://www.podnikatel.cz/rejstrik/osoby/dmytro-makarenko-4276036/",
-        "https://www.linkedin.com/pub/dir/Dmytro+(Dima)/Makarenko",
-        "https://www.zoominfo.com/p/Dmytro-Makarenko/7484570312"
+        "https://rejstrik-firem.kurzy.cz/osoba/3562565/",
+        "https://www.gowork.pl/dmytro-makarenko,27318430/dane-kontaktowe-firmy",
+        "https://www.finreg.sk/subjekt/18687677",
+        "https://www.zoominfo.com/p/Dmytro-Makarenko/-1622279580",
+        "https://www.podnikatel.cz/rejstrik/dmytro-makarenko-30143608/"
       ],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
@@ -44173,9 +44456,9 @@
     "res-30143861": {
       "lead_id": "res-30143861",
       "name": "Andrei Ivanenco",
-      "checked_at": "2026-10-24",
+      "checked_at": "2026-12-08",
       "engine_version": 8,
-      "state": "audited",
+      "state": "researched",
       "discovery": {
         "status": "searched",
         "queries": [
@@ -44185,76 +44468,14 @@
           "\"Andrei Ivanenco\" Praha služby reference poptávka"
         ],
         "successful_queries": 2,
-        "candidates": [
-          {
-            "url": "https://www.zivefirmy.cz/ico-30143861",
-            "title": "Andrei Ivanenco - Živéfirmy.cz",
-            "snippet": "Firma: Andrei Ivanenco IČ: 30143861 Právní forma: Zahraniční fyzická osoba Adresa: náměstí Přátelství 1518/3, Hostivař, Praha, 10200"
-          },
-          {
-            "url": "https://www.mesec.cz/rejstrik-firem/firma-andrei-ivanenco-30143861",
-            "title": "Andrei Ivanenco, IČO: (30143861), výpis z rejstříků firem a ...",
-            "snippet": "Najdete zde informace o Andrei Ivanenco. Výpis dat z živnostenského i obchodního rejstříku a ze statistického úřadu"
-          },
-          {
-            "url": "https://www.facebook.com/groups/233005118353567/",
-            "title": "Řemeslníci Praha a okolí - Facebook",
-            "snippet": "2 days ago · Poptávka a nabídka nejen řemeslných prací v Praze a středočeském kraji."
-          },
-          {
-            "url": "https://zakazky.epoptavka.cz/",
-            "title": "Poptávky od veřejných subjektů | ePoptávka.cz",
-            "snippet": "Poptávky od veřejných subjektů FAQ Poptávky od veřejných subjektů jsou podlimitní veřejné zakázky a veřejné zakázky malého rozsahu. Vypisují je veřejné subjekty a subjekty státní správy z ČR – krajské a obecní úřady, státní školská zařízení i další instituce."
-          },
-          {
-            "url": "https://www.epoptavka.cz/",
-            "title": "Poptávky a zakázky | ePoptávka.cz",
-            "snippet": "Hledáte toho nejvhodnějšího řemeslníka, dodavatele anebo firmu ve vaší lokalitě? Díky největšímu poptávkovému systému nebude mít nouzi o zakázky a to, ať jste zedník, stavař, podnikatel anebo státní firma."
-          },
-          {
-            "url": "https://www.poptavky.cz/",
-            "title": "Monitoring obchodních příležitostí v ČR • Poptavky.cz",
-            "snippet": "Monitorujeme pro Vás a kategorizujeme poptávky a veřejné zakázky z nejvýznamnějších zdrojů."
-          },
-          {
-            "url": "https://poptavky.epoptavka.cz/",
-            "title": "Databáze poptávek",
-            "snippet": "Největší databáze obchodních příležitostí v ČR. Najděte poptávky, které pomohou v růstu Vašemu podnikání."
-          }
-        ],
+        "candidates": [],
         "errors": [
           "DDGSException: No results found.",
           "DDGSException: No results found."
         ],
-        "public_site_contacts": {
-          "emails": [
-            "info@iinfo.cz"
-          ],
-          "phones": [],
-          "source": "https://www.mesec.cz/rejstrik-firem/firma-andrei-ivanenco-30143861",
-          "evidence": "Explicit mailto/tel links on identity-matched business website"
-        },
-        "contact_matches": [],
-        "website": "https://www.mesec.cz/rejstrik-firem/firma-andrei-ivanenco-30143861",
-        "state": "VERIFIED_WEBSITE",
-        "identity": [
-          "Matching IČO on website",
-          "Matching business name on website",
-          "Matching Prague street address on website",
-          "Prague mentioned on website"
-        ],
-        "examined": [
-          {
-            "url": "https://www.mesec.cz/rejstrik-firem/firma-andrei-ivanenco-30143861",
-            "result": "identity_match",
-            "evidence": [
-              "Matching IČO on website",
-              "Matching business name on website",
-              "Matching Prague street address on website",
-              "Prague mentioned on website"
-            ]
-          }
-        ],
+        "state": "SEARCH_UNAVAILABLE",
+        "website": "",
+        "examined": [],
         "no_website_proven": false
       },
       "registry": {
@@ -44269,53 +44490,8 @@
         "director_lookup_status": "HTTPError"
       },
       "audit": {
-        "state": "observed",
-        "checked_at": "2026-10-24",
-        "website": "https://www.mesec.cz/rejstrik-firem/firma-andrei-ivanenco-30143861",
-        "devices": {
-          "desktop": {
-            "title": "Andrei Ivanenco, IČO: (30143861), výpis z rejstříků firem a OSVČ - Firmy.euro.cz",
-            "description": "Najdete zde informace o Andrei Ivanenco. Výpis dat z živnostenského i obchodního rejstříku a ze statistického úřadu",
-            "viewport_meta": true,
-            "h1_count": 1,
-            "horizontal_overflow_px": 0,
-            "visible_text_elements": 95,
-            "small_text_elements": 0,
-            "broken_images": 0,
-            "images_missing_alt": 0,
-            "images_count": 8,
-            "contact_action": true,
-            "form_count": 0,
-            "booking_links": 0,
-            "http_status": 200
-          },
-          "navigation_errors": [],
-          "mobile": {
-            "title": "Andrei Ivanenco, IČO: (30143861), výpis z rejstříků firem a OSVČ - Firmy.euro.cz",
-            "description": "Najdete zde informace o Andrei Ivanenco. Výpis dat z živnostenského i obchodního rejstříku a ze statistického úřadu",
-            "viewport_meta": true,
-            "h1_count": 1,
-            "horizontal_overflow_px": 0,
-            "visible_text_elements": 72,
-            "small_text_elements": 0,
-            "broken_images": 0,
-            "images_missing_alt": 0,
-            "images_count": 8,
-            "contact_action": true,
-            "form_count": 0,
-            "booking_links": 0,
-            "http_status": 200
-          }
-        },
-        "transport": {
-          "state": "https_available",
-          "http_url": null,
-          "observed_url": "https://www.mesec.cz/rejstrik-firem/firma-andrei-ivanenco-30143861"
-        },
-        "objective_issues": [],
-        "screenshots": "Attached as private GitHub Actions run artifact (browser screenshots).",
-        "visual_design_review": "human_review_required",
-        "website_score": null
+        "state": "not_run",
+        "reason": "No independently verified company website"
       },
       "buying_signals": [
         {
@@ -44329,11 +44505,11 @@
         "title": "Andrei Ivanenco — research dossier",
         "facts": [
           "The business is listed at náměstí Přátelství 1518, Praha, 10200.",
-          "An independently identity-matched business website was found: https://www.mesec.cz/rejstrik-firem/firma-andrei-ivanenco-30143861.",
+          "Independent searches did not verify a standalone business website. This is NOT proof no website exists.",
           "ARES confirms registration for IČO 30143861 dated 2026-10-12."
         ],
         "offer": "B2B website with project references and enquiry workflow",
-        "outreach_angle": "Review existing website with the owner and establish a real unmet conversion goal before proposing a redesign.",
+        "outreach_angle": "Confirm current official website and booking channel with the business before proposing a website.",
         "observed_issues": [],
         "buying_signals": [
           {
@@ -44345,8 +44521,7 @@
         ],
         "sources": [
           "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
-          "https://ares.gov.cz/ekonomicke-subjekty?ico=30143861",
-          "https://www.mesec.cz/rejstrik-firem/firma-andrei-ivanenco-30143861"
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30143861"
         ],
         "estimated_deal_czk": [
           30000,
@@ -44361,33 +44536,18 @@
           "Screenshots and DOM observations are not a human/AI aesthetic design review."
         ]
       },
-      "candidate_search_sources": [
-        "https://www.zivefirmy.cz/ico-30143861",
-        "https://www.mesec.cz/rejstrik-firem/firma-andrei-ivanenco-30143861",
-        "https://www.facebook.com/groups/233005118353567/",
-        "https://zakazky.epoptavka.cz/",
-        "https://www.epoptavka.cz/",
-        "https://www.poptavky.cz/",
-        "https://poptavky.epoptavka.cz/"
-      ],
+      "candidate_search_sources": [],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
       "contact_evidence": [],
-      "verified_site_public_contacts": {
-        "emails": [
-          "info@iinfo.cz"
-        ],
-        "phones": [],
-        "source": "https://www.mesec.cz/rejstrik-firem/firma-andrei-ivanenco-30143861",
-        "evidence": "Explicit mailto/tel links on identity-matched business website"
-      },
+      "verified_site_public_contacts": {},
       "owner_verified": false,
       "buyer_interest_verified": false
     },
     "res-30144001": {
       "lead_id": "res-30144001",
       "name": "Alexei Cherkasov",
-      "checked_at": "2026-10-24",
+      "checked_at": "2026-12-08",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -44401,39 +44561,39 @@
         "successful_queries": 1,
         "candidates": [
           {
-            "url": "https://www.linkedin.com/pub/dir/Alexei/Cherkasov",
-            "title": "2 \"Alexei Cherkasov\" profiles | LinkedIn",
-            "snippet": "View the profiles of professionals named \"Alexei Cherkasov\" on LinkedIn. There are 2 professionals named \"Alexei Cherkasov\", who use LinkedIn to exchange information, ideas ..."
+            "url": "https://rejstriky.finance.cz/firma-alexei-cherkasov-30144001",
+            "title": "Alexei Cherkasov Praha 2 IČO 30144001 kontakty 30.10.2026 ...",
+            "snippet": "Tato stránka obsahuje výpis dat z různých rejstříků pro firmu Alexei Cherkasov, která sídlí v obci Praha 2 a bylo jí přiděleno IČO 30144001. Výpis obsahuje aktuální i historická data z obchodního rejstříku (Justice.cz) včetně sbírky listin a živnostenského rejstříku (RŽP)."
           },
           {
-            "url": "https://www.facebook.com/groups/233005118353567/",
-            "title": "Řemeslníci Praha a okolí - Facebook",
-            "snippet": "2 days ago · Poptávka a nabídka nejen řemeslných prací v Praze a středočeském kraji."
+            "url": "https://www.alexeycherkasov.com/",
+            "title": "Alexey Cherkasov - UI UX Designer",
+            "snippet": "Mobile. UX/UI Extracker Researched, prototyped and designed Construction's first and only Change Order Review platform as Extracker. 2021 ⤷ Extracker Share"
           },
           {
-            "url": "https://www.aaapoptavka.cz/zadat-poptavku/0",
-            "title": "Zadání poptávky | AAAPoptávka.cz",
-            "snippet": "Zadejte si poptávku ZDARMA. Vaše poptávka bude rozeslána ověřeným dodavatelům z celé ČR. První reakce na poptávky obdržíte již do několika hodin. Vyzkoušejte největší poptávkový systém."
+            "url": "https://www.finreg.sk/subjekt/18687666",
+            "title": "Alexei Cherkasov - finančný prehľad | FinReg.sk - finančný ...",
+            "snippet": "Oct 23, 2026 · Alexei Cherkasov (IČO 30144001, DIČ 18687666) – od 2026. Zisk, tržby, dlhy a daňové údaje. | FinReg.sk - finančný register"
           },
           {
-            "url": "https://zakazky.epoptavka.cz/",
-            "title": "Poptávky od veřejných subjektů | ePoptávka.cz",
-            "snippet": "Poptávky od veřejných subjektů FAQ Poptávky od veřejných subjektů jsou podlimitní veřejné zakázky a veřejné zakázky malého rozsahu. Vypisují je veřejné subjekty a subjekty státní správy z ČR – krajské a obecní úřady, státní školská zařízení i další instituce."
+            "url": "https://www.linkedin.com/in/alexey-cherkasov-70011a1a",
+            "title": "Alexey Cherkasov - Atterra | LinkedInAlexey Cherkasov (@icherkasov) • Instagram photos and videosB2 Assets – I správa nemovitostí si zaslouží tu nejlepší péči",
+            "snippet": "With the right prompts, tools like ChatGPT can speed up planning without sacrificing quality. Whether you’re a solo researcher juggling it all or part of a seasoned UX team, generative AI can help... 408 Followers, 387 Following, 261 Posts - Alexey Cherkasov (@icherkasov) on Instagram: \"\" B2 Assets snímá ze svých klien"
           },
           {
-            "url": "https://www.epoptavka.cz/",
-            "title": "Poptávky a zakázky | ePoptávka.cz",
-            "snippet": "Hledáte toho nejvhodnějšího řemeslníka, dodavatele anebo firmu ve vaší lokalitě? Díky největšímu poptávkovému systému nebude mít nouzi o zakázky a to, ať jste zedník, stavař, podnikatel anebo státní firma."
+            "url": "https://www.instagram.com/icherkasov/",
+            "title": "Alexey Cherkasov (@icherkasov) • Instagram photos and videos",
+            "snippet": "408 Followers, 387 Following, 261 Posts - Alexey Cherkasov (@icherkasov) on Instagram: \"\""
           },
           {
-            "url": "https://poptavky.epoptavka.cz/",
-            "title": "Databáze poptávek",
-            "snippet": "Největší databáze obchodních příležitostí v ČR. Najděte poptávky, které pomohou v růstu Vašemu podnikání."
+            "url": "https://www.b2assets.cz/",
+            "title": "B2 Assets – I správa nemovitostí si zaslouží tu nejlepší péči",
+            "snippet": "B2 Assets snímá ze svých klientů starosti v oblasti property a facility managementu. Spravujeme pro vás logistické, retailové a kancelářské plochy, abyste se vy mohli soustředit výhradně na vlastní byznys."
           },
           {
-            "url": "https://www.poptavky.cz/",
-            "title": "Monitoring obchodních příležitostí v ČR • Poptavky.cz",
-            "snippet": "Monitorujeme pro Vás a kategorizujeme poptávky a veřejné zakázky z nejvýznamnějších zdrojů."
+            "url": "https://vces.cz/",
+            "title": "Skupina VCES",
+            "snippet": "Zaměřujeme se na generální dodávky staveb a komplexní development projektů. Patříme k předním stavebním společnostem působícím v České republice a na Slovensku."
           }
         ],
         "errors": [
@@ -44445,35 +44605,24 @@
         "website": "",
         "examined": [
           {
-            "url": "https://www.aaapoptavka.cz/zadat-poptavku/0",
+            "url": "https://www.alexeycherkasov.com/",
+            "result": "ambiguous",
+            "evidence": []
+          },
+          {
+            "url": "https://www.finreg.sk/subjekt/18687666",
+            "result": "unreachable",
+            "reason": "HTTP_403"
+          },
+          {
+            "url": "https://www.b2assets.cz/",
             "result": "ambiguous",
             "evidence": [
               "Prague mentioned on website"
             ]
           },
           {
-            "url": "https://zakazky.epoptavka.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://www.epoptavka.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://poptavky.epoptavka.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://www.poptavky.cz/",
+            "url": "https://vces.cz/",
             "result": "ambiguous",
             "evidence": [
               "Prague mentioned on website"
@@ -44485,11 +44634,11 @@
       "registry": {
         "state": "registry_found",
         "ico": "30144001",
-        "legal_name": "Alexei Cherkasov",
+        "legal_name": "Alexej Sergejevič Čerkasov",
         "registered_at": "2026-10-12",
         "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30144001",
         "decision_maker": {
-          "name": "Alexei Cherkasov",
+          "name": "Alexej Sergejevič Čerkasov",
           "role": "Registered sole trader",
           "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30144001",
           "verified_scope": "Registered operator; purchasing authority unverified"
@@ -44537,7 +44686,7 @@
           100000
         ],
         "decision_maker": {
-          "name": "Alexei Cherkasov",
+          "name": "Alexej Sergejevič Čerkasov",
           "role": "Registered sole trader",
           "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30144001",
           "verified_scope": "Registered operator; purchasing authority unverified"
@@ -44551,13 +44700,13 @@
         ]
       },
       "candidate_search_sources": [
-        "https://www.linkedin.com/pub/dir/Alexei/Cherkasov",
-        "https://www.facebook.com/groups/233005118353567/",
-        "https://www.aaapoptavka.cz/zadat-poptavku/0",
-        "https://zakazky.epoptavka.cz/",
-        "https://www.epoptavka.cz/",
-        "https://poptavky.epoptavka.cz/",
-        "https://www.poptavky.cz/"
+        "https://rejstriky.finance.cz/firma-alexei-cherkasov-30144001",
+        "https://www.alexeycherkasov.com/",
+        "https://www.finreg.sk/subjekt/18687666",
+        "https://www.linkedin.com/in/alexey-cherkasov-70011a1a",
+        "https://www.instagram.com/icherkasov/",
+        "https://www.b2assets.cz/",
+        "https://vces.cz/"
       ],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
@@ -44569,7 +44718,7 @@
     "res-30145643": {
       "lead_id": "res-30145643",
       "name": "Davyd Kuksenko",
-      "checked_at": "2026-10-24",
+      "checked_at": "2026-12-08",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -44583,74 +44732,69 @@
         "successful_queries": 2,
         "candidates": [
           {
-            "url": "https://rejstrik-firem.kurzy.cz/27163857/construction-property-management-sro/",
-            "title": "Construction & Property Management s.r.o. , Praha IČO ...",
-            "snippet": "5 days ago · Construction & Property Management s.r.o., Na příkopě, Praha, výpis z obchodního rejstříku - adresa sídla firmy, majitelé, vedení firmy, založení a vznik ..."
-          },
-          {
             "url": "https://private-construction.cz/kontakt",
             "title": "Kontakt - private-construction.cz",
-            "snippet": "Na Hroudě 43, 110 00 Praha 10 - Strašnice Společnost je od 13. září 2011 zapsaná v obchodním rejstříku vedeném u Městského soudu v Praze, oddíl C, vložka 184222."
+            "snippet": "Kontakt Private Construction s.r.o. Telefon: +420 723 057 671 Email: info@private-construction.cz IČ: 24160377 DIČ: CZ24160377 ID datové schránky: XXXXXXX"
+          },
+          {
+            "url": "https://rejstrik-firem.kurzy.cz/27163857/construction-property-management-sro/",
+            "title": "Construction & Property Management s.r.o. , Praha IČO ...",
+            "snippet": "Kde je sídlo firmy Construction & Property Management s.r.o.? Sídlo firmy Construction & Property Management s.r.o. je Na příkopě 859/22, Nové Město (Praha 1), 110 00 Praha."
+          },
+          {
+            "url": "https://www.vinci-construction.cz/kontakt",
+            "title": "Kontakt | VINCI Construction CS",
+            "snippet": "Na této stránce naleznete všechny potřebné kontaktní informace, abyste se s námi mohli snadno spojit a získat odpovědi na vaše dotazy nebo požadavky."
           },
           {
             "url": "https://www.linkedin.com/in/david-kuksenko-192a36115",
             "title": "David Kuksenko - General Contractor at D&J Complete ...",
-            "snippet": "General Contractor at D&J Complete Construction, Real Estate Agent at Key Associates, Service Manager at Foreign Performance · Experienced Service Manager with a demonstrated history of ..."
+            "snippet": "General Contractor at D&J Complete Construction, Real Estate Agent at Key Associates, Service Manager at Foreign Performance · Experienced Service Manager with a demonstrated history of working..."
           },
           {
-            "url": "https://www.linkedin.com/pub/dir/+/Kuksenko",
-            "title": "90+ \"Kuksenko\" profiles | LinkedIn",
-            "snippet": "View the profiles of professionals named \"Kuksenko\" on LinkedIn. There are 100+ professionals named \"Kuksenko\", who use LinkedIn to exchange information, ideas, and opportunities."
+            "url": "https://www.krspraha.com/en",
+            "title": "Construction company in Czechia | KovoRekoStav s.r.o.",
+            "snippet": "KovoRekoStav s.r.o. is a full service licensed construction company specializing in residential and commercial construction, remodeling and renovations in the Czech Republic."
           },
           {
-            "url": "https://rocketreach.co/david-kuksenko-email_198547798",
-            "title": "David Kuksenko Email & Phone Number | Key Associates ...",
-            "snippet": "David Kuksenko brings experience from previous roles at Foreign Performance, Salad World and D&J Construction Company, Inc.. David Kuksenko holds a 2015 - 2017 Bachelor of Science - BS in Business Administration and Management, General @ University of Southern Indiana."
+            "url": "https://www.podnikatel.cz/rejstrik/davyd-kuksenko-30145643/",
+            "title": "Davyd Kuksenko - IČO 30145643 - Obchodní rejstřík na ...",
+            "snippet": "Jakékoli požadavky na jejich úpravu či odstranění je proto nutné směřovat na zdroj MFČR, konkrétně na e-mail: ares@mfcr.cz. Data ohledně právní formy, předmětu podnikání, kapitálu, odpovědných osobách a ostatních skutečnostech jsou přebírána z veřejné databáze Ministerstva spravedlnosti ČR (MSČR)."
           },
           {
-            "url": "https://cz.linkedin.com/in/davyd-kuksenko-580b9b374",
-            "title": "Davyd Kuksenko – -- | LinkedIn",
-            "snippet": "-- · Cílevědomý, komunikativní a spolehlivý člověk s pozitivním přístupem. Mám bohaté zkušenosti z různých pracovních prostředí, rychle se učím a umím se přizpůsobit novým situacím. Rád pracuji s lidmi a vždy hledám způsoby, jak se dál rozvíjet. Také ve volném čase se líčím a vystupuju jako Drag Queen po cele ČR. · Pra"
+            "url": "https://cuzk.gov.cz/Kontakty.aspx",
+            "title": "ČÚZK - Kontakty - cuzk",
+            "snippet": "6 days ago · Oznámení o vyhlášení výběrového řízení na obsazení pracovního místa Bezpečnostní ředitel/ka, audit bezpečnosti resortu. Oznámení o vyhlášení výběrového řízení na obsazení pracovního místa Metodika zeměměřictví - SMD a ZABAGED. Oznámení o vyhlášení výběrového řízení na obsazení pracovního místa Vedoucí samo"
           },
           {
-            "url": "https://www.sreality.cz/en/project-detail/slunecne-terasy-reporyje/39866",
-            "title": "Slunečné terasy Řeporyje • Sreality.cz",
-            "snippet": "1 property in the current offer of properties in the development project Slunečné terasy Řeporyje The largest offer of real estate in the Czech Republic (110,680 estates) with search on the map and filtering with dozens of parameters"
+            "url": "https://poptavky.epoptavka.cz/praha",
+            "title": "Praha | Databáze poptávek | ePoptávka.cz",
+            "snippet": "Poptávám: pravidelný vývoz žumpy, cca 9 m3 Včera (7. 12. 2026) Praha Služby Aleš P. Praha 9 - Hloubětín"
           },
           {
-            "url": "https://www.epoptavka.cz/reference",
-            "title": "Reference | ePoptávka.cz",
-            "snippet": "Reference od dodavatelů BS textil s.r.o. Ing. Bohuslav Voda Společnost BS textil s.r.o. se zabývá bytovým textilem, potahovými a dekoračními materiály v metráži. Poptávkový systém ePoptávka.cz využívají již od jeho vzniku."
-          },
-          {
-            "url": "https://www.poptavej.cz/poptavky/sluzby",
-            "title": "Služby - Poptávky | Poptávej.cz",
-            "snippet": "Denně nové poptávky z oboru Služby a poradenství. Získejte nové obchodní příležitosti z vašeho oboru činnosti nebo si zadejte zcela zdarma jakoukoliv poptávku po službách a zboží."
-          },
-          {
-            "url": "https://poptavky.epoptavka.cz/sluzby",
-            "title": "Služby | Databáze poptávek | ePoptávka.cz",
-            "snippet": "Poptávky z kategorie: Služby Služby je rozsáhlá kategorie, kde každý týden najdete desítky poptávek z oblasti služeb. Například jde o účetní služby, právní služby, úklidové služby nebo specifické poptávky na jednorázové služby."
-          },
-          {
-            "url": "https://www.poptavej.cz/poptavky/kraj-praha",
-            "title": "Praha - Poptávky | Poptávej.cz",
-            "snippet": "Potravinářství Reality Reklama a tisk Řemesla Služby Stavební materiál Stavebnictví Stroje Strojírenství a průmysl Textil a oděvy Zabezpečení Zahrada Zemědělství Podle kraje Jihočeský Jihomoravský Karlovarský Královéhradecký Liberecký Moravskoslezský Olomoucký Pardubický Plzeňský Praha Středočeský Ústecký ..."
+            "url": "https://poptavky.epoptavka.cz/praha/sluzby",
+            "title": "Služby | Praha | Databáze poptávek | ePoptávka.cz",
+            "snippet": "Největší databáze obchodních příležitostí na služby. Najděte poptávky, které pomohou v růstu Vašemu podnikání."
           },
           {
             "url": "https://zakazky.epoptavka.cz/verejne-poptavky/praha",
             "title": "Praha | Poptávky od veřejných subjektů | ePoptávka.cz",
-            "snippet": "Největší databáze zakázek od veřejných subjektů. Najděte všechny vhodné zakázky pro Vaši firmu snadno a na jednom místě. Využijte jedničku na trhu."
+            "snippet": "Předběžná tržní konzultace: \"Servisní smlouva DDTS\" Dnes (8. 12. 2026) Praha Služby 20 — 50 000 Kč"
+          },
+          {
+            "url": "https://www.poptavky.cz/vyhledavani?filters[categories][0]=253",
+            "title": "Účetní služby •Katalog poptávek • Poptavky.cz",
+            "snippet": "Monitorujeme pro Vás a kategorizujeme poptávky a veřejné zakázky z nejvýznamnějších zdrojů v oboru Účetní služby."
+          },
+          {
+            "url": "https://www.poptavky.cz/poptavky/hlavni-mesto-praha/praha",
+            "title": "Praha •Katalog poptávek • Poptavky.cz",
+            "snippet": "Poptávka: preventivní servisní prohlídka elektrokotle, Praha 5 okres Praha 24. 11. 2026 (včera) 5 000 korun Popis zakázky: Hledáme odborníka na provedení preventivní servisní prohlídky elektrokotle Bosch Tronic 3500. Součástí prohlídky by mělo být vyčištění kotle a kontrola jeho stavu pro zajištění dobré funkčnosti."
           },
           {
             "url": "https://www.epoptavka.cz/?1",
             "title": "Poptávky a zakázky | ePoptávka.cz",
-            "snippet": "Hledáte toho nejvhodnějšího řemeslníka, dodavatele anebo firmu ve vaší lokalitě? Díky největšímu poptávkovému systému nebude mít nouzi o zakázky a to, ať jste zedník, stavař, podnikatel anebo státní firma."
-          },
-          {
-            "url": "https://zakazky.sluzby.cz/",
-            "title": "Zakázky a poptávky služeb v lokalitě Celá ČR",
-            "snippet": "Katalog poptávek je stále aktualizovaný našimi administrátory. Můžete vložit zdarma poptávku a oslovit tak široký okruh dodavatelů, firem a další poskytovatelů služeb. Neváhejte, přidání poptávky je zdarma. Jste dodavatel, poskytovatel služby, řemeslník? Budeme vám posílat aktuální zakázky, můžete reagovat na poptávky "
+            "snippet": "Poslední zadané poptávky Poptávám: návlekový materiál pro výrobu šperků před 1 minutou Praha Textil"
           }
         ],
         "errors": [
@@ -44668,31 +44812,28 @@
             ]
           },
           {
-            "url": "https://rocketreach.co/david-kuksenko-email_198547798",
-            "result": "unreachable",
-            "reason": "HTTP_403"
-          },
-          {
-            "url": "https://www.sreality.cz/en/project-detail/slunecne-terasy-reporyje/39866",
+            "url": "https://www.vinci-construction.cz/kontakt",
             "result": "ambiguous",
             "evidence": [
               "Prague mentioned on website"
             ]
           },
           {
-            "url": "https://www.epoptavka.cz/reference",
-            "result": "ambiguous",
-            "evidence": []
-          },
-          {
-            "url": "https://www.poptavej.cz/poptavky/sluzby",
+            "url": "https://www.krspraha.com/en",
             "result": "ambiguous",
             "evidence": [
               "Prague mentioned on website"
             ]
           },
           {
-            "url": "https://poptavky.epoptavka.cz/sluzby",
+            "url": "https://cuzk.gov.cz/Kontakty.aspx",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://poptavky.epoptavka.cz/praha",
             "result": "ambiguous",
             "evidence": [
               "Prague mentioned on website"
@@ -44706,7 +44847,14 @@
             ]
           },
           {
-            "url": "https://zakazky.sluzby.cz/",
+            "url": "https://www.poptavky.cz/poptavky/sluzby/ucetni-sluzby",
+            "result": "ambiguous",
+            "evidence": [
+              "Prague mentioned on website"
+            ]
+          },
+          {
+            "url": "https://www.epoptavka.cz/?1",
             "result": "ambiguous",
             "evidence": [
               "Prague mentioned on website"
@@ -44784,13 +44932,13 @@
         ]
       },
       "candidate_search_sources": [
-        "https://rejstrik-firem.kurzy.cz/27163857/construction-property-management-sro/",
         "https://private-construction.cz/kontakt",
+        "https://rejstrik-firem.kurzy.cz/27163857/construction-property-management-sro/",
+        "https://www.vinci-construction.cz/kontakt",
         "https://www.linkedin.com/in/david-kuksenko-192a36115",
-        "https://www.linkedin.com/pub/dir/+/Kuksenko",
-        "https://rocketreach.co/david-kuksenko-email_198547798",
-        "https://cz.linkedin.com/in/davyd-kuksenko-580b9b374",
-        "https://www.sreality.cz/en/project-detail/slunecne-terasy-reporyje/39866"
+        "https://www.krspraha.com/en",
+        "https://www.podnikatel.cz/rejstrik/davyd-kuksenko-30145643/",
+        "https://cuzk.gov.cz/Kontakty.aspx"
       ],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
@@ -44802,7 +44950,7 @@
     "res-30147018": {
       "lead_id": "res-30147018",
       "name": "Dmytro Shevchuk",
-      "checked_at": "2026-10-24",
+      "checked_at": "2026-12-08",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -44818,72 +44966,52 @@
           {
             "url": "https://rejstriky.finance.cz/firma-dmytro-shevchuk-30147018",
             "title": "Dmytro Shevchuk IČO 30147018 kontakty 18.10.2026 - Finance.cz",
-            "snippet": "Podrobnosti o firmě Dmytro Shevchuk IČO 30147018 kontakty 18.10.2026 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických subjektů a…"
+            "snippet": "Tato stránka obsahuje výpis dat z různých rejstříků pro firmu Dmytro Shevchuk, která sídlí v obci a bylo jí přiděleno IČO 30147018. Výpis obsahuje aktuální i historická data z obchodního rejstříku (Justice.cz) včetně sbírky listin a živnostenského rejstříku (RŽP)."
           },
           {
-            "url": "https://rejstriky.finance.cz/firma-dmytro-shevchuk-30147018/kontakty",
-            "title": "Dmytro Shevchuk Praha 6 IČO 30147018 kontakty 20.10.2026 ...",
-            "snippet": "Podrobnosti o firmě Dmytro Shevchuk Praha 6 IČO 30147018 kontakty 20.10.2026 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických…"
+            "url": "https://www.podnikatel.cz/rejstrik/dmytro-shevchuk-30147018/",
+            "title": "Dmytro Shevchuk - IČO 30147018 - Obchodní rejstřík na ...",
+            "snippet": "Podrobnosti o firmě Dmytro Shevchuk - IČO 30147018 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických subjektů, insolvenčního…"
+          },
+          {
+            "url": "https://www.linkedin.com/company/shevchukbc",
+            "title": "Shevchuk Building Company - LinkedIn",
+            "snippet": "The founder of the company, Dmytro Shevchuk, a graduate of the Kyiv University of Civil Engineering and Architecture, has been engaged in the construction business since 2010, and has also..."
+          },
+          {
+            "url": "https://www.finreg.sk/subjekt/18812818",
+            "title": "Dmytro Shevchuk - finančný prehľad | FinReg.sk - finančný ...",
+            "snippet": "Nov 6, 2026 · Dmytro Shevchuk (IČO 23755539, DIČ 18812818) – od 2026. Zisk, tržby, dlhy a daňové údaje. | FinReg.sk - finančný register"
+          },
+          {
+            "url": "https://rejstriky.finance.cz/firma-dmytro-shevchuk-23755539/obory-cinnosti",
+            "title": "Dmytro Shevchuk Praha IČO 23755539 kontakty 19.08.2026 ...",
+            "snippet": "Tato stránka obsahuje výpis dat z různých rejstříků pro firmu Dmytro Shevchuk, která sídlí v obci Praha a bylo jí přiděleno IČO 23755539. Výpis obsahuje aktuální i historická data z obchodního rejstříku (Justice.cz) včetně sbírky listin a živnostenského rejstříku (RŽP)."
+          },
+          {
+            "url": "https://uk.linkedin.com/in/dmytro-shevchuk-65a662251/en",
+            "title": "Dmytro Shevchuk - Executive director Private Enterprise ...",
+            "snippet": "· Experience: Private Enterprise \"Assol\" · Education: Hillel IT School · Location: Harbury · 8 connections on LinkedIn. View Dmytro Shevchuk’s profile on LinkedIn, a professional community of..."
+          },
+          {
+            "url": "https://www.northdata.com/Shevchuk,+Dmytro,+Praha/f6",
+            "title": "Dmytro Shevchuk, Prague, Czech Republic - North Data",
+            "snippet": "Company relations and network for Dmytro Shevchuk, Prague, Czech Republic: Asteria Dent s.r.o., D3-Digital Dental Design s.r.o., Inlay s.r.o., Integrated Medical Group s.r.o., Rychlé Zuby s.r.o."
+          },
+          {
+            "url": "https://rejstrik-firem.kurzy.cz/osoba/3466511/",
+            "title": "Dmytro Shevchuk Praha - Obchodní rejstřík | Kurzy.cz",
+            "snippet": "Feb 22, 2021 · Dmytro Shevchuk Praha - Obchodní rejstřík, propojení na firmy, historie změn v rejstříku."
+          },
+          {
+            "url": "https://rejstrik.penize.cz/ares/23755539-dmytro-shevchuk",
+            "title": "Dmytro Shevchuk, Praha, IČO: 23755539 - ARES | Peníze.cz",
+            "snippet": "Tento výpis z RES obsahuje údaje o společnosti Dmytro Shevchuk. Údaje byly staženy 2. 10. 2025 z datové služby dle IČO 23755539. Z důvodu ochrany osobních údajů nejsou na stránce data narození a úplné adresy fyzických osob."
           },
           {
             "url": "https://rejstrik-firem.kurzy.cz/zivnostnik/amiSp5uWkqs=",
             "title": "Dmytro Shevchuk - Živnostenský rejstřík | Kurzy.cz",
             "snippet": "Dmytro Shevchuk, podnikatel – kontakty, adresa, aktuální a historický výpis z živnostenského rejstříku a statistického úřadu."
-          },
-          {
-            "url": "https://www.northdata.com/Shevchuk,+Dmytro,+Praha/f6",
-            "title": "Dmytro Shevchuk, Prague, Czech Republic - North Data",
-            "snippet": "Company relations and network for Dmytro Shevchuk, Prague, Czech Republic: Asteria Dent s.r.o., D3-Digital Dental Design s.r.o., Inlay s.r.o., Integrated Medical ..."
-          },
-          {
-            "url": "https://www.linkedin.com/company/shevchukbc",
-            "title": "Shevchuk Building Company - LinkedIn",
-            "snippet": "The founder of the company, Dmytro Shevchuk, a graduate of the Kyiv University of Civil Engineering and Architecture, has been engaged in the construction business since 2010, and has also founded ..."
-          },
-          {
-            "url": "https://www.instagram.com/dshwch.k/",
-            "title": "Dmytro Shevchuk (@dshwch.k) • Instagram photos and videos",
-            "snippet": "1,924 Followers, 89 Following, 20 Posts - Dmytro Shevchuk (@dshwch.k) on Instagram: \"full time fx/metals.\""
-          },
-          {
-            "url": "https://intecracy.com/en/experts/dmytro-shevchuk/",
-            "title": "Dmytro Shevchuk | Intecracy Group",
-            "snippet": "Cloud solutions architect with 12 years of experience across Azure, AWS, and GCP. Specializes in enterprise workload migration, hybrid infrastructure, and FinOps practices for cost control. Leads managed services with SLA deployment for banks and telecom."
-          },
-          {
-            "url": "https://rejstriky.finance.cz/firma-dmytro-shevchuk-23755539/obory-cinnosti",
-            "title": "Dmytro Shevchuk Praha IČO 23755539 kontakty 19.08.2026 ...",
-            "snippet": "Podrobnosti o firmě Dmytro Shevchuk Praha IČO 23755539 kontakty 17.10.2026 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických…"
-          },
-          {
-            "url": "https://www.podnikatel.cz/rejstrik/dmytro-shevchuk-23755539/",
-            "title": "Dmytro Shevchuk - IČO 23755539 - Obchodní rejstřík na ...",
-            "snippet": "Podrobnosti o firmě Dmytro Shevchuk - IČO 23755539 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických subjektů, insolvenčního…"
-          },
-          {
-            "url": "https://rejstrik-firem.kurzy.cz/osoba/3466511/",
-            "title": "Dmytro Shevchuk Praha - Obchodní rejstřík | Kurzy.cz",
-            "snippet": "Feb 22, 2021 · Souhrnné informace k osobě Dmytro Shevchuk Praha Tato stránka obsahuje informace o osobě Dmytro Shevchuk Praha, které jsou uvedeny ve veřejných rejstřících a jsou tedy ze zákona veřejné *. Osoba Dmytro Shevchuk aktuálně působí aktuálně působí a působila v 5 společnostech v 5 společnostech."
-          },
-          {
-            "url": "https://www.podnikatel.cz/rejstrik/dmytro-shevchuk-23102411/",
-            "title": "Dmytro Shevchuk - IČO 23102411 - Obchodní rejstřík na ...",
-            "snippet": "Podrobnosti o firmě Dmytro Shevchuk - IČO 23102411 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických subjektů, insolvenčního…"
-          },
-          {
-            "url": "https://www.mesec.cz/rejstrik-firem/firma-dmytro-shevchuk-88859908",
-            "title": "Dmytro Shevchuk, IČO: (88859908), výpis z rejstříků firem a ...",
-            "snippet": "Najdete zde informace o Dmytro Shevchuk. Výpis dat z živnostenského i obchodního rejstříku a ze statistického úřadu"
-          },
-          {
-            "url": "https://www.podnikatel.cz/rejstrik/osoby/dmytro-shevchuk-4085964/",
-            "title": "Dmytro Shevchuk, Lucemburská 1856/40 v obchodním rejstříku ...",
-            "snippet": "Dmytro Shevchuk, Lucemburská 1856/40, Praha, 130 00, Česká republika v obchodním rejstříku. Adresa sídla, pozice ve firmě, vztahy mezi společnostmi a…"
-          },
-          {
-            "url": "https://www.podnikatel.cz/rejstrik/osoby/dmytro-shevchuk-2565412/",
-            "title": "Dmytro Shevchuk v obchodním rejstříku - Podnikatel.cz",
-            "snippet": "Dmytro Shevchuk, Zelene, Ukrajina v obchodním rejstříku. Adresa sídla, pozice ve firmě, vztahy mezi společnostmi a majiteli firem."
           }
         ],
         "errors": [
@@ -44893,19 +45021,12 @@
         "website": "",
         "examined": [
           {
-            "url": "https://www.northdata.com/Shevchuk,+Dmytro,+Praha/f6",
+            "url": "https://www.finreg.sk/subjekt/18812818",
             "result": "unreachable",
-            "reason": "HTTP_429"
+            "reason": "HTTP_403"
           },
           {
-            "url": "https://intecracy.com/en/experts/dmytro-shevchuk/",
-            "result": "ambiguous",
-            "evidence": [
-              "Matching business name on website"
-            ]
-          },
-          {
-            "url": "https://www.mesec.cz/rejstrik-firem/firma-dmytro-shevchuk-88859908",
+            "url": "https://www.northdata.com/Shevchuk,+Dmytro,+Praha/f6",
             "result": "ambiguous",
             "evidence": [
               "Matching business name on website",
@@ -44985,12 +45106,12 @@
       },
       "candidate_search_sources": [
         "https://rejstriky.finance.cz/firma-dmytro-shevchuk-30147018",
-        "https://rejstriky.finance.cz/firma-dmytro-shevchuk-30147018/kontakty",
-        "https://rejstrik-firem.kurzy.cz/zivnostnik/amiSp5uWkqs=",
-        "https://www.northdata.com/Shevchuk,+Dmytro,+Praha/f6",
+        "https://www.podnikatel.cz/rejstrik/dmytro-shevchuk-30147018/",
         "https://www.linkedin.com/company/shevchukbc",
-        "https://www.instagram.com/dshwch.k/",
-        "https://intecracy.com/en/experts/dmytro-shevchuk/"
+        "https://www.finreg.sk/subjekt/18812818",
+        "https://rejstriky.finance.cz/firma-dmytro-shevchuk-23755539/obory-cinnosti",
+        "https://uk.linkedin.com/in/dmytro-shevchuk-65a662251/en",
+        "https://www.northdata.com/Shevchuk,+Dmytro,+Praha/f6"
       ],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
@@ -84301,6 +84422,230 @@
         ],
         "phones": [],
         "source": "https://ceskadata.cz/30306230",
+        "evidence": "Explicit mailto/tel links on identity-matched business website"
+      },
+      "owner_verified": false,
+      "buyer_interest_verified": false
+    },
+    "res-30306345": {
+      "lead_id": "res-30306345",
+      "name": "Ivan Havrylenko",
+      "checked_at": "2026-12-08",
+      "engine_version": 8,
+      "state": "audited",
+      "discovery": {
+        "status": "searched",
+        "queries": [
+          "\"Ivan Havrylenko\" IČO 30306345 web",
+          "\"Ivan Havrylenko\" Praha Construction & property kontakt",
+          "\"Ivan Havrylenko\" \"Vokrojova 3377\" web",
+          "\"Ivan Havrylenko\" Praha služby reference poptávka"
+        ],
+        "successful_queries": 2,
+        "candidates": [
+          {
+            "url": "https://ceskadata.cz/30306345",
+            "title": "Ivan Havrylenko, Praha – IČO 30306345 - ceskadata.cz",
+            "snippet": "Ivan Havrylenko (IČO 30306345): fyzická osoba podnikající dle živnostenského zákona v Praze, vznik 2026. Příprava staveniště. Postavení mezi podnikateli v oboru a městě."
+          },
+          {
+            "url": "https://rejstriky.finance.cz/firma-ivan-havrylenko-30306345/kontakty",
+            "title": "Ivan Havrylenko IČO 30306345 kontakty 04.12.2026 - Finance.cz",
+            "snippet": "Podrobnosti o firmě Ivan Havrylenko IČO 30306345 kontakty 04.12.2026 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických subjektů a…"
+          },
+          {
+            "url": "https://rejstrik.penize.cz/ivan-havrylenko",
+            "title": "Ivan Havrylenko - Obchodní rejstřík | Peníze.cz",
+            "snippet": "Ivan Havrylenko výpis firem z Obchodního rejstříku, IČO firmy, adresa sídla firmy, pozice ve firmě, související firmy, vztahy ve firmách."
+          },
+          {
+            "url": "https://de.linkedin.com/in/ivan-havrylenko-30b3851a0",
+            "title": "Ivan Havrylenko – PEUKA GmbH | LinkedInIvan Havrylenko / Sweet ShopIvan Havrylenko (@ivanko_kariy) • Instagram photos and videos",
+            "snippet": "Sehen Sie sich das Profil von Ivan Havrylenko Ivan Havrylenko auf LinkedIn, einer professionellen Community mit mehr als 1 Milliarde Mitgliedern, an. 1 book Download the App Download on the App Store Get it on Google Play Letterer 133 Followers, 154 Following, 0 Posts - Ivan Havrylenko (@ivanko_kariy) on Instagram: \"\""
+          },
+          {
+            "url": "https://www.instagram.com/ivanko_kariy/",
+            "title": "Ivan Havrylenko (@ivanko_kariy) • Instagram photos and videos",
+            "snippet": "133 Followers, 154 Following, 0 Posts - Ivan Havrylenko (@ivanko_kariy) on Instagram: \"\""
+          },
+          {
+            "url": "https://github.com/havrydotdev/",
+            "title": "havrydotdev (Ivan Havrylenko) · GitHub",
+            "snippet": "A graph representing havrydotdev's contributions from July 13, 2025 to July 19, 2026. The contributions are 97% commits, 2% pull requests, 1% issues, 0% code review. havrydotdev has no activity yet for this period."
+          },
+          {
+            "url": "https://sweetshop.app/creators/ivan-havrylenko",
+            "title": "Ivan Havrylenko / Sweet Shop",
+            "snippet": "1 book Download the App Download on the App Store Get it on Google Play Letterer"
+          }
+        ],
+        "errors": [
+          "DDGSException: No results found.",
+          "DDGSException: No results found."
+        ],
+        "public_site_contacts": {
+          "emails": [
+            "info@ceskadata.cz"
+          ],
+          "phones": [],
+          "source": "https://ceskadata.cz/30306345",
+          "evidence": "Explicit mailto/tel links on identity-matched business website"
+        },
+        "contact_matches": [],
+        "website": "https://ceskadata.cz/30306345",
+        "state": "VERIFIED_WEBSITE",
+        "identity": [
+          "Matching IČO on website",
+          "Matching business name on website",
+          "Matching Prague street address on website",
+          "Prague mentioned on website"
+        ],
+        "examined": [
+          {
+            "url": "https://ceskadata.cz/30306345",
+            "result": "identity_match",
+            "evidence": [
+              "Matching IČO on website",
+              "Matching business name on website",
+              "Matching Prague street address on website",
+              "Prague mentioned on website"
+            ]
+          }
+        ],
+        "no_website_proven": false
+      },
+      "registry": {
+        "state": "registry_found",
+        "ico": "30306345",
+        "legal_name": "Ivan Havrylenko",
+        "registered_at": "2026-11-25",
+        "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30306345",
+        "decision_maker": {
+          "name": "Ivan Havrylenko",
+          "role": "Registered sole trader",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30306345",
+          "verified_scope": "Registered operator; purchasing authority unverified"
+        },
+        "contact_verified": false,
+        "statutory_members": [],
+        "director_lookup_status": "HTTPError"
+      },
+      "audit": {
+        "state": "observed",
+        "checked_at": "2026-12-08",
+        "website": "https://ceskadata.cz/30306345",
+        "devices": {
+          "desktop": {
+            "title": "Ivan Havrylenko, Praha – IČO 30306345",
+            "description": "Ivan Havrylenko (IČO 30306345): fyzická osoba podnikající dle živnostenského zákona v Praze, vznik 2026. Příprava staveniště. Postavení mezi podnikateli v oboru a městě.",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 203,
+            "small_text_elements": 15,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 0,
+            "contact_action": true,
+            "form_count": 2,
+            "booking_links": 0,
+            "http_status": 200
+          },
+          "navigation_errors": [],
+          "mobile": {
+            "title": "Ivan Havrylenko, Praha – IČO 30306345",
+            "description": "Ivan Havrylenko (IČO 30306345): fyzická osoba podnikající dle živnostenského zákona v Praze, vznik 2026. Příprava staveniště. Postavení mezi podnikateli v oboru a městě.",
+            "viewport_meta": true,
+            "h1_count": 1,
+            "horizontal_overflow_px": 0,
+            "visible_text_elements": 181,
+            "small_text_elements": 11,
+            "broken_images": 0,
+            "images_missing_alt": 0,
+            "images_count": 0,
+            "contact_action": true,
+            "form_count": 2,
+            "booking_links": 0,
+            "http_status": 200
+          }
+        },
+        "transport": {
+          "state": "https_available",
+          "http_url": null,
+          "observed_url": "https://ceskadata.cz/30306345"
+        },
+        "objective_issues": [],
+        "screenshots": "Attached as private GitHub Actions run artifact (browser screenshots).",
+        "visual_design_review": "human_review_required",
+        "website_score": null
+      },
+      "buying_signals": [
+        {
+          "claim": "Registered in the previous 24 months (ARES)",
+          "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30306345",
+          "date": "2026-11-25",
+          "evidence_type": "verified_registry"
+        }
+      ],
+      "dossier": {
+        "title": "Ivan Havrylenko — research dossier",
+        "facts": [
+          "The business is listed at Vokrojova 3377, Praha, 14300.",
+          "An independently identity-matched business website was found: https://ceskadata.cz/30306345.",
+          "ARES confirms registration for IČO 30306345 dated 2026-11-25."
+        ],
+        "offer": "B2B website with project references and enquiry workflow",
+        "outreach_angle": "Review existing website with the owner and establish a real unmet conversion goal before proposing a redesign.",
+        "observed_issues": [],
+        "buying_signals": [
+          {
+            "claim": "Registered in the previous 24 months (ARES)",
+            "url": "https://ares.gov.cz/ekonomicke-subjekty?ico=30306345",
+            "date": "2026-11-25",
+            "evidence_type": "verified_registry"
+          }
+        ],
+        "sources": [
+          "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30306345",
+          "https://ceskadata.cz/30306345"
+        ],
+        "estimated_deal_czk": [
+          30000,
+          100000
+        ],
+        "decision_maker": {
+          "name": "Ivan Havrylenko",
+          "role": "Registered sole trader",
+          "source": "https://ares.gov.cz/ekonomicke-subjekty?ico=30306345",
+          "verified_scope": "Registered operator; purchasing authority unverified"
+        },
+        "decision_maker_status": "Unverified — registry official-director identification not automated",
+        "confidence": "preliminary",
+        "limitations": [
+          "No search can conclusively prove a business has no website.",
+          "Buyer interest, project budget and decision-maker authority are not yet verified.",
+          "Screenshots and DOM observations are not a human/AI aesthetic design review."
+        ]
+      },
+      "candidate_search_sources": [
+        "https://ceskadata.cz/30306345",
+        "https://rejstriky.finance.cz/firma-ivan-havrylenko-30306345/kontakty",
+        "https://rejstrik.penize.cz/ivan-havrylenko",
+        "https://de.linkedin.com/in/ivan-havrylenko-30b3851a0",
+        "https://www.instagram.com/ivanko_kariy/",
+        "https://github.com/havrydotdev/",
+        "https://sweetshop.app/creators/ivan-havrylenko"
+      ],
+      "website_need_verified": false,
+      "contact_method": "public_listing_not_owner_verified",
+      "contact_evidence": [],
+      "verified_site_public_contacts": {
+        "emails": [
+          "info@ceskadata.cz"
+        ],
+        "phones": [],
+        "source": "https://ceskadata.cz/30306345",
         "evidence": "Explicit mailto/tel links on identity-matched business website"
       },
       "owner_verified": false,
