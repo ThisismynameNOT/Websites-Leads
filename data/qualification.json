@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-08T20:02:13.749145+00:00",
+  "generated_at": "2026-12-09T23:03:00.452419+00:00",
   "scoring_model": {
     "website_opportunity": 25,
     "financial_capacity": 25,
@@ -30245,12 +30245,12 @@
         "facts": [],
         "confirmed_budget": null
       },
-      "website_classification": "AMBIGUOUS",
+      "website_classification": "SEARCH_UNAVAILABLE",
       "registered_at": "2026-09-23",
       "source_type": "csu_res",
       "outstanding_checks": [
         "Registered HQ is not evidence of trading premises",
-        "Company website identity ambiguous",
+        "Website search incomplete or unavailable",
         "Concrete website development need not independently verified",
         "Financial capacity not verified",
         "Public contact not independently cross-verified",
@@ -30293,11 +30293,11 @@
       "verified_ares": true
     },
     "res-30051487": {
-      "score": 28,
+      "score": 25,
       "score_breakdown": {
         "website_opportunity": 0,
         "financial_capacity": 0,
-        "business_activity": 13,
+        "business_activity": 10,
         "lead_generation_value": 12,
         "accessible_contact": 0,
         "cms_suitability": 3
@@ -30310,11 +30310,12 @@
         "facts": [],
         "confirmed_budget": null
       },
-      "website_classification": "VERIFIED_WEBSITE",
+      "website_classification": "SEARCH_UNAVAILABLE",
       "registered_at": "2026-09-23",
       "source_type": "csu_res",
       "outstanding_checks": [
         "Registered HQ is not evidence of trading premises",
+        "Website search incomplete or unavailable",
         "Concrete website development need not independently verified",
         "Financial capacity not verified",
         "Public contact not independently cross-verified",
@@ -30342,12 +30343,12 @@
         "facts": [],
         "confirmed_budget": null
       },
-      "website_classification": "AMBIGUOUS",
+      "website_classification": "SEARCH_UNAVAILABLE",
       "registered_at": "2026-09-23",
       "source_type": "csu_res",
       "outstanding_checks": [
         "Registered HQ is not evidence of trading premises",
-        "Company website identity ambiguous",
+        "Website search incomplete or unavailable",
         "Concrete website development need not independently verified",
         "Financial capacity not verified",
         "Public contact not independently cross-verified",
@@ -30375,12 +30376,12 @@
         "facts": [],
         "confirmed_budget": null
       },
-      "website_classification": "AMBIGUOUS",
+      "website_classification": "SEARCH_UNAVAILABLE",
       "registered_at": "2026-09-23",
       "source_type": "csu_res",
       "outstanding_checks": [
         "Registered HQ is not evidence of trading premises",
-        "Company website identity ambiguous",
+        "Website search incomplete or unavailable",
         "Concrete website development need not independently verified",
         "Financial capacity not verified",
         "Public contact not independently cross-verified",
@@ -30391,14 +30392,14 @@
       "verified_ares": true
     },
     "res-30051282": {
-      "score": 49,
+      "score": 25,
       "score_breakdown": {
-        "website_opportunity": 16,
+        "website_opportunity": 0,
         "financial_capacity": 0,
-        "business_activity": 13,
-        "lead_generation_value": 15,
+        "business_activity": 10,
+        "lead_generation_value": 12,
         "accessible_contact": 0,
-        "cms_suitability": 5
+        "cms_suitability": 3
       },
       "priority": "low",
       "qualification_status": "research_required",
@@ -30408,11 +30409,13 @@
         "facts": [],
         "confirmed_budget": null
       },
-      "website_classification": "VERIFIED_WEBSITE",
+      "website_classification": "SEARCH_UNAVAILABLE",
       "registered_at": "2026-09-23",
       "source_type": "csu_res",
       "outstanding_checks": [
         "Registered HQ is not evidence of trading premises",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
         "Financial capacity not verified",
         "Public contact not independently cross-verified",
         "Purchasing decision-maker not verified",
@@ -30439,12 +30442,12 @@
         "facts": [],
         "confirmed_budget": null
       },
-      "website_classification": "AMBIGUOUS",
+      "website_classification": "SEARCH_UNAVAILABLE",
       "registered_at": "2026-09-23",
       "source_type": "csu_res",
       "outstanding_checks": [
         "Registered HQ is not evidence of trading premises",
-        "Company website identity ambiguous",
+        "Website search incomplete or unavailable",
         "Concrete website development need not independently verified",
         "Financial capacity not verified",
         "Public contact not independently cross-verified",
@@ -30455,42 +30458,11 @@
       "verified_ares": true
     },
     "res-30050995": {
-      "score": 49,
-      "score_breakdown": {
-        "website_opportunity": 16,
-        "financial_capacity": 0,
-        "business_activity": 13,
-        "lead_generation_value": 15,
-        "accessible_contact": 0,
-        "cms_suitability": 5
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "new",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "VERIFIED_WEBSITE",
-      "registered_at": "2026-09-23",
-      "source_type": "csu_res",
-      "outstanding_checks": [
-        "Registered HQ is not evidence of trading premises",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 1,
-      "verified_ares": true
-    },
-    "res-30050766": {
-      "score": 28,
+      "score": 25,
       "score_breakdown": {
         "website_opportunity": 0,
         "financial_capacity": 0,
-        "business_activity": 13,
+        "business_activity": 10,
         "lead_generation_value": 12,
         "accessible_contact": 0,
         "cms_suitability": 3
@@ -30503,11 +30475,45 @@
         "facts": [],
         "confirmed_budget": null
       },
-      "website_classification": "VERIFIED_WEBSITE",
+      "website_classification": "SEARCH_UNAVAILABLE",
       "registered_at": "2026-09-23",
       "source_type": "csu_res",
       "outstanding_checks": [
         "Registered HQ is not evidence of trading premises",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": true
+    },
+    "res-30050766": {
+      "score": 25,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 10,
+        "lead_generation_value": 12,
+        "accessible_contact": 0,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "new",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": "2026-09-23",
+      "source_type": "csu_res",
+      "outstanding_checks": [
+        "Registered HQ is not evidence of trading premises",
+        "Website search incomplete or unavailable",
         "Concrete website development need not independently verified",
         "Financial capacity not verified",
         "Public contact not independently cross-verified",
@@ -40343,6 +40349,1090 @@
       "outstanding_checks": [
         "ARES identity and active legal status not verified",
         "Registered HQ is not evidence of trading premises",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 2,
+      "verified_ares": false
+    },
+    "osm-node-12104340701": {
+      "score": 22,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 3,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-3800058086": {
+      "score": 22,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 3,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-4330936992": {
+      "score": 22,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 3,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-way-1319907782": {
+      "score": 22,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 3,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-3566722399": {
+      "score": 18,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 9,
+        "accessible_contact": 3,
+        "cms_suitability": 2
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "search_unavailable",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 2,
+      "verified_ares": false
+    },
+    "osm-node-13322225548": {
+      "score": 18,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 9,
+        "accessible_contact": 3,
+        "cms_suitability": 2
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 2,
+      "verified_ares": false
+    },
+    "osm-node-296587406": {
+      "score": 19,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 0,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-449791156": {
+      "score": 19,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 0,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-2737439732": {
+      "score": 19,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 0,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-4111466820": {
+      "score": 19,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 0,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-8677897741": {
+      "score": 19,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 0,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-9646139981": {
+      "score": 19,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 0,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-9727477017": {
+      "score": 19,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 0,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-10025977005": {
+      "score": 19,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 0,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-10096134055": {
+      "score": 19,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 0,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-10096134061": {
+      "score": 19,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 0,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-10223400059": {
+      "score": 19,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 0,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-11333385967": {
+      "score": 19,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 0,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-11418657901": {
+      "score": 19,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 0,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-11543226059": {
+      "score": 19,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 0,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-12117207735": {
+      "score": 19,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 0,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-13071088011": {
+      "score": 63,
+      "score_breakdown": {
+        "website_opportunity": 22,
+        "financial_capacity": 0,
+        "business_activity": 15,
+        "lead_generation_value": 15,
+        "accessible_contact": 6,
+        "cms_suitability": 5
+      },
+      "priority": "further_qualification",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "VERIFIED_WEBSITE",
+      "registered_at": "2012-06-13",
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": true
+    },
+    "osm-node-296753227": {
+      "score": 22,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 3,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-332036139": {
+      "score": 22,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 3,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-3840397768": {
+      "score": 22,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 3,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-5188088452": {
+      "score": 22,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 3,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-11716231002": {
+      "score": 22,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 3,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-11764459936": {
+      "score": 22,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 3,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-13997175495": {
+      "score": 22,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 3,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-14115173902": {
+      "score": 22,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 12,
+        "accessible_contact": 3,
+        "cms_suitability": 3
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 1,
+      "verified_ares": false
+    },
+    "osm-node-3617050377": {
+      "score": 15,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 9,
+        "accessible_contact": 0,
+        "cms_suitability": 2
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 2,
+      "verified_ares": false
+    },
+    "osm-node-5612300989": {
+      "score": 15,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 9,
+        "accessible_contact": 0,
+        "cms_suitability": 2
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
+        "Website search incomplete or unavailable",
+        "Concrete website development need not independently verified",
+        "Financial capacity not verified",
+        "Public contact not independently cross-verified",
+        "Purchasing decision-maker not verified",
+        "Buyer interest and budget not confirmed"
+      ],
+      "tier": 2,
+      "verified_ares": false
+    },
+    "osm-node-6466508783": {
+      "score": 15,
+      "score_breakdown": {
+        "website_opportunity": 0,
+        "financial_capacity": 0,
+        "business_activity": 4,
+        "lead_generation_value": 9,
+        "accessible_contact": 0,
+        "cms_suitability": 2
+      },
+      "priority": "low",
+      "qualification_status": "research_required",
+      "discovery_pipeline": "established",
+      "financial": {
+        "status": "not_verified",
+        "facts": [],
+        "confirmed_budget": null
+      },
+      "website_classification": "SEARCH_UNAVAILABLE",
+      "registered_at": null,
+      "source_type": "OpenStreetMap",
+      "outstanding_checks": [
+        "ARES identity and active legal status not verified",
         "Website search incomplete or unavailable",
         "Concrete website development need not independently verified",
         "Financial capacity not verified",
@@ -58659,1095 +59749,6 @@
         "Buyer interest and budget not confirmed"
       ],
       "tier": 1,
-      "verified_ares": false
-    },
-    "osm-node-5938647491": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6068295692": {
-      "score": 19,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 12,
-        "accessible_contact": 0,
-        "cms_suitability": 3
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 1,
-      "verified_ares": false
-    },
-    "osm-node-6207303234": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6335265587": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6463640486": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6463642885": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6464961464": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6464961465": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6464961543": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6464961544": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6464992919": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6464992920": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6464996107": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6464996108": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6464996909": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6465000400": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6466507547": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6466507548": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6466507549": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6466507786": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6466601546": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6466614234": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6466614382": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6466614383": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6466614384": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6466614386": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6466614387": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6466614389": {
-      "score": 19,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 12,
-        "accessible_contact": 0,
-        "cms_suitability": 3
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 1,
-      "verified_ares": false
-    },
-    "osm-node-6466614397": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6466614398": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-6477217567": {
-      "score": 19,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 12,
-        "accessible_contact": 0,
-        "cms_suitability": 3
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 1,
-      "verified_ares": false
-    },
-    "osm-node-6510489467": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
-      "verified_ares": false
-    },
-    "osm-node-7063604825": {
-      "score": 15,
-      "score_breakdown": {
-        "website_opportunity": 0,
-        "financial_capacity": 0,
-        "business_activity": 4,
-        "lead_generation_value": 9,
-        "accessible_contact": 0,
-        "cms_suitability": 2
-      },
-      "priority": "low",
-      "qualification_status": "research_required",
-      "discovery_pipeline": "established",
-      "financial": {
-        "status": "not_verified",
-        "facts": [],
-        "confirmed_budget": null
-      },
-      "website_classification": "SEARCH_UNAVAILABLE",
-      "registered_at": null,
-      "source_type": "OpenStreetMap",
-      "outstanding_checks": [
-        "ARES identity and active legal status not verified",
-        "Website search incomplete or unavailable",
-        "Concrete website development need not independently verified",
-        "Financial capacity not verified",
-        "Public contact not independently cross-verified",
-        "Purchasing decision-maker not verified",
-        "Buyer interest and budget not confirmed"
-      ],
-      "tier": 2,
       "verified_ares": false
     }
   }
