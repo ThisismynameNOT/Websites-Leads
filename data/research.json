@@ -1,6 +1,6 @@
 {
   "schema_version": 3,
-  "generated_at": "2026-12-11T01:02:19.677713+00:00",
+  "generated_at": "2026-12-12T01:06:23.579786+00:00",
   "mode": "evidence_based_no_ai",
   "status": "completed",
   "searched_today": 16,
@@ -12161,80 +12161,27 @@
     "res-30063035": {
       "lead_id": "res-30063035",
       "name": "Yurii Kuruts",
-      "checked_at": "2026-10-27",
+      "checked_at": "2026-12-12",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
-        "status": "searched",
+        "status": "partial_search",
         "queries": [
           "\"Yurii Kuruts\" IČO 30063035 web",
           "\"Yurii Kuruts\" Praha Construction & property kontakt",
           "\"Yurii Kuruts\" \"Čenětická 2413\" web",
           "\"Yurii Kuruts\" Praha služby reference poptávka"
         ],
-        "successful_queries": 2,
-        "candidates": [
-          {
-            "url": "https://www.finmag.cz/obchodni-rejstrik/ares/23158263-yurii-kuruts",
-            "title": "Yurii Kuruts, IČO: 23158263 - ARES - Finmag.cz",
-            "snippet": "Výpis z registru ekonomických subjektů (RES) - Yurii Kuruts, IČO: 23158263, obec: , klasifikace ekonomických činností. Aktuální data."
-          },
-          {
-            "url": "https://www.podnikatel.cz/rejstrik/yurii-kuruts-23158263/",
-            "title": "Yurii Kuruts - IČO 23158263 - Obchodní rejstřík na Podnikatel.cz",
-            "snippet": "Podrobnosti o firmě Yurii Kuruts - IČO 23158263 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických subjektů, insolvenčního…"
-          },
-          {
-            "url": "https://rejstrik.penize.cz/ares/23158263-yurii-kuruts",
-            "title": "Yurii Kuruts, Praha, IČO: 23158263 - ARES | Peníze.cz",
-            "snippet": "Registr ekonomických subjektů - Yurii Kuruts, IČO: 23158263, sídlo firmy, předmět podnikání firmy Yurii Kuruts."
-          },
-          {
-            "url": "https://rejstriky.finance.cz/firma-yurii-kuruts-23158263",
-            "title": "Yurii Kuruts Praha 2 IČO: 23158263 - Finance.cz",
-            "snippet": "Podrobnosti o firmě Yurii Kuruts Praha 2 IČO 23158263 kontakty 30.11.2025 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických…"
-          },
-          {
-            "url": "https://rejstrik.penize.cz/yurii-kuruts",
-            "title": "Yurii Kuruts - Obchodní rejstřík | Peníze.cz",
-            "snippet": "Yurii Kuruts výpis firem z Obchodního rejstříku, IČO firmy, adresa sídla firmy, pozice ve firmě, související firmy, vztahy ve firmách."
-          },
-          {
-            "url": "https://www.finreg.sk/subjekt/3120770708",
-            "title": "Yurii Kuruts, Slnečnicová 2023/46B, Rovinka - finančný prehľad | FinReg ...",
-            "snippet": "Finančné informácie o Yurii Kuruts - (zisk,tržby, dlhy, daňové priznania a DPH) | FinReg.sk - finančný register"
-          },
-          {
-            "url": "https://www.facebook.com/people/Yurii-Kuruts/61590372600427/",
-            "title": "Yurii Kuruts - Facebook",
-            "snippet": "Yurii Kuruts is on Facebook. Join Facebook to connect with Yurii Kuruts and others you may know. Facebook gives people the power to share and makes the world more open and connected."
-          },
-          {
-            "url": "https://rejstriky.finance.cz/firma-yurii-kuruts-23158263/obory-cinnosti",
-            "title": "Yurii Kuruts Praha 2 IČO 23158263 kontakty 26.04.2025 ...",
-            "snippet": "Tato stránka obsahuje výpis dat z různých rejstříků pro firmu Yurii Kuruts, která sídlí v obci Praha 2 a bylo jí přiděleno IČO 23158263. Výpis obsahuje aktuální i historická data z obchodního rejstříku (Justice.cz) včetně sbírky listin a živnostenského rejstříku (RŽP)."
-          },
-          {
-            "url": "https://www.facebook.com/nok.sak.71/",
-            "title": "Yurii Kuruts - Facebook",
-            "snippet": "Yurii Kuruts is on Facebook. Join Facebook to connect with Yurii Kuruts and others you may know. Facebook gives people the power to share and makes the..."
-          }
-        ],
+        "successful_queries": 1,
+        "candidates": [],
         "errors": [
+          "DDGSException: No results found.",
           "DDGSException: No results found.",
           "DDGSException: No results found."
         ],
-        "state": "AMBIGUOUS",
+        "state": "SEARCH_UNAVAILABLE",
         "website": "",
-        "examined": [
-          {
-            "url": "https://www.finreg.sk/subjekt/3120770708",
-            "result": "ambiguous",
-            "evidence": [
-              "Matching business name on website"
-            ]
-          }
-        ],
+        "examined": [],
         "no_website_proven": false
       },
       "registry": {
@@ -12305,15 +12252,7 @@
           "Screenshots and DOM observations are not a human/AI aesthetic design review."
         ]
       },
-      "candidate_search_sources": [
-        "https://www.finmag.cz/obchodni-rejstrik/ares/23158263-yurii-kuruts",
-        "https://www.podnikatel.cz/rejstrik/yurii-kuruts-23158263/",
-        "https://rejstrik.penize.cz/ares/23158263-yurii-kuruts",
-        "https://rejstriky.finance.cz/firma-yurii-kuruts-23158263",
-        "https://rejstrik.penize.cz/yurii-kuruts",
-        "https://www.finreg.sk/subjekt/3120770708",
-        "https://www.facebook.com/people/Yurii-Kuruts/61590372600427/"
-      ],
+      "candidate_search_sources": [],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
       "contact_evidence": [],
@@ -12662,7 +12601,7 @@
     "res-30063647": {
       "lead_id": "res-30063647",
       "name": "GEO REKULT s.r.o.",
-      "checked_at": "2026-10-27",
+      "checked_at": "2026-12-12",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -12674,85 +12613,15 @@
           "\"GEO REKULT s.r.o.\" Praha služby reference poptávka"
         ],
         "successful_queries": 1,
-        "candidates": [
-          {
-            "url": "https://rejstrik-firem.kurzy.cz/06016588/archbau-construction-sro/",
-            "title": "ARCHBAU construction s.r.o. , Praha IČO 06016588 - Obchodní ...",
-            "snippet": "Sep 10, 2021 · ARCHBAU construction s.r.o. – obchodní rejstřík, aktuální výpis Datum vzniku a zápisu 13. duben 2017 Spisová značka C 274662/MSPH Městský soud v Praze Obchodní firma ARCHBAU construction s.r.o. Sídlo Biskupský dvůr 1154/1, Nové Město, 110 00 Praha 1 Identifikační číslo 06016588 Právní forma Společnost s "
-          },
-          {
-            "url": "https://www.zlatestranky.cz/clanky/hledani/\"VM+Pro+s.r.o.\"+Praha+Construction+&+property+kontakt",
-            "title": "\"VM Pro s.r.o.\" Praha Construction & property kontakt ...",
-            "snippet": "Útok na čtvrtý titul v řadě přerušili Střední škole polytechnické Brno reprezentanti Akademie řemesel Praha - Střední škola technická."
-          },
-          {
-            "url": "https://rejstriky.finance.cz/adresa-praha-kurzova-2222-16-22696377",
-            "title": "Kurzova 2222/16 Praha 15500 (26.10.2026) - Rejstříky.finance.cz",
-            "snippet": "Kurzova 2222/16 Praha 15500 – seznam všech firem a osob, které se na této adrese nachází a mají záznam ve veřejných rejstřících, mapa, GPS souřadnice"
-          },
-          {
-            "url": "https://www.cybo.com/CZ-biz/petr-čechák_1D",
-            "title": "Petr Čechák - Bříšťanská 1997, 193 00 Praha 20, Czechia - Cybo",
-            "snippet": "Petr Čechák Prague postal code 20. See Google profile, Phone, Email, Website and more for this business. 1.0 Cybo Score. Review on Cybo."
-          },
-          {
-            "url": "https://www.philip-frank.com/en/estate/1055-apartment-one-bedroom-praha-5-kurandove/",
-            "title": "One-bedroom Apartment, 46 m², Praha 5, Kurandové",
-            "snippet": "We offer for sale a modern one-bedroom apartment with a total usable floor area of 46.2 m². It is located on the fourth floor of a new-build completed in 2023, with a lift, in the attractive Barandez-Vous development in the peaceful and sought-after Barrandov neighbourhood of Prague 5—a place where modern architecture "
-          },
-          {
-            "url": "https://www.skanska.com/cz/cs",
-            "title": "Skanska v České republice",
-            "snippet": "Skanska je jedna z největších stavebních a developerských společností na světě."
-          },
-          {
-            "url": "https://vces.cz/",
-            "title": "Skupina VCES",
-            "snippet": "Zaměřujeme se na generální dodávky staveb a komplexní development projektů. Patříme k předním stavebním společnostem působícím v České republice a na Slovensku."
-          }
-        ],
+        "candidates": [],
         "errors": [
           "DDGSException: No results found.",
           "DDGSException: No results found.",
           "DDGSException: No results found."
         ],
-        "state": "AMBIGUOUS",
+        "state": "SEARCH_UNAVAILABLE",
         "website": "",
-        "examined": [
-          {
-            "url": "https://www.zlatestranky.cz/clanky/hledani/\"VM+Pro+s.r.o.\"+Praha+Construction+&+property+kontakt",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://www.cybo.com/CZ-biz/petr-čechák_1D",
-            "result": "unreachable",
-            "reason": "HTTP_403"
-          },
-          {
-            "url": "https://www.philip-frank.com/en/estate/1055-apartment-one-bedroom-praha-5-kurandove/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://www.skanska.com/cz/cs",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://vces.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          }
-        ],
+        "examined": [],
         "no_website_proven": false
       },
       "registry": {
@@ -12829,15 +12698,7 @@
           "Screenshots and DOM observations are not a human/AI aesthetic design review."
         ]
       },
-      "candidate_search_sources": [
-        "https://rejstrik-firem.kurzy.cz/06016588/archbau-construction-sro/",
-        "https://www.zlatestranky.cz/clanky/hledani/\"VM+Pro+s.r.o.\"+Praha+Construction+&+property+kontakt",
-        "https://rejstriky.finance.cz/adresa-praha-kurzova-2222-16-22696377",
-        "https://www.cybo.com/CZ-biz/petr-čechák_1D",
-        "https://www.philip-frank.com/en/estate/1055-apartment-one-bedroom-praha-5-kurandove/",
-        "https://www.skanska.com/cz/cs",
-        "https://vces.cz/"
-      ],
+      "candidate_search_sources": [],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
       "contact_evidence": [],
@@ -12908,95 +12769,27 @@
     "res-30063795": {
       "lead_id": "res-30063795",
       "name": "PMU stavby s.r.o.",
-      "checked_at": "2026-10-27",
+      "checked_at": "2026-12-12",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
-        "status": "partial_search",
+        "status": "search_unavailable",
         "queries": [
           "\"PMU stavby s.r.o.\" IČO 30063795 web",
           "\"PMU stavby s.r.o.\" Praha Construction & property kontakt",
           "\"PMU stavby s.r.o.\" \"Čenětická 2413\" web",
           "\"PMU stavby s.r.o.\" Praha služby reference poptávka"
         ],
-        "successful_queries": 1,
-        "candidates": [
-          {
-            "url": "https://www.zlatestranky.cz/clanky/hledani/\"VM+Pro+s.r.o.\"+Praha+Construction+&+property+kontakt",
-            "title": "\"VM Pro s.r.o.\" Praha Construction & property kontakt ...",
-            "snippet": "Útok na čtvrtý titul v řadě přerušili Střední škole polytechnické Brno reprezentanti Akademie řemesel Praha - Střední škola technická."
-          },
-          {
-            "url": "https://rejstriky.finance.cz/adresa-praha-kurzova-2222-16-22696377",
-            "title": "Kurzova 2222/16 Praha 15500 (26.10.2026) - Rejstříky.finance.cz",
-            "snippet": "Kurzova 2222/16 Praha 15500 – seznam všech firem a osob, které se na této adrese nachází a mají záznam ve veřejných rejstřících, mapa, GPS souřadnice"
-          },
-          {
-            "url": "https://rejstrik-firem.kurzy.cz/06016588/archbau-construction-sro/",
-            "title": "ARCHBAU construction s.r.o. , Praha IČO 06016588 - Obchodní ...",
-            "snippet": "Sep 10, 2021 · ARCHBAU construction s.r.o., Biskupský dvůr, Praha, výpis z obchodního rejstříku - adresa sídla firmy, majitelé, vedení firmy, založení a vznik obchodní ..."
-          },
-          {
-            "url": "https://www.philip-frank.com/en/estate/1055-apartment-one-bedroom-praha-5-kurandove/",
-            "title": "One-bedroom Apartment, 46 m², Praha 5, Kurandové",
-            "snippet": "We offer for sale a modern one-bedroom apartment with a total usable floor area of 46.2 m². It is located on the fourth floor of a new-build completed in 2023, with a lift, in the attractive Barandez-Vous development in the peaceful and sought-after Barrandov neighbourhood of Prague 5—a place where modern architecture "
-          },
-          {
-            "url": "https://www.cybo.com/CZ-biz/stav-invest-střešní-systémy-s-r-o_10b",
-            "title": "STAV-INVEST střešní systémy s.r.o. - Františka Diviše 771… - Cybo",
-            "snippet": "STAV-INVEST střešní systémy s.r.o. Prague postal code 104 00. See Google profile, Hours, Phone, Website and more for this business. 4.6 Cybo Score. Review on Cybo."
-          },
-          {
-            "url": "https://vces.cz/",
-            "title": "Skupina VCES",
-            "snippet": "Zaměřujeme se na generální dodávky staveb a komplexní development projektů. Patříme k předním stavebním společnostem působícím v České republice a na Slovensku."
-          },
-          {
-            "url": "https://www.skanska.com/cz/cs",
-            "title": "Skanska v České republice",
-            "snippet": "Skanska je jedna z největších stavebních a developerských společností na světě."
-          }
-        ],
+        "successful_queries": 0,
+        "candidates": [],
         "errors": [
           "DDGSException: No results found.",
           "DDGSException: No results found.",
           "DDGSException: No results found."
         ],
-        "state": "AMBIGUOUS",
+        "state": "SEARCH_UNAVAILABLE",
         "website": "",
-        "examined": [
-          {
-            "url": "https://www.zlatestranky.cz/clanky/hledani/\"VM+Pro+s.r.o.\"+Praha+Construction+&+property+kontakt",
-            "result": "unreachable",
-            "reason": "ReadTimeout"
-          },
-          {
-            "url": "https://www.philip-frank.com/en/estate/1055-apartment-one-bedroom-praha-5-kurandove/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://www.cybo.com/CZ-biz/stav-invest-střešní-systémy-s-r-o_10b",
-            "result": "unreachable",
-            "reason": "HTTP_403"
-          },
-          {
-            "url": "https://vces.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://www.skanska.com/cz/cs",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          }
-        ],
+        "examined": [],
         "no_website_proven": false
       },
       "registry": {
@@ -13085,15 +12878,7 @@
           "Screenshots and DOM observations are not a human/AI aesthetic design review."
         ]
       },
-      "candidate_search_sources": [
-        "https://www.zlatestranky.cz/clanky/hledani/\"VM+Pro+s.r.o.\"+Praha+Construction+&+property+kontakt",
-        "https://rejstriky.finance.cz/adresa-praha-kurzova-2222-16-22696377",
-        "https://rejstrik-firem.kurzy.cz/06016588/archbau-construction-sro/",
-        "https://www.philip-frank.com/en/estate/1055-apartment-one-bedroom-praha-5-kurandove/",
-        "https://www.cybo.com/CZ-biz/stav-invest-střešní-systémy-s-r-o_10b",
-        "https://vces.cz/",
-        "https://www.skanska.com/cz/cs"
-      ],
+      "candidate_search_sources": [],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
       "contact_evidence": [],
@@ -15566,9 +15351,9 @@
     "res-30066182": {
       "lead_id": "res-30066182",
       "name": "NOSEP s.r.o.",
-      "checked_at": "2026-10-27",
+      "checked_at": "2026-12-12",
       "engine_version": 8,
-      "state": "audited",
+      "state": "researched",
       "discovery": {
         "status": "partial_search",
         "queries": [
@@ -15578,75 +15363,15 @@
           "\"NOSEP s.r.o.\" Praha služby reference poptávka"
         ],
         "successful_queries": 1,
-        "candidates": [
-          {
-            "url": "https://www.detail.cz/firma/30066182-nosep-sro-u-klavirky-1501-4-praha/",
-            "title": "Společnost NOSEP s.r.o. | Detail.cz",
-            "snippet": "Společnost s ručením omezeným; Městský soud v Praze, odd. C vložka 456762 Kopírovat IČO Kopírovat zákl. údaje NÁZEV: NOSEP s.r.o. ADRESA: U Klavírky 1501/4, 15000, Praha IČO: 30066182"
-          },
-          {
-            "url": "https://dodavatele.epoptavka.cz/",
-            "title": "Katalog dodavatelů | ePoptávka.cz",
-            "snippet": "Katalog dodavatelů ePoptávka.cz. Více než 265 000 dodavatelů. Firmy, živnostníci, řemeslnicí ze všech oblastí podnikání a koutů České republiky."
-          },
-          {
-            "url": "https://zakazky.epoptavka.cz/",
-            "title": "Poptávky od veřejných subjektů | ePoptávka.cz",
-            "snippet": "Poptávky od veřejných subjektů FAQ Poptávky od veřejných subjektů jsou podlimitní veřejné zakázky a veřejné zakázky malého rozsahu. Vypisují je veřejné subjekty a subjekty státní správy z ČR – krajské a obecní úřady, státní školská zařízení i další instituce."
-          },
-          {
-            "url": "https://www.epoptavka.cz/",
-            "title": "Poptávky a zakázky | ePoptávka.cz",
-            "snippet": "Hledáte toho nejvhodnějšího řemeslníka, dodavatele anebo firmu ve vaší lokalitě? Díky největšímu poptávkovému systému nebude mít nouzi o zakázky a to, ať jste zedník, stavař, podnikatel anebo státní firma."
-          },
-          {
-            "url": "https://akcnitisk.cz/",
-            "title": "Akční Tisk - Zaručeně Spolehlivá Tiskárna",
-            "snippet": "Váš partner pro ofsetový a digitální tisk - tiskárna, která zvládne vše od brožur po personalizované tisky. Vyzkoušejte naše komplexní tiskové služby a užijte si bezproblémový servis."
-          },
-          {
-            "url": "https://poptavky.epoptavka.cz/",
-            "title": "Databáze poptávek",
-            "snippet": "Největší databáze obchodních příležitostí v ČR. Najděte poptávky, které pomohou v růstu Vašemu podnikání."
-          },
-          {
-            "url": "https://www.poptavky.cz/",
-            "title": "Monitoring obchodních příležitostí v ČR • Poptavky.cz",
-            "snippet": "O projektu Projekt Poptávky.cz sdružuje 936 482 poptávek na jednom místě. Využívá spolupráce s nejvýznamnějšími zdroji obchodních příležitostí v ČR a zajišťuje tak podíl přesahující 70 % všech poptávek a veřejných zakázek dostupných na českém internetu. Tato služba představuje moderní způsob jak získávat nové zákazníky"
-          }
-        ],
+        "candidates": [],
         "errors": [
           "DDGSException: No results found.",
           "DDGSException: No results found.",
           "DDGSException: No results found."
         ],
-        "public_site_contacts": {
-          "emails": [],
-          "phones": [],
-          "source": "https://www.detail.cz/firma/30066182-nosep-sro-u-klavirky-1501-4-praha/",
-          "evidence": "Explicit mailto/tel links on identity-matched business website"
-        },
-        "contact_matches": [],
-        "website": "https://www.detail.cz/firma/30066182-nosep-sro-u-klavirky-1501-4-praha/",
-        "state": "VERIFIED_WEBSITE",
-        "identity": [
-          "Matching IČO on website",
-          "Matching business name on website",
-          "Matching Prague street address on website",
-          "Prague mentioned on website"
-        ],
-        "examined": [
-          {
-            "url": "https://www.detail.cz/firma/30066182-nosep-sro-u-klavirky-1501-4-praha/",
-            "result": "identity_match",
-            "evidence": [
-              "Matching IČO on website",
-              "Matching business name on website",
-              "Matching Prague street address on website",
-              "Prague mentioned on website"
-            ]
-          }
-        ],
+        "state": "SEARCH_UNAVAILABLE",
+        "website": "",
+        "examined": [],
         "no_website_proven": false
       },
       "registry": {
@@ -15672,53 +15397,8 @@
         ]
       },
       "audit": {
-        "state": "observed",
-        "checked_at": "2026-10-27",
-        "website": "https://www.detail.cz/firma/30066182-nosep-sro-u-klavirky-1501-4-praha/",
-        "devices": {
-          "desktop": {
-            "title": "Společnost NOSEP s.r.o. | Detail.cz",
-            "description": "Společnost NOSEP s.r.o. (IČO: 30066182) byla založena dne 23. září 2026 v Praze. Aktuální informace o počtu zaměstnanců, obratu, sídle společnosti.",
-            "viewport_meta": true,
-            "h1_count": 16,
-            "horizontal_overflow_px": 0,
-            "visible_text_elements": 58,
-            "small_text_elements": 0,
-            "broken_images": 0,
-            "images_missing_alt": 0,
-            "images_count": 14,
-            "contact_action": true,
-            "form_count": 1,
-            "booking_links": 0,
-            "http_status": 200
-          },
-          "navigation_errors": [],
-          "mobile": {
-            "title": "Společnost NOSEP s.r.o. | Detail.cz",
-            "description": "Společnost NOSEP s.r.o. (IČO: 30066182) byla založena dne 23. září 2026 v Praze. Aktuální informace o počtu zaměstnanců, obratu, sídle společnosti.",
-            "viewport_meta": true,
-            "h1_count": 16,
-            "horizontal_overflow_px": 0,
-            "visible_text_elements": 55,
-            "small_text_elements": 0,
-            "broken_images": 0,
-            "images_missing_alt": 0,
-            "images_count": 10,
-            "contact_action": true,
-            "form_count": 1,
-            "booking_links": 0,
-            "http_status": 200
-          }
-        },
-        "transport": {
-          "state": "https_available",
-          "http_url": null,
-          "observed_url": "https://www.detail.cz/firma/30066182-nosep-sro-u-klavirky-1501-4-praha/"
-        },
-        "objective_issues": [],
-        "screenshots": "Attached as private GitHub Actions run artifact (browser screenshots).",
-        "visual_design_review": "human_review_required",
-        "website_score": null
+        "state": "not_run",
+        "reason": "No independently verified company website"
       },
       "buying_signals": [
         {
@@ -15732,11 +15412,11 @@
         "title": "NOSEP s.r.o. — research dossier",
         "facts": [
           "The business is listed at U Klavírky 1501, Praha, 15000.",
-          "An independently identity-matched business website was found: https://www.detail.cz/firma/30066182-nosep-sro-u-klavirky-1501-4-praha/.",
+          "Independent searches did not verify a standalone business website. This is NOT proof no website exists.",
           "ARES confirms registration for IČO 30066182 dated 2026-09-23."
         ],
         "offer": "B2B website with project references and enquiry workflow",
-        "outreach_angle": "Review existing website with the owner and establish a real unmet conversion goal before proposing a redesign.",
+        "outreach_angle": "Confirm current official website and booking channel with the business before proposing a website.",
         "observed_issues": [],
         "buying_signals": [
           {
@@ -15748,8 +15428,7 @@
         ],
         "sources": [
           "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
-          "https://ares.gov.cz/ekonomicke-subjekty?ico=30066182",
-          "https://www.detail.cz/firma/30066182-nosep-sro-u-klavirky-1501-4-praha/"
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30066182"
         ],
         "estimated_deal_czk": [
           30000,
@@ -15769,24 +15448,11 @@
           "Screenshots and DOM observations are not a human/AI aesthetic design review."
         ]
       },
-      "candidate_search_sources": [
-        "https://www.detail.cz/firma/30066182-nosep-sro-u-klavirky-1501-4-praha/",
-        "https://dodavatele.epoptavka.cz/",
-        "https://zakazky.epoptavka.cz/",
-        "https://www.epoptavka.cz/",
-        "https://akcnitisk.cz/",
-        "https://poptavky.epoptavka.cz/",
-        "https://www.poptavky.cz/"
-      ],
+      "candidate_search_sources": [],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
       "contact_evidence": [],
-      "verified_site_public_contacts": {
-        "emails": [],
-        "phones": [],
-        "source": "https://www.detail.cz/firma/30066182-nosep-sro-u-klavirky-1501-4-praha/",
-        "evidence": "Explicit mailto/tel links on identity-matched business website"
-      },
+      "verified_site_public_contacts": {},
       "owner_verified": false,
       "buyer_interest_verified": false
     },
@@ -17766,7 +17432,7 @@
     "res-30067898": {
       "lead_id": "res-30067898",
       "name": "Mykhailo Papish",
-      "checked_at": "2026-10-27",
+      "checked_at": "2026-12-12",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -17778,64 +17444,14 @@
           "\"Mykhailo Papish\" Praha služby reference poptávka"
         ],
         "successful_queries": 2,
-        "candidates": [
-          {
-            "url": "https://rejstriky.finance.cz/firma-mykhailo-papish-30067898/kontakty",
-            "title": "Mykhailo Papish IČO 30067898 kontakty 28.09.2026 - Finance.cz",
-            "snippet": "Tato stránka obsahuje výpis dat z různých rejstříků pro firmu Mykhailo Papish, která sídlí v obci a bylo jí přiděleno IČO 30067898. Výpis obsahuje aktuální i historická data z obchodního rejstříku (Justice.cz) včetně sbírky listin a živnostenského rejstříku (RŽP)."
-          },
-          {
-            "url": "https://www.podnikatel.cz/rejstrik/mykhailo-papish-64896498/",
-            "title": "Mykhailo Papish - IČO 64896498 - Obchodní rejstřík na ...",
-            "snippet": "Firma Mykhailo Papish, zahraniční fyzická osoba. V obchodním rejstříku je zapsána pod spisovou značkou A 16680, Městský soud v Praze."
-          },
-          {
-            "url": "https://www.finmag.cz/obchodni-rejstrik/ares/30067898-mykhailo-papish",
-            "title": "Mykhailo Papish, IČO: 30067898 - ARES - Finmag.cz",
-            "snippet": "Obchodní firma Mykhailo Papish se sídlem Praha - Karlín, Petra Slezáka 511/3, 18600 a identifikačním číslem (IČO) 30067898."
-          },
-          {
-            "url": "https://www.finmag.cz/obchodni-rejstrik/ares/64896498-mykhailo-papish",
-            "title": "Mykhailo Papish, IČO: 64896498 - ARES - Finmag.cz",
-            "snippet": "Sídlo společnosti Mykhailo Papish na mapě Praha - Hlubočepy, Na Zlíchově 251/15, 15200"
-          },
-          {
-            "url": "https://rejstrik.penize.cz/64896498-mykhailo-papish",
-            "title": "Mykhailo Papish, IČO: 64896498 - Obchodní rejstřík | Peníze.cz",
-            "snippet": "Mykhailo Papish, IČO: 64896498, sídlo firmy, předmět podnikání firmy. Aktuální i úplný výpis firmy Mykhailo Papish z Obchodního rejstříku - majitelé, vedení firmy, vztahy osob."
-          },
-          {
-            "url": "https://rejstrik.penize.cz/ares/64896498-mykhailo-papish",
-            "title": "Mykhailo Papish, Praha, IČO: 64896498 - ARES | Peníze.cz",
-            "snippet": "Jun 11, 2025 · Tento výpis z RES obsahuje údaje o společnosti Mykhailo Papish. Údaje byly staženy 12. 2. 2024 z datové služby dle IČO 64896498. Z důvodu ochrany osobních údajů nejsou na stránce data narození a úplné adresy fyzických osob."
-          },
-          {
-            "url": "https://www.detail.cz/subjekt/64896498-mykhailo-papish-na-zlichove-251-15-praha/",
-            "title": "Subjekt Mykhailo Papish | Detail.cz",
-            "snippet": "Subjekt Mykhailo Papish (IČO: 64896498) vznikl dne 14. listopadu 1995 v Praze. Aktuální informace o počtu zaměstnanců, obratu, sídle subjektu."
-          },
-          {
-            "url": "https://rejstriky.finance.cz/firma-mykhailo-papish-30067898/obory-cinnosti",
-            "title": "Mykhailo Papish IČO 30067898 kontakty 30.09.2026 - Finance.cz",
-            "snippet": "Tato stránka obsahuje výpis dat z různých rejstříků pro firmu Mykhailo Papish, která sídlí v obci a bylo jí přiděleno IČO 30067898. Výpis obsahuje aktuální i historická data z obchodního rejstříku (Justice.cz) včetně sbírky listin a živnostenského rejstříku (RŽP)."
-          }
-        ],
+        "candidates": [],
         "errors": [
           "DDGSException: No results found.",
           "DDGSException: No results found."
         ],
-        "state": "AMBIGUOUS",
+        "state": "SEARCH_UNAVAILABLE",
         "website": "",
-        "examined": [
-          {
-            "url": "https://www.detail.cz/subjekt/64896498-mykhailo-papish-na-zlichove-251-15-praha/",
-            "result": "ambiguous",
-            "evidence": [
-              "Matching business name on website",
-              "Prague mentioned on website"
-            ]
-          }
-        ],
+        "examined": [],
         "no_website_proven": false
       },
       "registry": {
@@ -17906,15 +17522,7 @@
           "Screenshots and DOM observations are not a human/AI aesthetic design review."
         ]
       },
-      "candidate_search_sources": [
-        "https://rejstriky.finance.cz/firma-mykhailo-papish-30067898/kontakty",
-        "https://www.podnikatel.cz/rejstrik/mykhailo-papish-64896498/",
-        "https://www.finmag.cz/obchodni-rejstrik/ares/30067898-mykhailo-papish",
-        "https://www.finmag.cz/obchodni-rejstrik/ares/64896498-mykhailo-papish",
-        "https://rejstrik.penize.cz/64896498-mykhailo-papish",
-        "https://rejstrik.penize.cz/ares/64896498-mykhailo-papish",
-        "https://www.detail.cz/subjekt/64896498-mykhailo-papish-na-zlichove-251-15-praha/"
-      ],
+      "candidate_search_sources": [],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
       "contact_evidence": [],
@@ -19637,155 +19245,27 @@
     "res-30068673": {
       "lead_id": "res-30068673",
       "name": "Yurii Zhbadynskyi",
-      "checked_at": "2026-10-27",
+      "checked_at": "2026-12-12",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
-        "status": "searched",
+        "status": "search_unavailable",
         "queries": [
           "\"Yurii Zhbadynskyi\" IČO 30068673 web",
           "\"Yurii Zhbadynskyi\" Praha Construction & property kontakt",
           "\"Yurii Zhbadynskyi\" \"Husitská 853\" web",
           "\"Yurii Zhbadynskyi\" Praha služby reference poptávka"
         ],
-        "successful_queries": 2,
-        "candidates": [
-          {
-            "url": "https://rejstrik-firem.kurzy.cz/06016588/archbau-construction-sro/",
-            "title": "ARCHBAU construction s.r.o. , Praha IČO 06016588 - Obchodní ...",
-            "snippet": "Sep 10, 2021 · ARCHBAU construction s.r.o. – obchodní rejstřík, aktuální výpis Datum vzniku a zápisu 13. duben 2017 Spisová značka C 274662/MSPH Městský soud v Praze Obchodní firma ARCHBAU construction s.r.o. Sídlo Biskupský dvůr 1154/1, Nové Město, 110 00 Praha 1 Identifikační číslo 06016588 Právní forma Společnost s "
-          },
-          {
-            "url": "https://www.cybo.com/CZ-biz/petr-čechák_1D",
-            "title": "Petr Čechák - Bříšťanská 1997, 193 00 Praha 20, Czechia - Cybo",
-            "snippet": "Petr Čechák Prague postal code 20. See Google profile, Phone, Email, Website and more for this business. 1.0 Cybo Score. Review on Cybo."
-          },
-          {
-            "url": "https://www.zlatestranky.cz/clanky/hledani/\"VM+Pro+s.r.o.\"+Praha+Construction+&+property+kontakt",
-            "title": "\"VM Pro s.r.o.\" Praha Construction & property kontakt ...",
-            "snippet": "Mladí, staří, zkušení i začátečníci. Kuchaři a cukráři bez ohledu na věk či pohlaví. Ti všichni změřili své síly na tradiční soutěži Olima cup 2016, která se uskutečnila v pavilonu C na Výstavišti Flora Olomouc ve dnech 20. - 22. 10. 2016."
-          },
-          {
-            "url": "https://www.philip-frank.com/en/estate/1055-apartment-one-bedroom-praha-5-kurandove/",
-            "title": "One-bedroom Apartment, 46 m², Praha 5, Kurandové",
-            "snippet": "We offer for sale a modern one-bedroom apartment with a total usable floor area of 46.2 m². It is located on the fourth floor of a new-build completed in 2023, with a lift, in the attractive Barandez-Vous development in the peaceful and sought-after Barrandov neighbourhood of Prague 5—a place where modern architecture "
-          },
-          {
-            "url": "https://www.skanska.com/cz/cs",
-            "title": "Skanska v České republice",
-            "snippet": "Skanska je jedna z největších stavebních a developerských společností na světě."
-          },
-          {
-            "url": "https://vces.cz/",
-            "title": "Skupina VCES",
-            "snippet": "Zaměřujeme se na generální dodávky staveb a komplexní development projektů. Patříme k předním stavebním společnostem působícím v České republice a na Slovensku."
-          },
-          {
-            "url": "https://hbreavis.com/",
-            "title": "HB Reavis | International Workspace Provider",
-            "snippet": "Oct 20, 2026 · We are an international workspace provider with a mission to create remarkable experiences through real estate solutions."
-          },
-          {
-            "url": "https://dodavatele.epoptavka.cz/",
-            "title": "Katalog dodavatelů | ePoptávka.cz",
-            "snippet": "Katalog dodavatelů ePoptávka.cz. Více než 265 000 dodavatelů. Firmy, živnostníci, řemeslnicí ze všech oblastí podnikání a koutů České republiky."
-          },
-          {
-            "url": "https://www.epoptavka.cz/",
-            "title": "Poptávky a zakázky | ePoptávka.cz",
-            "snippet": "Hledáte toho nejvhodnějšího řemeslníka, dodavatele anebo firmu ve vaší lokalitě? Díky největšímu poptávkovému systému nebude mít nouzi o zakázky a to, ať jste zedník, stavař, podnikatel anebo státní firma."
-          },
-          {
-            "url": "https://zakazky.epoptavka.cz/",
-            "title": "Poptávky od veřejných subjektů | ePoptávka.cz",
-            "snippet": "Poptávky od veřejných subjektů FAQ Poptávky od veřejných subjektů jsou podlimitní veřejné zakázky a veřejné zakázky malého rozsahu. Vypisují je veřejné subjekty a subjekty státní správy z ČR – krajské a obecní úřady, státní školská zařízení i další instituce."
-          },
-          {
-            "url": "https://www.facebook.com/groups/bydleni.nabidka.poptavka/",
-            "title": "Praha - BYDLENÍ SPOLUBYDLENÍ NABÍDKA , POPTÁVKA - Facebook",
-            "snippet": "4 days ago · Skupina je určena pro NABÍDKU a POPTÁVKU bydlení či SPOLUBYDLENÍ v Praze a okolí. Skupinu pro Vás dlouhodobě spravuje Smart Homes a Expert Rent V případě..."
-          },
-          {
-            "url": "https://www.poptavky.cz/",
-            "title": "Monitoring obchodních příležitostí v ČR • Poptavky.cz",
-            "snippet": "O projektu Projekt Poptávky.cz sdružuje 936 482 poptávek na jednom místě. Využívá spolupráce s nejvýznamnějšími zdroji obchodních příležitostí v ČR a zajišťuje tak podíl přesahující 70 % všech poptávek a veřejných zakázek dostupných na českém internetu. Tato služba představuje moderní způsob jak získávat nové zákazníky"
-          },
-          {
-            "url": "https://poptavky.epoptavka.cz/",
-            "title": "Databáze poptávek",
-            "snippet": "Největší databáze obchodních příležitostí v ČR. Najděte poptávky, které pomohou v růstu Vašemu podnikání."
-          },
-          {
-            "url": "https://webtrh.cz/",
-            "title": "Webtrh. Můj byznys roste.",
-            "snippet": "Místo pro potkávání nabídky a poptávky, prodeje projektů, pracovní nabídky, forum, vzdělání a mnoho dalšího."
-          }
-        ],
+        "successful_queries": 0,
+        "candidates": [],
         "errors": [
+          "DDGSException: No results found.",
           "DDGSException: No results found.",
           "DDGSException: No results found."
         ],
-        "state": "AMBIGUOUS",
+        "state": "SEARCH_UNAVAILABLE",
         "website": "",
-        "examined": [
-          {
-            "url": "https://www.cybo.com/CZ-biz/petr-čechák_1D",
-            "result": "unreachable",
-            "reason": "HTTP_403"
-          },
-          {
-            "url": "https://www.zlatestranky.cz/clanky/hledani/\"VM+Pro+s.r.o.\"+Praha+Construction+&+property+kontakt",
-            "result": "unreachable",
-            "reason": "ReadTimeout"
-          },
-          {
-            "url": "https://www.philip-frank.com/en/estate/1055-apartment-one-bedroom-praha-5-kurandove/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://www.skanska.com/cz/cs",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://vces.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://hbreavis.com/en/",
-            "result": "ambiguous",
-            "evidence": []
-          },
-          {
-            "url": "https://dodavatele.epoptavka.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://www.epoptavka.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://zakazky.epoptavka.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          }
-        ],
+        "examined": [],
         "no_website_proven": false
       },
       "registry": {
@@ -19856,15 +19336,7 @@
           "Screenshots and DOM observations are not a human/AI aesthetic design review."
         ]
       },
-      "candidate_search_sources": [
-        "https://rejstrik-firem.kurzy.cz/06016588/archbau-construction-sro/",
-        "https://www.cybo.com/CZ-biz/petr-čechák_1D",
-        "https://www.zlatestranky.cz/clanky/hledani/\"VM+Pro+s.r.o.\"+Praha+Construction+&+property+kontakt",
-        "https://www.philip-frank.com/en/estate/1055-apartment-one-bedroom-praha-5-kurandove/",
-        "https://www.skanska.com/cz/cs",
-        "https://vces.cz/",
-        "https://hbreavis.com/"
-      ],
+      "candidate_search_sources": [],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
       "contact_evidence": [],
@@ -19981,86 +19453,27 @@
     "res-30069181": {
       "lead_id": "res-30069181",
       "name": "Jerosolyma s.r.o.",
-      "checked_at": "2026-10-27",
+      "checked_at": "2026-12-12",
       "engine_version": 8,
-      "state": "audited",
+      "state": "researched",
       "discovery": {
-        "status": "searched",
+        "status": "search_unavailable",
         "queries": [
           "\"Jerosolyma s.r.o.\" IČO 30069181 web",
           "\"Jerosolyma s.r.o.\" Praha Specialized B2B kontakt",
           "\"Jerosolyma s.r.o.\" \"Příčná 1892\" web",
           "\"Jerosolyma s.r.o.\" Praha služby reference poptávka"
         ],
-        "successful_queries": 2,
-        "candidates": [
-          {
-            "url": "https://rejstrik-firem.kurzy.cz/30069181/jerosolyma-sro/",
-            "title": "Jerosolyma s.r.o. , IČO 30069181 - Obchodní rejstřík firem",
-            "snippet": "Tato stránka obsahuje aktuální výpis údajů firmy Jerosolyma s.r.o. Údaje byly staženy 28. září 2026 z datové služby justice.cz dle IČO 30069181 a údaje ve výpise nebyly dle systému ARES do dnešního dne změněny."
-          },
-          {
-            "url": "https://www.detail.cz/firma/30069181-jerosolyma-sro-pricna-1892-4-praha/",
-            "title": "Společnost Jerosolyma s.r.o. | Detail.cz",
-            "snippet": "Společnost Jerosolyma s.r.o. (IČO: 30069181) byla založena dne 24. září 2026 v Praze. Aktuální informace o počtu zaměstnanců, obratu, sídle společnosti."
-          },
-          {
-            "url": "https://www.europages.co.uk/companies/cctv-suppliers.html",
-            "title": "cctv-suppliers | B2B companies and suppliers | europages",
-            "snippet": "58 Companies and suppliers for cctv-suppliers Find wholesalers and contact them directly Leading B2B martketplace Find companies now!"
-          },
-          {
-            "url": "https://cz.jooble.org/práce-obchodní-specialista--b2b",
-            "title": "Práce: Obchodní specialista b2b - 2026 (Přijmeme ... - Jooble",
-            "snippet": "Více než 6 451 pracovních nabídek - Obchodní specialista b2b • Konkurenční plat • Plný nebo částečný úvazek a brigády • Najděte si novou práci na Jooble!"
-          },
-          {
-            "url": "https://future-forces-exhibition.eu/exhibitors/list/state/cze?lang=cs",
-            "title": "Future Forces 2026 – aktuální vystavovatelé",
-            "snippet": "201 CONSULTING 201 consulting se specializuje na komplexní dotační poradenství pro průmyslové podniky. Pomáhá firmám získat veřejnou podporu pro projekty v oblasti technologického rozvoje, deep tech, obranného průmyslu, výzkumu a inovací, digitalizace, energetických úspor a udržitelnosti. Oborové zařazení 3400 , 3403 B"
-          },
-          {
-            "url": "https://www.velerans.cz/",
-            "title": "Velerans",
-            "snippet": "Velerans&Co. s.r.o. was established in 2008 in Prague, Czech Republic as a leading global wholesale import&export of all original mobile phones brands, SDA, spare parts, and accessories."
-          },
-          {
-            "url": "https://cz.linkedin.com/in/pavlinalouzenska",
-            "title": "Pavlína Louženská – Trendforecaster TrendBrews // Founder ...",
-            "snippet": "Pavlína founded TrendBrews, trend forecasting consulting focused on Central Eastern Europe with clients like L’oreal or Raiffeisen Bank, as well as universities and NGOs like Club Alpbach. She’s part of Culture Connectors consultancy that strives to bring diversity into the foresight world. She is a Lead Mentor in Goog"
-          }
-        ],
+        "successful_queries": 0,
+        "candidates": [],
         "errors": [
+          "DDGSException: No results found.",
           "DDGSException: No results found.",
           "DDGSException: No results found."
         ],
-        "public_site_contacts": {
-          "emails": [],
-          "phones": [],
-          "source": "https://www.detail.cz/firma/30069181-jerosolyma-sro-pricna-1892-4-praha/",
-          "evidence": "Explicit mailto/tel links on identity-matched business website"
-        },
-        "contact_matches": [],
-        "website": "https://www.detail.cz/firma/30069181-jerosolyma-sro-pricna-1892-4-praha/",
-        "state": "VERIFIED_WEBSITE",
-        "identity": [
-          "Matching IČO on website",
-          "Matching business name on website",
-          "Matching Prague street address on website",
-          "Prague mentioned on website"
-        ],
-        "examined": [
-          {
-            "url": "https://www.detail.cz/firma/30069181-jerosolyma-sro-pricna-1892-4-praha/",
-            "result": "identity_match",
-            "evidence": [
-              "Matching IČO on website",
-              "Matching business name on website",
-              "Matching Prague street address on website",
-              "Prague mentioned on website"
-            ]
-          }
-        ],
+        "state": "SEARCH_UNAVAILABLE",
+        "website": "",
+        "examined": [],
         "no_website_proven": false
       },
       "registry": {
@@ -20086,53 +19499,8 @@
         ]
       },
       "audit": {
-        "state": "observed",
-        "checked_at": "2026-10-27",
-        "website": "https://www.detail.cz/firma/30069181-jerosolyma-sro-pricna-1892-4-praha/",
-        "devices": {
-          "desktop": {
-            "title": "Společnost Jerosolyma s.r.o. | Detail.cz",
-            "description": "Společnost Jerosolyma s.r.o. (IČO: 30069181) byla založena dne 24. září 2026 v Praze. Aktuální informace o počtu zaměstnanců, obratu, sídle společnosti.",
-            "viewport_meta": true,
-            "h1_count": 16,
-            "horizontal_overflow_px": 0,
-            "visible_text_elements": 58,
-            "small_text_elements": 0,
-            "broken_images": 0,
-            "images_missing_alt": 0,
-            "images_count": 14,
-            "contact_action": true,
-            "form_count": 1,
-            "booking_links": 0,
-            "http_status": 200
-          },
-          "navigation_errors": [],
-          "mobile": {
-            "title": "Společnost Jerosolyma s.r.o. | Detail.cz",
-            "description": "Společnost Jerosolyma s.r.o. (IČO: 30069181) byla založena dne 24. září 2026 v Praze. Aktuální informace o počtu zaměstnanců, obratu, sídle společnosti.",
-            "viewport_meta": true,
-            "h1_count": 16,
-            "horizontal_overflow_px": 0,
-            "visible_text_elements": 55,
-            "small_text_elements": 0,
-            "broken_images": 0,
-            "images_missing_alt": 0,
-            "images_count": 10,
-            "contact_action": true,
-            "form_count": 1,
-            "booking_links": 0,
-            "http_status": 200
-          }
-        },
-        "transport": {
-          "state": "https_available",
-          "http_url": null,
-          "observed_url": "https://www.detail.cz/firma/30069181-jerosolyma-sro-pricna-1892-4-praha/"
-        },
-        "objective_issues": [],
-        "screenshots": "Attached as private GitHub Actions run artifact (browser screenshots).",
-        "visual_design_review": "human_review_required",
-        "website_score": null
+        "state": "not_run",
+        "reason": "No independently verified company website"
       },
       "buying_signals": [
         {
@@ -20146,11 +19514,11 @@
         "title": "Jerosolyma s.r.o. — research dossier",
         "facts": [
           "The business is listed at Příčná 1892, Praha, 11000.",
-          "An independently identity-matched business website was found: https://www.detail.cz/firma/30069181-jerosolyma-sro-pricna-1892-4-praha/.",
+          "Independent searches did not verify a standalone business website. This is NOT proof no website exists.",
           "ARES confirms registration for IČO 30069181 dated 2026-09-24."
         ],
         "offer": "B2B website with project references and enquiry workflow",
-        "outreach_angle": "Review existing website with the owner and establish a real unmet conversion goal before proposing a redesign.",
+        "outreach_angle": "Confirm current official website and booking channel with the business before proposing a website.",
         "observed_issues": [],
         "buying_signals": [
           {
@@ -20162,8 +19530,7 @@
         ],
         "sources": [
           "https://csu.gov.cz/registr-ekonomickych-subjektu-otevrena-data-dokumentace",
-          "https://ares.gov.cz/ekonomicke-subjekty?ico=30069181",
-          "https://www.detail.cz/firma/30069181-jerosolyma-sro-pricna-1892-4-praha/"
+          "https://ares.gov.cz/ekonomicke-subjekty?ico=30069181"
         ],
         "estimated_deal_czk": [
           30000,
@@ -20183,24 +19550,11 @@
           "Screenshots and DOM observations are not a human/AI aesthetic design review."
         ]
       },
-      "candidate_search_sources": [
-        "https://rejstrik-firem.kurzy.cz/30069181/jerosolyma-sro/",
-        "https://www.detail.cz/firma/30069181-jerosolyma-sro-pricna-1892-4-praha/",
-        "https://www.europages.co.uk/companies/cctv-suppliers.html",
-        "https://cz.jooble.org/práce-obchodní-specialista--b2b",
-        "https://future-forces-exhibition.eu/exhibitors/list/state/cze?lang=cs",
-        "https://www.velerans.cz/",
-        "https://cz.linkedin.com/in/pavlinalouzenska"
-      ],
+      "candidate_search_sources": [],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
       "contact_evidence": [],
-      "verified_site_public_contacts": {
-        "emails": [],
-        "phones": [],
-        "source": "https://www.detail.cz/firma/30069181-jerosolyma-sro-pricna-1892-4-praha/",
-        "evidence": "Explicit mailto/tel links on identity-matched business website"
-      },
+      "verified_site_public_contacts": {},
       "owner_verified": false,
       "buyer_interest_verified": false
     },
@@ -20344,149 +19698,27 @@
     "res-30069343": {
       "lead_id": "res-30069343",
       "name": "Andrii Tsyganchuk",
-      "checked_at": "2026-10-27",
+      "checked_at": "2026-12-12",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
-        "status": "searched",
+        "status": "search_unavailable",
         "queries": [
           "\"Andrii Tsyganchuk\" IČO 30069343 web",
           "\"Andrii Tsyganchuk\" Praha Construction & property kontakt",
           "\"Andrii Tsyganchuk\" \"Kloboučnická 1436\" web",
           "\"Andrii Tsyganchuk\" Praha služby reference poptávka"
         ],
-        "successful_queries": 2,
-        "candidates": [
-          {
-            "url": "https://www.podnikatel.cz/rejstrik/andrii-tsyganchuk-30069343/",
-            "title": "Andrii Tsyganchuk - IČO 30069343 - Obchodní rejstřík na ...",
-            "snippet": "Podrobnosti o firmě Andrii Tsyganchuk - IČO 30069343 z obchodního rejstříku, živnostenského rejstříku, registru ekonomických subjektů, insolvenčního…"
-          },
-          {
-            "url": "https://www.finmag.cz/obchodni-rejstrik/osoba/andriy-tsyganchuk",
-            "title": "Andriy Tsyganchuk - obchodní rejstřík - Finmag.cz",
-            "snippet": "Andriy Tsyganchuk, výpis z obchodního i živnostenského rejstříků. Osoby a firmy - adresy, kontakty. Aktuální i historická data."
-          },
-          {
-            "url": "https://rejstrik-firem.kurzy.cz/27163857/construction-property-management-sro/",
-            "title": "Construction & Property Management s.r.o. , Praha IČO ...",
-            "snippet": "Kde je sídlo firmy Construction & Property Management s.r.o.? Sídlo firmy Construction & Property Management s.r.o. je Na příkopě 859/22, Nové Město (Praha 1), 110 00 Praha."
-          },
-          {
-            "url": "https://rejstrik-firem.kurzy.cz/04267516/project-construction-life-cz-sro/",
-            "title": "Project&Construction&Life CZ s.r.o. , Praha IČO 04267516 ...Andriy Tsyganchuk - Obchodní rejstřík | Peníze.czKontakt - private-construction.czSkanska v České republice",
-            "snippet": "Feb 29, 2020 · Seznam odkazů na zdrojové informace naleznete na stránce KONTAKTY a ZDROJE. Opravy dat: Pokud jste objevili nesrovnalost dat se zdrojovým rejstříkem, kontaktujte nás prosím na email info@kurzy.cz a uveďte stránku, na které se nesrovnalost nachází, případně IČ subjektu. Andriy Tsyganchuk výpis firem z Obc"
-          },
-          {
-            "url": "https://rejstrik.penize.cz/andriy-tsyganchuk",
-            "title": "Andriy Tsyganchuk - Obchodní rejstřík | Peníze.cz",
-            "snippet": "Andriy Tsyganchuk výpis firem z Obchodního rejstříku, IČO firmy, adresa sídla firmy, pozice ve firmě, související firmy, vztahy ve firmách."
-          },
-          {
-            "url": "https://private-construction.cz/kontakt",
-            "title": "Kontakt - private-construction.cz",
-            "snippet": "Kontakt Private Construction s.r.o. Telefon: +420 723 057 671 Email: info@private-construction.cz IČ: 24160377 DIČ: CZ24160377 ID datové schránky: XXXXXXX"
-          },
-          {
-            "url": "https://www.skanska.com/cz/cs",
-            "title": "Skanska v České republice",
-            "snippet": "Skanska je jedna z největších stavebních a developerských společností na světě."
-          },
-          {
-            "url": "https://dodavatele.epoptavka.cz/",
-            "title": "Katalog dodavatelů | ePoptávka.cz",
-            "snippet": "Katalog dodavatelů ePoptávka.cz. Více než 265 000 dodavatelů. Firmy, živnostníci, řemeslnicí ze všech oblastí podnikání a koutů České republiky."
-          },
-          {
-            "url": "https://zakazky.epoptavka.cz/",
-            "title": "Poptávky od veřejných subjektů | ePoptávka.cz",
-            "snippet": "Poptávky od veřejných subjektů FAQ Poptávky od veřejných subjektů jsou podlimitní veřejné zakázky a veřejné zakázky malého rozsahu. Vypisují je veřejné subjekty a subjekty státní správy z ČR – krajské a obecní úřady, státní školská zařízení i další instituce."
-          },
-          {
-            "url": "https://www.epoptavka.cz/",
-            "title": "Poptávky a zakázky | ePoptávka.cz",
-            "snippet": "Hledáte toho nejvhodnějšího řemeslníka, dodavatele anebo firmu ve vaší lokalitě? Díky největšímu poptávkovému systému nebude mít nouzi o zakázky a to, ať jste zedník, stavař, podnikatel anebo státní firma."
-          },
-          {
-            "url": "https://akcnitisk.cz/",
-            "title": "Akční Tisk - Zaručeně Spolehlivá Tiskárna",
-            "snippet": "Váš partner pro ofsetový a digitální tisk - tiskárna, která zvládne vše od brožur po personalizované tisky. Vyzkoušejte naše komplexní tiskové služby a užijte si bezproblémový servis."
-          },
-          {
-            "url": "https://poptavky.epoptavka.cz/",
-            "title": "Databáze poptávek",
-            "snippet": "Největší databáze obchodních příležitostí v ČR. Najděte poptávky, které pomohou v růstu Vašemu podnikání."
-          },
-          {
-            "url": "https://www.poptavky.cz/",
-            "title": "Monitoring obchodních příležitostí v ČR • Poptavky.cz",
-            "snippet": "Monitorujeme pro Vás a kategorizujeme poptávky a veřejné zakázky z nejvýznamnějších zdrojů."
-          }
-        ],
+        "successful_queries": 0,
+        "candidates": [],
         "errors": [
+          "DDGSException: No results found.",
           "DDGSException: No results found.",
           "DDGSException: No results found."
         ],
-        "state": "AMBIGUOUS",
+        "state": "SEARCH_UNAVAILABLE",
         "website": "",
-        "examined": [
-          {
-            "url": "https://private-construction.cz/kontakt",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://www.skanska.com/cz/cs",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://dodavatele.epoptavka.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://zakazky.epoptavka.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://www.epoptavka.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://akcnitisk.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://poptavky.epoptavka.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          },
-          {
-            "url": "https://www.poptavky.cz/",
-            "result": "ambiguous",
-            "evidence": [
-              "Prague mentioned on website"
-            ]
-          }
-        ],
+        "examined": [],
         "no_website_proven": false
       },
       "registry": {
@@ -20547,15 +19779,7 @@
           "Screenshots and DOM observations are not a human/AI aesthetic design review."
         ]
       },
-      "candidate_search_sources": [
-        "https://www.podnikatel.cz/rejstrik/andrii-tsyganchuk-30069343/",
-        "https://www.finmag.cz/obchodni-rejstrik/osoba/andriy-tsyganchuk",
-        "https://rejstrik-firem.kurzy.cz/27163857/construction-property-management-sro/",
-        "https://rejstrik-firem.kurzy.cz/04267516/project-construction-life-cz-sro/",
-        "https://rejstrik.penize.cz/andriy-tsyganchuk",
-        "https://private-construction.cz/kontakt",
-        "https://www.skanska.com/cz/cs"
-      ],
+      "candidate_search_sources": [],
       "website_need_verified": false,
       "contact_method": "public_listing_not_owner_verified",
       "contact_evidence": [],
@@ -28225,7 +27449,7 @@
     "osm-node-1942510549": {
       "lead_id": "osm-node-1942510549",
       "name": "Showroom ASKO",
-      "checked_at": "2026-12-06",
+      "checked_at": "2026-12-12",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -28285,7 +27509,7 @@
     "osm-node-2359929480": {
       "lead_id": "osm-node-2359929480",
       "name": "Kancelářské židle",
-      "checked_at": "2026-12-06",
+      "checked_at": "2026-12-12",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -28345,7 +27569,7 @@
     "osm-node-2927529601": {
       "lead_id": "osm-node-2927529601",
       "name": "Kubista",
-      "checked_at": "2026-12-06",
+      "checked_at": "2026-12-12",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -28405,7 +27629,7 @@
     "osm-node-343686139": {
       "lead_id": "osm-node-343686139",
       "name": "JYSK",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-12",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -28750,7 +27974,7 @@
     "osm-node-3650150787": {
       "lead_id": "osm-node-3650150787",
       "name": "Yask",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-12",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -28810,7 +28034,7 @@
     "osm-node-3685099034": {
       "lead_id": "osm-node-3685099034",
       "name": "Siko",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-12",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -28990,7 +28214,7 @@
     "osm-node-4754172457": {
       "lead_id": "osm-node-4754172457",
       "name": "Levný nábytek Praha",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-12",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
@@ -29050,7 +28274,7 @@
     "osm-node-4908906621": {
       "lead_id": "osm-node-4908906621",
       "name": "Komandor",
-      "checked_at": "2026-12-07",
+      "checked_at": "2026-12-12",
       "engine_version": 8,
       "state": "researched",
       "discovery": {
